@@ -1,0 +1,511 @@
+{
+ "_fonte": "FBF — Tabela Baianão Série A 2027 (emissão 21/10/2026, atualização 20/12/2026): https://www.fbf.org.br/documentos/geral/202612201240tab_seriea_2027_201226_4a rod.pdf",
+ "_obs": "1ª-4ª rodadas com data/hora/estádio definidos; 5ª-8ª só janela de datas (hora a definir; estádio definido exceto mandos de Jacuipense/SSA); 9ª rodada 21/02/2027 horário uniforme a definir. Semifinais 27 ou 28/02/2027, final 6 ou 7/03/2027, tudo a definir.",
+ "semifinais": {
+  "janela": "27 ou 28/02/2027",
+  "jogos": [
+   "1º x 4º",
+   "2º x 3º"
+  ]
+ },
+ "final": {
+  "janela": "6 ou 7/03/2027"
+ },
+ "jogos": [
+  {
+   "ref": 1,
+   "rodada": 1,
+   "data": "2027-01-09",
+   "hora": "16:00",
+   "janela": null,
+   "casa": "Vitória",
+   "fora": "Feira FC",
+   "estadio": "Manoel Barradas",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 2,
+   "rodada": 1,
+   "data": "2027-01-09",
+   "hora": "18:30",
+   "janela": null,
+   "casa": "Fluminense de Feira",
+   "fora": "Juazeirense",
+   "estadio": "Alberto Oliveira",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 3,
+   "rodada": 1,
+   "data": "2027-01-09",
+   "hora": "21:00",
+   "janela": null,
+   "casa": "Jequié",
+   "fora": "Galícia",
+   "estadio": "Waldomiro Borges",
+   "cidade": "Jequié"
+  },
+  {
+   "ref": 4,
+   "rodada": 1,
+   "data": "2027-01-10",
+   "hora": "16:00",
+   "janela": null,
+   "casa": "Bahia",
+   "fora": "SSA FC",
+   "estadio": "Arena Fonte Nova",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 5,
+   "rodada": 1,
+   "data": "2027-01-10",
+   "hora": "18:30",
+   "janela": null,
+   "casa": "Porto",
+   "fora": "Jacuipense",
+   "estadio": "Agnaldo Bento",
+   "cidade": "Porto Seguro"
+  },
+  {
+   "ref": 6,
+   "rodada": 2,
+   "data": "2027-01-12",
+   "hora": "19:15",
+   "janela": null,
+   "casa": "Feira FC",
+   "fora": "Jequié",
+   "estadio": "Arena Cajueiro",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 7,
+   "rodada": 2,
+   "data": "2027-01-13",
+   "hora": "19:15",
+   "janela": null,
+   "casa": "Jacuipense",
+   "fora": "Bahia",
+   "estadio": "Alberto Oliveira",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 8,
+   "rodada": 2,
+   "data": "2027-01-13",
+   "hora": "21:30",
+   "janela": null,
+   "casa": "SSA FC",
+   "fora": "Fluminense de Feira",
+   "estadio": "Antônio Carneiro",
+   "cidade": "Alagoinhas"
+  },
+  {
+   "ref": 9,
+   "rodada": 2,
+   "data": "2027-01-14",
+   "hora": "19:15",
+   "janela": null,
+   "casa": "Galícia",
+   "fora": "Porto",
+   "estadio": "Arena Cajueiro",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 10,
+   "rodada": 2,
+   "data": "2027-01-14",
+   "hora": "21:30",
+   "janela": null,
+   "casa": "Juazeirense",
+   "fora": "Vitória",
+   "estadio": "Adauto Moraes",
+   "cidade": "Juazeiro"
+  },
+  {
+   "ref": 11,
+   "rodada": 3,
+   "data": "2027-01-16",
+   "hora": "16:00",
+   "janela": null,
+   "casa": "Jequié",
+   "fora": "Bahia",
+   "estadio": "Waldomiro Borges",
+   "cidade": "Jequié"
+  },
+  {
+   "ref": 12,
+   "rodada": 3,
+   "data": "2027-01-16",
+   "hora": "18:30",
+   "janela": null,
+   "casa": "Jacuipense",
+   "fora": "SSA FC",
+   "estadio": "Alberto Oliveira",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 13,
+   "rodada": 3,
+   "data": "2027-01-17",
+   "hora": "16:00",
+   "janela": null,
+   "casa": "Fluminense de Feira",
+   "fora": "Galícia",
+   "estadio": "Alberto Oliveira",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 14,
+   "rodada": 3,
+   "data": "2027-01-17",
+   "hora": "18:30",
+   "janela": null,
+   "casa": "Vitória",
+   "fora": "Porto",
+   "estadio": "Manoel Barradas",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 15,
+   "rodada": 3,
+   "data": "2027-01-17",
+   "hora": "21:00",
+   "janela": null,
+   "casa": "Juazeirense",
+   "fora": "Feira FC",
+   "estadio": "Adauto Moraes",
+   "cidade": "Juazeiro"
+  },
+  {
+   "ref": 16,
+   "rodada": 4,
+   "data": "2027-01-19",
+   "hora": "19:15",
+   "janela": null,
+   "casa": "Jequié",
+   "fora": "SSA FC",
+   "estadio": "Waldomiro Borges",
+   "cidade": "Jequié"
+  },
+  {
+   "ref": 17,
+   "rodada": 4,
+   "data": "2027-01-20",
+   "hora": "17:00",
+   "janela": null,
+   "casa": "Porto",
+   "fora": "Fluminense de Feira",
+   "estadio": "Agnaldo Bento",
+   "cidade": "Porto Seguro"
+  },
+  {
+   "ref": 18,
+   "rodada": 4,
+   "data": "2027-01-20",
+   "hora": "19:15",
+   "janela": null,
+   "casa": "Vitória",
+   "fora": "Jacuipense",
+   "estadio": "Manoel Barradas",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 19,
+   "rodada": 4,
+   "data": "2027-01-20",
+   "hora": "21:30",
+   "janela": null,
+   "casa": "Galícia",
+   "fora": "Feira FC",
+   "estadio": "Arena Cajueiro",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 20,
+   "rodada": 4,
+   "data": "2027-01-21",
+   "hora": "19:15",
+   "janela": null,
+   "casa": "Bahia",
+   "fora": "Juazeirense",
+   "estadio": "Arena Fonte Nova",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 21,
+   "rodada": 5,
+   "data": "2027-01-23",
+   "hora": null,
+   "janela": "23 ou 24/01/2027",
+   "casa": "Fluminense de Feira",
+   "fora": "Jequié",
+   "estadio": "Alberto Oliveira",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 22,
+   "rodada": 5,
+   "data": "2027-01-23",
+   "hora": null,
+   "janela": "23 ou 24/01/2027",
+   "casa": "Bahia",
+   "fora": "Vitória",
+   "estadio": "Arena Fonte Nova",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 23,
+   "rodada": 5,
+   "data": "2027-01-23",
+   "hora": null,
+   "janela": "23 ou 24/01/2027",
+   "casa": "Feira FC",
+   "fora": "Porto",
+   "estadio": "Arena Cajueiro",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 24,
+   "rodada": 5,
+   "data": "2027-01-23",
+   "hora": null,
+   "janela": "23 ou 24/01/2027",
+   "casa": "Jacuipense",
+   "fora": "Juazeirense",
+   "estadio": null,
+   "cidade": null
+  },
+  {
+   "ref": 25,
+   "rodada": 5,
+   "data": "2027-01-23",
+   "hora": null,
+   "janela": "23 ou 24/01/2027",
+   "casa": "SSA FC",
+   "fora": "Galícia",
+   "estadio": null,
+   "cidade": null
+  },
+  {
+   "ref": 26,
+   "rodada": 6,
+   "data": "2027-01-30",
+   "hora": null,
+   "janela": "30 ou 31/01/2027",
+   "casa": "Feira FC",
+   "fora": "Fluminense de Feira",
+   "estadio": "Arena Cajueiro",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 27,
+   "rodada": 6,
+   "data": "2027-01-30",
+   "hora": null,
+   "janela": "30 ou 31/01/2027",
+   "casa": "Porto",
+   "fora": "Bahia",
+   "estadio": "Agnaldo Bento",
+   "cidade": "Porto Seguro"
+  },
+  {
+   "ref": 28,
+   "rodada": 6,
+   "data": "2027-01-30",
+   "hora": null,
+   "janela": "30 ou 31/01/2027",
+   "casa": "Juazeirense",
+   "fora": "SSA FC",
+   "estadio": "Adauto Moraes",
+   "cidade": "Juazeiro"
+  },
+  {
+   "ref": 29,
+   "rodada": 6,
+   "data": "2027-01-30",
+   "hora": null,
+   "janela": "30 ou 31/01/2027",
+   "casa": "Galícia",
+   "fora": "Jacuipense",
+   "estadio": "Arena Cajueiro",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 30,
+   "rodada": 6,
+   "data": "2027-01-30",
+   "hora": null,
+   "janela": "30 ou 31/01/2027",
+   "casa": "Vitória",
+   "fora": "Jequié",
+   "estadio": "Manoel Barradas",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 31,
+   "rodada": 7,
+   "data": "2027-02-06",
+   "hora": null,
+   "janela": "6 ou 7/02/2027",
+   "casa": "Fluminense de Feira",
+   "fora": "Vitória",
+   "estadio": "Alberto Oliveira",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 32,
+   "rodada": 7,
+   "data": "2027-02-06",
+   "hora": null,
+   "janela": "6 ou 7/02/2027",
+   "casa": "Bahia",
+   "fora": "Galícia",
+   "estadio": "Arena Fonte Nova",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 33,
+   "rodada": 7,
+   "data": "2027-02-06",
+   "hora": null,
+   "janela": "6 ou 7/02/2027",
+   "casa": "Jacuipense",
+   "fora": "Feira FC",
+   "estadio": null,
+   "cidade": null
+  },
+  {
+   "ref": 34,
+   "rodada": 7,
+   "data": "2027-02-06",
+   "hora": null,
+   "janela": "6 ou 7/02/2027",
+   "casa": "Jequié",
+   "fora": "Juazeirense",
+   "estadio": "Waldomiro Borges",
+   "cidade": "Jequié"
+  },
+  {
+   "ref": 35,
+   "rodada": 7,
+   "data": "2027-02-06",
+   "hora": null,
+   "janela": "6 ou 7/02/2027",
+   "casa": "SSA FC",
+   "fora": "Porto",
+   "estadio": null,
+   "cidade": null
+  },
+  {
+   "ref": 36,
+   "rodada": 8,
+   "data": "2027-02-13",
+   "hora": null,
+   "janela": "13 ou 14/02/2027",
+   "casa": "Feira FC",
+   "fora": "Bahia",
+   "estadio": "Arena Cajueiro",
+   "cidade": "Feira de Santana"
+  },
+  {
+   "ref": 37,
+   "rodada": 8,
+   "data": "2027-02-13",
+   "hora": null,
+   "janela": "13 ou 14/02/2027",
+   "casa": "Jacuipense",
+   "fora": "Fluminense de Feira",
+   "estadio": null,
+   "cidade": null
+  },
+  {
+   "ref": 38,
+   "rodada": 8,
+   "data": "2027-02-13",
+   "hora": null,
+   "janela": "13 ou 14/02/2027",
+   "casa": "Porto",
+   "fora": "Jequié",
+   "estadio": "Agnaldo Bento",
+   "cidade": "Porto Seguro"
+  },
+  {
+   "ref": 39,
+   "rodada": 8,
+   "data": "2027-02-13",
+   "hora": null,
+   "janela": "13 ou 14/02/2027",
+   "casa": "Juazeirense",
+   "fora": "Galícia",
+   "estadio": "Adauto Moraes",
+   "cidade": "Juazeiro"
+  },
+  {
+   "ref": 40,
+   "rodada": 8,
+   "data": "2027-02-13",
+   "hora": null,
+   "janela": "13 ou 14/02/2027",
+   "casa": "Vitória",
+   "fora": "SSA FC",
+   "estadio": "Manoel Barradas",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 41,
+   "rodada": 9,
+   "data": "2027-02-21",
+   "hora": null,
+   "janela": null,
+   "casa": "Bahia",
+   "fora": "Fluminense de Feira",
+   "estadio": "Arena Fonte Nova",
+   "cidade": "Salvador"
+  },
+  {
+   "ref": 42,
+   "rodada": 9,
+   "data": "2027-02-21",
+   "hora": null,
+   "janela": null,
+   "casa": "Jequié",
+   "fora": "Jacuipense",
+   "estadio": "Waldomiro Borges",
+   "cidade": "Jequié"
+  },
+  {
+   "ref": 43,
+   "rodada": 9,
+   "data": "2027-02-21",
+   "hora": null,
+   "janela": null,
+   "casa": "Juazeirense",
+   "fora": "Porto",
+   "estadio": "Adauto Moraes",
+   "cidade": "Juazeiro"
+  },
+  {
+   "ref": 44,
+   "rodada": 9,
+   "data": "2027-02-21",
+   "hora": null,
+   "janela": null,
+   "casa": "SSA FC",
+   "fora": "Feira FC",
+   "estadio": null,
+   "cidade": null
+  },
+  {
+   "ref": 45,
+   "rodada": 9,
+   "data": "2027-02-21",
+   "hora": null,
+   "janela": null,
+   "casa": "Galícia",
+   "fora": "Vitória",
+   "estadio": "Arena Cajueiro",
+   "cidade": "Feira de Santana"
+  }
+ ]
+}

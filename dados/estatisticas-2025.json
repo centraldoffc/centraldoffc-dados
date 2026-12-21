@@ -1,0 +1,4 @@
+{
+ "_como_editar": "Estatísticas manuais da temporada 2025 por jogador dos outros times (chave = id no Transfermarkt, o mesmo dos cards em elencos-2027.json). Preencha por jogador: jogos, gols, assistencias, amarelos, vermelhos; goleiro também: semSofrer e golsSofridos. Quem não estiver aqui aparece zerado na ficha ao selecionar 2025.",
+ "jogadores": {}
+}

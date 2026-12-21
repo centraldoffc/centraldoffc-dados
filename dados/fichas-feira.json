@@ -1,0 +1,203 @@
+{
+ "_como_editar": "Ficha completa dos jogadores do Feira (chave = slug do apelido no endereço /scores/elenco/<slug>). Preenchido em 20/12/2026 a partir do Transfermarkt, só para quem foi identificado com confiança (nascimento/posição/nome conferidos). Quem não está aqui aparece só com os dados do cadastro. id = id no Transfermarkt (liga com transferencias.json).",
+ "jogadores": {
+  "guilherme-medina": {
+   "id": 552797,
+   "nomeCompleto": "Guilherme Medina Barcelos",
+   "posicao": "Goleiro",
+   "nascimento": "1998-02-15",
+   "naturalidade": "Rio Grande (Rio Grande do Sul)",
+   "altura": 1.86,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "janilson": {
+   "id": 878801,
+   "nomeCompleto": "Janilson Cabral da Paz",
+   "posicao": "Goleiro",
+   "nascimento": "1995-09-29",
+   "naturalidade": "Feira de Santana (Bahia)",
+   "altura": 1.91,
+   "pe": "Ambidestro",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "lima": {
+   "id": 209154,
+   "nomeCompleto": "Wanderson Lima da Cunha Costa",
+   "posicao": "Lateral direito",
+   "nascimento": "1995-02-09",
+   "naturalidade": "Goiânia (Goiás)",
+   "altura": 1.75,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "gui-bastos": {
+   "id": 939295,
+   "nomeCompleto": "Guilherme Bastos da Silva",
+   "posicao": "Lateral esquerdo",
+   "nascimento": "2003-06-25",
+   "naturalidade": "Iraquara (Bahia)",
+   "altura": 1.76,
+   "pe": "Esquerdo",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "vital": {
+   "id": 594762,
+   "nomeCompleto": "Johnatan Lucas da Silva Vital",
+   "posicao": "Zagueiro",
+   "nascimento": "1999-09-03",
+   "naturalidade": "Campina Grande",
+   "altura": 1.95,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "johnata-mister": {
+   "id": 1503163,
+   "nomeCompleto": "Johnata Rios de Souza",
+   "posicao": "Zagueiro",
+   "nascimento": "2000-06-21",
+   "naturalidade": null,
+   "altura": null,
+   "pe": null,
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "jardel": {
+   "id": 350388,
+   "nomeCompleto": "Jardel Anderson Monteiro Viana",
+   "posicao": "Volante",
+   "nascimento": "1996-09-10",
+   "naturalidade": null,
+   "altura": 1.83,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "gilberto": {
+   "id": 796768,
+   "nomeCompleto": "Gilberto Jesus dos Santos Junior",
+   "posicao": "Lateral esquerdo",
+   "nascimento": "1997-02-14",
+   "naturalidade": null,
+   "altura": null,
+   "pe": "Esquerdo",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "yuri-merlin": {
+   "id": 852751,
+   "nomeCompleto": "Yuri Merlim dos Santos Carvalho",
+   "posicao": "Meio-campista",
+   "nascimento": "1998-09-20",
+   "naturalidade": "São Paulo",
+   "altura": 1.74,
+   "pe": "Esquerdo",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "jonas": {
+   "id": 1008661,
+   "nomeCompleto": "Jonas Ferreira Moraes",
+   "posicao": "Meia atacante",
+   "nascimento": "1994-09-21",
+   "naturalidade": null,
+   "altura": null,
+   "pe": null,
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "wandinho": {
+   "id": 873910,
+   "nomeCompleto": "Wanderson Elias Alves Azevedo",
+   "posicao": "Ponta direita",
+   "nascimento": "1998-06-17",
+   "naturalidade": "Porto Alegre",
+   "altura": 1.73,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "kaynan": {
+   "id": 553061,
+   "nomeCompleto": "Kaynan Ribeiro Cruz",
+   "posicao": "Ponta direita",
+   "nascimento": "1997-07-16",
+   "naturalidade": "Salvador (Bahia)",
+   "altura": 1.68,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "victor-bruno": {
+   "id": 1466191,
+   "nomeCompleto": "Victor Bruno Francelino de Almeida",
+   "posicao": "Ponta esquerda",
+   "nascimento": "2001-05-17",
+   "naturalidade": null,
+   "altura": null,
+   "pe": null,
+   "contratoAte": "2027-06-30",
+   "valorMercado": null
+  },
+  "junior-mandacaru": {
+   "id": 792510,
+   "nomeCompleto": "Manoel Duarte de Souza Júnior",
+   "posicao": "Centroavante",
+   "nascimento": "1993-07-04",
+   "naturalidade": "João Pessoa (Paraíba)",
+   "altura": 1.73,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "bisneto": {
+   "id": 1152574,
+   "nomeCompleto": "Francisco Batista Bisneto",
+   "posicao": "Meia atacante",
+   "nascimento": "2000-04-17",
+   "naturalidade": null,
+   "altura": 1.75,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "giva": {
+   "id": 259857,
+   "nomeCompleto": "Givanildo Pulgas da Silva",
+   "posicao": "Centroavante",
+   "nascimento": "1993-01-03",
+   "naturalidade": "Cachoeira (Bahia)",
+   "altura": 1.86,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "rhuan-barbosa": {
+   "id": 1112241,
+   "nomeCompleto": "Rhuan Wallace Stoeberl Barboza",
+   "posicao": "Lateral esquerdo",
+   "nascimento": "1999-05-14",
+   "naturalidade": "Rio Negrinho (Santa Catarina)",
+   "altura": 1.78,
+   "pe": "Esquerdo",
+   "contratoAte": null,
+   "valorMercado": null
+  },
+  "joao-victor": {
+   "id": 1261166,
+   "nomeCompleto": "João Victor da Silva Dias",
+   "posicao": "Lateral esquerdo",
+   "nascimento": "2000-10-09",
+   "naturalidade": null,
+   "altura": 1.88,
+   "pe": "Esquerdo",
+   "contratoAte": null,
+   "valorMercado": null
+  }
+ }
+}

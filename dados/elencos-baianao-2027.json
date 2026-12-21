@@ -1,0 +1,2254 @@
+{
+ "temporada": 2027,
+ "fonte": "Transfermarkt + FotMob/anúncios (correção SSA/Jequié/Galícia), importado e organizado manualmente em 2026-12-20",
+ "times": {
+  "Bahia": [
+   {
+    "id": 387925,
+    "nome": "Ronaldo",
+    "numero": 1,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/387925-1543832595.jpg",
+    "pais": null
+   },
+   {
+    "id": 230014,
+    "nome": "Guido Herrera",
+    "numero": 17,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 34,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/230014-1771859930.jpg",
+    "pais": null
+   },
+   {
+    "id": 67144,
+    "nome": "Léo Vieira",
+    "numero": 22,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 36,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/67144-1634133119.jpg",
+    "pais": null
+   },
+   {
+    "id": 1109027,
+    "nome": "Victor",
+    "numero": 61,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 20,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1109027-1769163453.png",
+    "pais": null
+   },
+   {
+    "id": 1241022,
+    "nome": "Román Gómez",
+    "numero": 31,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 22,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1241022-1739826938.jpg",
+    "pais": null
+   },
+   {
+    "id": 676035,
+    "nome": "Luciano Juba",
+    "numero": 46,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/676035-1694193133.jpg",
+    "pais": null
+   },
+   {
+    "id": 1084816,
+    "nome": "Zé Guilherme",
+    "numero": 66,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 21,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1084816-1754959084.jpg",
+    "pais": null
+   },
+   {
+    "id": 534376,
+    "nome": "Marco Moreno",
+    "numero": 3,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 25,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/534376-1786995651.jpg",
+    "pais": null
+   },
+   {
+    "id": 524446,
+    "nome": "Kanu",
+    "numero": 4,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 29,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/524446-1771071945.png",
+    "pais": null
+   },
+   {
+    "id": 373446,
+    "nome": "David Duarte",
+    "numero": 33,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 31,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/373446-1599723818.jpg",
+    "pais": null
+   },
+   {
+    "id": 1220468,
+    "nome": "Luiz Gustavo",
+    "numero": 43,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 20,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1220468-1768996016.jpg",
+    "pais": null
+   },
+   {
+    "id": 980463,
+    "nome": "Marcos Victor",
+    "numero": 44,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 24,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/980463-1748479271.jpg",
+    "pais": null
+   },
+   {
+    "id": 1254082,
+    "nome": "Fredi Gomes",
+    "numero": 83,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 20,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1254082-1769167388.png",
+    "pais": null
+   },
+   {
+    "id": 625569,
+    "nome": "Nicolás Acevedo",
+    "numero": 5,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/625569-1748913870.jpg",
+    "pais": null
+   },
+   {
+    "id": 578872,
+    "nome": "Jean Lucas",
+    "numero": 6,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Central Midfield",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/578872-1666691882.jpg",
+    "pais": null
+   },
+   {
+    "id": 727751,
+    "nome": "Caio Alexandre",
+    "numero": 8,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/727751-1630778955.png",
+    "pais": null
+   },
+   {
+    "id": 52896,
+    "nome": "Everton Ribeiro",
+    "numero": 10,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 37,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/52896-1610006872.jpg",
+    "pais": null
+   },
+   {
+    "id": 468304,
+    "nome": "Rodrigo Nestor",
+    "numero": 11,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Central Midfield",
+    "idade": 26,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/468304-1770035471.jpg",
+    "pais": null
+   },
+   {
+    "id": 633212,
+    "nome": "Erick",
+    "numero": 14,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 29,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/633212-1598603032.jpg",
+    "pais": null
+   },
+   {
+    "id": 1036450,
+    "nome": "Lautaro López",
+    "numero": 18,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 21,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1036450-1742573484.png",
+    "pais": null
+   },
+   {
+    "id": 1044131,
+    "nome": "Roger Gabriel",
+    "numero": 80,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 19,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1044131-1769176570.png",
+    "pais": null
+   },
+   {
+    "id": 544259,
+    "nome": "Ademir",
+    "numero": 7,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 31,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/544259-1606987987.jpg",
+    "pais": null
+   },
+   {
+    "id": 888493,
+    "nome": "Alejo Veliz",
+    "numero": 9,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 23,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/888493-1674736266.JPG",
+    "pais": null
+   },
+   {
+    "id": 122155,
+    "nome": "Willian José",
+    "numero": 12,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 35,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/122155-1720075360.png",
+    "pais": null
+   },
+   {
+    "id": 482144,
+    "nome": "Michel Araújo",
+    "numero": 15,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/482144-1748913974.jpg",
+    "pais": null
+   },
+   {
+    "id": 936544,
+    "nome": "Erick Pulga",
+    "numero": 16,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 26,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/936544-1706875369.jpg",
+    "pais": null
+   },
+   {
+    "id": 984480,
+    "nome": "Mateo Sanabria",
+    "numero": 23,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 22,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/984480-1721935871.png",
+    "pais": null
+   },
+   {
+    "id": 205041,
+    "nome": "Everaldo",
+    "numero": 27,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 35,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/205041-1751719002.jpg",
+    "pais": null
+   },
+   {
+    "id": 1220614,
+    "nome": "Ruan Pablo",
+    "numero": 52,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 18,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1220614-1761654623.png",
+    "pais": null
+   },
+   {
+    "id": 1423021,
+    "nome": "Kauê Furquim",
+    "numero": 57,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 17,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1423021-1796264733.png",
+    "pais": null
+   },
+   {
+    "id": 1328021,
+    "nome": "Dell",
+    "numero": 89,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 18,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1328021-1761655044.png",
+    "pais": null
+   },
+   {
+    "id": 657746,
+    "nome": "Cristian Olivera",
+    "numero": 99,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 24,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/657746-1709932388.jpg",
+    "pais": null
+   }
+  ],
+  "Vitória": [
+   {
+    "id": 645602,
+    "nome": "Lucas Arcanjo",
+    "numero": 1,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/645602-1756951365.jpg",
+    "pais": null
+   },
+   {
+    "id": 740272,
+    "nome": "Fintelman",
+    "numero": 35,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 25,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 540963,
+    "nome": "Yuri Sena",
+    "numero": 71,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 25,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/540963-1663006394.jpg",
+    "pais": null
+   },
+   {
+    "id": 663578,
+    "nome": "Ramon",
+    "numero": 13,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 25,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/663578-1785749892.jpg",
+    "pais": null
+   },
+   {
+    "id": 432166,
+    "nome": "Luan Cândido",
+    "numero": 36,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 25,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/432166-1662650775.jpg",
+    "pais": null
+   },
+   {
+    "id": 887801,
+    "nome": "Nathan Mendes",
+    "numero": 45,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 24,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/887801-1662692466.jpg",
+    "pais": null
+   },
+   {
+    "id": 657387,
+    "nome": "Fabiano",
+    "numero": 70,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 26,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/657387-1705663208.png",
+    "pais": null
+   },
+   {
+    "id": 613641,
+    "nome": "Jamerson",
+    "numero": 83,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/613641-1679499822.jpg",
+    "pais": null
+   },
+   {
+    "id": 870778,
+    "nome": "Mateus Silva",
+    "numero": 98,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/870778-1685711841.jpg",
+    "pais": null
+   },
+   {
+    "id": 262851,
+    "nome": "Emanuel Brítez",
+    "numero": 2,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 34,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/262851-1785749545.jpg",
+    "pais": null
+   },
+   {
+    "id": 1316690,
+    "nome": "Darlan",
+    "numero": 3,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 23,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 607817,
+    "nome": "Camutanga",
+    "numero": 4,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 33,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/607817-1678905178.jpg",
+    "pais": null
+   },
+   {
+    "id": 646677,
+    "nome": "Riccieli",
+    "numero": 5,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/646677-1634205500.jpg",
+    "pais": null
+   },
+   {
+    "id": 603122,
+    "nome": "Cacá",
+    "numero": 25,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/603122-1760493152.jpg",
+    "pais": null
+   },
+   {
+    "id": 1223829,
+    "nome": "Edenilson",
+    "numero": 26,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 21,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1223829-1772736356.png",
+    "pais": null
+   },
+   {
+    "id": 371250,
+    "nome": "Edu Ribeiro",
+    "numero": 43,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 26,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/371250-1674432318.jpg",
+    "pais": null
+   },
+   {
+    "id": 323850,
+    "nome": "Zé Marcos",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/323850-1698671340.jpg",
+    "pais": null
+   },
+   {
+    "id": 360526,
+    "nome": "Emmanuel Martínez",
+    "numero": 6,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 32,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/360526-1785749161.jpg",
+    "pais": null
+   },
+   {
+    "id": 348354,
+    "nome": "Tomás Pochettino",
+    "numero": 8,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/348354-1644877968.png",
+    "pais": null
+   },
+   {
+    "id": 365368,
+    "nome": "Matheuzinho",
+    "numero": 10,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 29,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/365368-1785749982.jpg",
+    "pais": null
+   },
+   {
+    "id": 323954,
+    "nome": "Walace",
+    "numero": 15,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 31,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/323954-1661511672.jpg",
+    "pais": null
+   },
+   {
+    "id": 468332,
+    "nome": "Rúben Ismael",
+    "numero": 16,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/468332-1705663732.png",
+    "pais": null
+   },
+   {
+    "id": 691811,
+    "nome": "Dudu",
+    "numero": 21,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/691811-1683397765.jpg",
+    "pais": null
+   },
+   {
+    "id": 552242,
+    "nome": "Baralhas",
+    "numero": 44,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/552242-1756951248.jpg",
+    "pais": null
+   },
+   {
+    "id": 825780,
+    "nome": "Zé Vitor",
+    "numero": 88,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Central Midfield",
+    "idade": 26,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/825780-1674929981.jpg",
+    "pais": null
+   },
+   {
+    "id": 555310,
+    "nome": "Caíque Gonçalves",
+    "numero": 95,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 31,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/555310-1663785343.jpg",
+    "pais": null
+   },
+   {
+    "id": 740162,
+    "nome": "Dudu Miraíma",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Central Midfield",
+    "idade": 26,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/740162-1663016763.jpg",
+    "pais": null
+   },
+   {
+    "id": 1100071,
+    "nome": "Pablo",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 23,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 74758,
+    "nome": "Marinho",
+    "numero": 7,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 36,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/74758-1729175331.jpg",
+    "pais": null
+   },
+   {
+    "id": 979994,
+    "nome": "Alex Bruno",
+    "numero": 9,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 27,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1225755,
+    "nome": "Diego Tarzia",
+    "numero": 12,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 23,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1225755-1720466155.png",
+    "pais": null
+   },
+   {
+    "id": 608943,
+    "nome": "Lucas Silva",
+    "numero": 20,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/608943-1537365616.jpg",
+    "pais": null
+   },
+   {
+    "id": 642589,
+    "nome": "Fabri",
+    "numero": 23,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 26,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/642589-1701788278.jpg",
+    "pais": null
+   },
+   {
+    "id": 1519143,
+    "nome": "Anderson Pato",
+    "numero": 28,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 24,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 515638,
+    "nome": "Erick",
+    "numero": 33,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 29,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/515638-1662314037.jpg",
+    "pais": null
+   },
+   {
+    "id": 577407,
+    "nome": "Ignacio Laquintana",
+    "numero": 77,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/577407-1717523216.jpg",
+    "pais": null
+   },
+   {
+    "id": 404321,
+    "nome": "Renato Kayzer",
+    "numero": 79,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/404321-1600328011.jpg",
+    "pais": null
+   },
+   {
+    "id": 1093951,
+    "nome": "Renê",
+    "numero": 91,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 23,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1093951-1785749666.jpg",
+    "pais": null
+   }
+  ],
+  "Fluminense de Feira": [
+   {
+    "id": 550653,
+    "nome": "André Lucas",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 32,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/550653-1663237259.jpg",
+    "pais": null
+   },
+   {
+    "id": 95261,
+    "nome": "Fábio",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 36,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/95261-1669161347.jpg",
+    "pais": null
+   },
+   {
+    "id": 1505888,
+    "nome": "Guilherme Dias",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 19,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 891316,
+    "nome": "Pedro Antônio",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 24,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 800225,
+    "nome": "Cássio Santos",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 26,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 982255,
+    "nome": "Diego Bolt",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/982255-1706553727.png",
+    "pais": null
+   },
+   {
+    "id": 286264,
+    "nome": "Erick Daltro",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 33,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 798109,
+    "nome": "Gabriel Carioca",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 28,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 653905,
+    "nome": "Léo Simas",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/653905-1561054203.jpg",
+    "pais": null
+   },
+   {
+    "id": 976989,
+    "nome": "Rhuan",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 35,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 976681,
+    "nome": "Caíque Baiano",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 32,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1237950,
+    "nome": "Davi",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": 20,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1615315,
+    "nome": "Erick Henrique",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 19,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1094476,
+    "nome": "Kaique",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 866637,
+    "nome": "Sérgio Baiano",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 28,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 350016,
+    "nome": "William Mineiro",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 33,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 979424,
+    "nome": "Mariano",
+    "numero": 13,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 28,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 186579,
+    "nome": "Claudinei",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 38,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/s_186579_2863_2012_2.jpg",
+    "pais": null
+   },
+   {
+    "id": 665988,
+    "nome": "João Grilo",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 34,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 159820,
+    "nome": "Jô",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 37,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1221730,
+    "nome": "Kauan Jesus",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1500739,
+    "nome": "Liedson",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1083105,
+    "nome": "Luan Freitas",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 23,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1083105-1784764407.jpeg",
+    "pais": null
+   },
+   {
+    "id": 1222307,
+    "nome": "Marquinhos",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": 22,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1093680,
+    "nome": "Thierry",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1094906,
+    "nome": "Pedro Lima",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Central Midfield",
+    "idade": 23,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1355402,
+    "nome": "Dudu",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": 19,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 680379,
+    "nome": "Gustavo Custódio",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 29,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/680379-1699056902.jpg",
+    "pais": null
+   },
+   {
+    "id": 1220390,
+    "nome": "Marcinho",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 23,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 992060,
+    "nome": "Tiago Recife",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 34,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 658603,
+    "nome": "Zé Gatinha",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 29,
+    "foto": null,
+    "pais": null
+   }
+  ],
+  "Galícia": [
+   {
+    "id": -31,
+    "nome": "Patyêgo",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -32,
+    "nome": "Pedro Henz",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -33,
+    "nome": "Adriel",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -34,
+    "nome": "Jairo",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -35,
+    "nome": "Kainandro",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -36,
+    "nome": "Vytor",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 520459,
+    "nome": "William",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/520459-1649958930.png",
+    "pais": null
+   },
+   {
+    "id": -37,
+    "nome": "Abraão",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -38,
+    "nome": "Feijão",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -39,
+    "nome": "Guilherme Barrozo",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -40,
+    "nome": "Jorge Mendes",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -41,
+    "nome": "Nickson",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1501586,
+    "nome": "Sandro",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -42,
+    "nome": "Deivinho",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -43,
+    "nome": "Eric",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -44,
+    "nome": "Geovane Itinga",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1501583,
+    "nome": "Ivisson",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -45,
+    "nome": "Leozinho",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -49,
+    "nome": "Lucas Silva",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": 32,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -46,
+    "nome": "Rickson",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -47,
+    "nome": "Tatá",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -48,
+    "nome": "Vlademir Everton",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   }
+  ],
+  "Jacuipense": [
+   {
+    "id": 889817,
+    "nome": "Marcelo",
+    "numero": 1,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 30,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1082827,
+    "nome": "Eric Santos",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 22,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 889807,
+    "nome": "Italo Pezão",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 25,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 975482,
+    "nome": "Hugo Moura",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 26,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 642593,
+    "nome": "Vicente",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 31,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/642593-1663005294.jpg",
+    "pais": null
+   },
+   {
+    "id": 1365450,
+    "nome": "Vicente",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 27,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 680404,
+    "nome": "Railon",
+    "numero": 3,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 32,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/680404-1664380837.jpg",
+    "pais": null
+   },
+   {
+    "id": 542072,
+    "nome": "Weverton",
+    "numero": 4,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/542072-1759497830.jpg",
+    "pais": null
+   },
+   {
+    "id": 1091998,
+    "nome": "Aisley",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 23,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1558891,
+    "nome": "Cauã Roseira",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": 20,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1220392,
+    "nome": "Daniel Costa",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 21,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1220392-1769167440.png",
+    "pais": null
+   },
+   {
+    "id": 1094182,
+    "nome": "Jhones Germano",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 22,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 688873,
+    "nome": "Matheus Cabral",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 27,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 692905,
+    "nome": "Gabriel Pereira",
+    "numero": 8,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 29,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 684234,
+    "nome": "Guilherme Rend",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/684234-1598364503.jpg",
+    "pais": null
+   },
+   {
+    "id": 982982,
+    "nome": "Luan Rodrigues",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/982982-1667751363.jpg",
+    "pais": null
+   },
+   {
+    "id": 1082636,
+    "nome": "Mizael Junior",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Central Midfield",
+    "idade": 22,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/1082636-1670980989.jpeg",
+    "pais": null
+   },
+   {
+    "id": 976599,
+    "nome": "Vinícius Amaral",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 25,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 739418,
+    "nome": "Ruan Nascimento",
+    "numero": 6,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 25,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/739418-1678904829.jpg",
+    "pais": null
+   },
+   {
+    "id": 979509,
+    "nome": "Alison Daniel",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 27,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 578633,
+    "nome": "Flavinho",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 28,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/578633-1543834203.jpg",
+    "pais": null
+   },
+   {
+    "id": 1501581,
+    "nome": "João Pedro",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 18,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 982646,
+    "nome": "William",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 24,
+    "foto": null,
+    "pais": null
+   }
+  ],
+  "Jequié": [
+   {
+    "id": -15,
+    "nome": "João Victor",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -16,
+    "nome": "Lucão",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -17,
+    "nome": "Othon",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -18,
+    "nome": "Cristian Lucca",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -19,
+    "nome": "Diego Mota",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -20,
+    "nome": "Gustavo Rissi",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -21,
+    "nome": "Luis Fernando",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -22,
+    "nome": "Rikelmy",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -23,
+    "nome": "Talys da Silva",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -24,
+    "nome": "Bruno Menezes",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -25,
+    "nome": "França",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -26,
+    "nome": "Henrique Lordelo",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1378937,
+    "nome": "Kauê",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -27,
+    "nome": "Patrick",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 373173,
+    "nome": "Romarinho",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 34,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -28,
+    "nome": "Joesley",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -29,
+    "nome": "Luan Viana",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -30,
+    "nome": "Thiaguinho",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 374413,
+    "nome": "Wesley Pionteck",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/374413-1663784393.jpg",
+    "pais": null
+   },
+   {
+    "id": 1122779,
+    "nome": "Wesley Pratti",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 25,
+    "foto": null,
+    "pais": null
+   }
+  ],
+  "Juazeirense": [
+   {
+    "id": 554310,
+    "nome": "Pedro Campanelli",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 31,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1098073,
+    "nome": "Thiago Santos",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 36,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1039255,
+    "nome": "Breno",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 24,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 538130,
+    "nome": "Daniel Nazaré",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 37,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 906773,
+    "nome": "Felipe Vasconcelos",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 25,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 984055,
+    "nome": "Rafael Mandacaru",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Right-Back",
+    "idade": 27,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1228461,
+    "nome": "Murilo Rian",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 93178,
+    "nome": "Victor Ramos",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 37,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/93178-1682386439.jpg",
+    "pais": null
+   },
+   {
+    "id": 935711,
+    "nome": "Zé Romário",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 32,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 665693,
+    "nome": "Arthur Caculé",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 34,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1221202,
+    "nome": "Bino",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 26,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1432186,
+    "nome": "Breno Rayck",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 129125,
+    "nome": "Elivélton",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 34,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/s_129125_221_2010_1.jpg",
+    "pais": null
+   },
+   {
+    "id": 302735,
+    "nome": "Juninho Tardelli",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 43,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 742132,
+    "nome": "Waguinho",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 42,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 68851,
+    "nome": "Adriano Pardal",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 39,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/68851-1703285700.jpg",
+    "pais": null
+   },
+   {
+    "id": 1558941,
+    "nome": "Antoniano",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Left Winger",
+    "idade": 19,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 604096,
+    "nome": "Ceará",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 29,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1165479,
+    "nome": "Diki",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 26,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1094619,
+    "nome": "Marcos Adriel",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": 23,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1029803,
+    "nome": "Wesley",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 22,
+    "foto": null,
+    "pais": null
+   }
+  ],
+  "Porto": [
+   {
+    "id": 1231997,
+    "nome": "Guilherme",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 23,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 799200,
+    "nome": "Matheus Refundini",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 27,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/799200-1678886483.jpg",
+    "pais": null
+   },
+   {
+    "id": 729592,
+    "nome": "Thiago Passos",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 40,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1503261,
+    "nome": "Victor Hugo",
+    "numero": null,
+    "posicao": "Goleiro",
+    "posicaoDetalhada": "Goalkeeper",
+    "idade": 20,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 987570,
+    "nome": "Caio",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 26,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1018610,
+    "nome": "Dijalma",
+    "numero": null,
+    "posicao": "Lateral",
+    "posicaoDetalhada": "Left-Back",
+    "idade": 23,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 980903,
+    "nome": "Anderson Bandeira",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 33,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 492919,
+    "nome": "Breno Cézar",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 31,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 801260,
+    "nome": "Erick Ferreira",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 26,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 525536,
+    "nome": "Everton Dias",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": "Centre-Back",
+    "idade": 31,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1501580,
+    "nome": "Arthur",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": 19,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1365182,
+    "nome": "Bruno Ferreira",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Defensive Midfield",
+    "idade": 25,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 258368,
+    "nome": "Geovani",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 33,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/258368-1619362179.jpg",
+    "pais": null
+   },
+   {
+    "id": 1366435,
+    "nome": "Léo Gomes",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 26,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1238737,
+    "nome": "Vini",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": "Attacking Midfield",
+    "idade": 26,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1096821,
+    "nome": "Danilinho",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Right Winger",
+    "idade": 24,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1501579,
+    "nome": "Diogo",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": 18,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1010297,
+    "nome": "Firmino",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 30,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1083097,
+    "nome": "Gustavo Kawã",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": 22,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 1508620,
+    "nome": "Hélio",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": 21,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 492925,
+    "nome": "João Gabriel",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 30,
+    "foto": "https://img.a.transfermarkt.technology/portrait/big/492925-1619362266.jpg",
+    "pais": null
+   }
+  ],
+  "SSA FC": [
+   {
+    "id": -1,
+    "nome": "Edi Carlos",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -2,
+    "nome": "Eduardo Brito",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -3,
+    "nome": "Gabriel Gomes",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -4,
+    "nome": "Luis Guilherme",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -5,
+    "nome": "Maikon",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -6,
+    "nome": "Tiago Barbosa",
+    "numero": null,
+    "posicao": "Zagueiro",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -7,
+    "nome": "André",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -8,
+    "nome": "Marcelinho",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -9,
+    "nome": "Natan Maciel",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -10,
+    "nome": "Reinaldo",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -11,
+    "nome": "Yan",
+    "numero": null,
+    "posicao": "Meia",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": 866990,
+    "nome": "Bravo",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": "Centre-Forward",
+    "idade": 32,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -12,
+    "nome": "Gustavo",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -13,
+    "nome": "Henrique Fonseca",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   },
+   {
+    "id": -14,
+    "nome": "Ruan Levine",
+    "numero": null,
+    "posicao": "Atacante",
+    "posicaoDetalhada": null,
+    "idade": null,
+    "foto": null,
+    "pais": null
+   }
+  ]
+ }
+}
