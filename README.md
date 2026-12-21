@@ -94,3 +94,5 @@ estimativa = 15% do orçamento, parâmetro de jogo). `ligas.json` lista 172
 competições; estaduais agrupam os clubes do banco por UF (não é a lista
 oficial de participantes) e copas/continentais aguardam lista oficial.
 Foto segue 73%: a fonte não publica foto de ~5,6 mil jogadores.
+
+`jogadores.json` virou manifesto das partes `jogadores-1/2/3.json` (limite de tamanho do GitHub): baixe as três e concatene.

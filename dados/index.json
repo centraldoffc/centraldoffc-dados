@@ -76,15 +76,33 @@
    "url": "https://centraldoffc.vercel.app/dados/fotos-2026.json"
   },
   {
+   "arquivo": "jogadores-1.json",
+   "registros": 7000,
+   "bytes": 2566441,
+   "url": "https://centraldoffc.vercel.app/dados/jogadores-1.json"
+  },
+  {
+   "arquivo": "jogadores-2.json",
+   "registros": 7000,
+   "bytes": 2357173,
+   "url": "https://centraldoffc.vercel.app/dados/jogadores-2.json"
+  },
+  {
+   "arquivo": "jogadores-3.json",
+   "registros": 6699,
+   "bytes": 2281655,
+   "url": "https://centraldoffc.vercel.app/dados/jogadores-3.json"
+  },
+  {
    "arquivo": "jogadores-mercado.json",
-   "registros": 20647,
-   "bytes": 7193675,
+   "registros": 3,
+   "bytes": 297,
    "url": "https://centraldoffc.vercel.app/dados/jogadores-mercado.json"
   },
   {
    "arquivo": "jogadores.json",
-   "registros": 20699,
-   "bytes": 7205267,
+   "registros": 4,
+   "bytes": 428,
    "url": "https://centraldoffc.vercel.app/dados/jogadores.json"
   },
   {
