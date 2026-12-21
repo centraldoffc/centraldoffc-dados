@@ -1,1 +1,128 @@
-{"nome":"Central do FFC — Banco de Dados","atualizadoEm":"2026-12-21","descricao":"Dados puros (JSON) de jogadores, clubes, técnicos, elencos, fichas, transferências, estatísticas, jogos e tabelas usados no Reconstruindo, no Carreira e no Scores.","arquivos":[{"arquivo":"base-feira.json","registros":22,"bytes":3852,"url":"https://centraldoffc.vercel.app/dados/base-feira.json"},{"arquivo":"clubes-reconstruindo.json","registros":562,"bytes":132628,"url":"https://centraldoffc.vercel.app/dados/clubes-reconstruindo.json"},{"arquivo":"clubes.json","registros":2384,"bytes":516868,"url":"https://centraldoffc.vercel.app/dados/clubes.json"},{"arquivo":"elencos-baianao-2027.json","registros":3,"bytes":49027,"url":"https://centraldoffc.vercel.app/dados/elencos-baianao-2027.json"},{"arquivo":"estatisticas-2025.json","registros":2,"bytes":361,"url":"https://centraldoffc.vercel.app/dados/estatisticas-2025.json"},{"arquivo":"estatisticas-2026.json","registros":2,"bytes":361,"url":"https://centraldoffc.vercel.app/dados/estatisticas-2026.json"},{"arquivo":"estatisticas-2027.json","registros":2,"bytes":420,"url":"https://centraldoffc.vercel.app/dados/estatisticas-2027.json"},{"arquivo":"estatisticas-jogadores.json","registros":2,"bytes":560781,"url":"https://centraldoffc.vercel.app/dados/estatisticas-jogadores.json"},{"arquivo":"feira-2027.json","registros":30,"bytes":6496,"url":"https://centraldoffc.vercel.app/dados/feira-2027.json"},{"arquivo":"feira-supabase-jogadores.json","registros":30,"bytes":10449,"url":"https://centraldoffc.vercel.app/dados/feira-supabase-jogadores.json"},{"arquivo":"fichas-feira.json","registros":2,"bytes":5307,"url":"https://centraldoffc.vercel.app/dados/fichas-feira.json"},{"arquivo":"fotos-2026.json","registros":29,"bytes":3481,"url":"https://centraldoffc.vercel.app/dados/fotos-2026.json"},{"arquivo":"jogadores-mercado.json","registros":8658,"bytes":2533977,"url":"https://centraldoffc.vercel.app/dados/jogadores-mercado.json"},{"arquivo":"jogadores.json","registros":8710,"bytes":2709969,"url":"https://centraldoffc.vercel.app/dados/jogadores.json"},{"arquivo":"jogos-serie-b-2026.json","registros":51,"bytes":85312,"url":"https://centraldoffc.vercel.app/dados/jogos-serie-b-2026.json"},{"arquivo":"tabela-baianao-2027-fbf.json","registros":5,"bytes":10149,"url":"https://centraldoffc.vercel.app/dados/tabela-baianao-2027-fbf.json"},{"arquivo":"tabela-serie-b-2026.json","registros":7,"bytes":3072,"url":"https://centraldoffc.vercel.app/dados/tabela-serie-b-2026.json"},{"arquivo":"tecnicos.json","registros":963,"bytes":179032,"url":"https://centraldoffc.vercel.app/dados/tecnicos.json"},{"arquivo":"transferencias.json","registros":2,"bytes":211816,"url":"https://centraldoffc.vercel.app/dados/transferencias.json"}]}
+{
+ "nome": "Central do FFC — Banco de Dados",
+ "atualizadoEm": "2026-12-21",
+ "descricao": "Dados puros (JSON) de jogadores, clubes, técnicos, ligas, elencos, fichas, transferências, estatísticas, jogos e tabelas usados no Reconstruindo, no Copero BR, no Scores e no novo modo carreira.",
+ "arquivos": [
+  {
+   "arquivo": "base-feira.json",
+   "registros": 22,
+   "bytes": 3852,
+   "url": "https://centraldoffc.vercel.app/dados/base-feira.json"
+  },
+  {
+   "arquivo": "clubes-reconstruindo.json",
+   "registros": 562,
+   "bytes": 132628,
+   "url": "https://centraldoffc.vercel.app/dados/clubes-reconstruindo.json"
+  },
+  {
+   "arquivo": "clubes.json",
+   "registros": 2384,
+   "bytes": 619484,
+   "url": "https://centraldoffc.vercel.app/dados/clubes.json"
+  },
+  {
+   "arquivo": "elencos-baianao-2027.json",
+   "registros": 3,
+   "bytes": 49027,
+   "url": "https://centraldoffc.vercel.app/dados/elencos-baianao-2027.json"
+  },
+  {
+   "arquivo": "estatisticas-2025.json",
+   "registros": 2,
+   "bytes": 361,
+   "url": "https://centraldoffc.vercel.app/dados/estatisticas-2025.json"
+  },
+  {
+   "arquivo": "estatisticas-2026.json",
+   "registros": 2,
+   "bytes": 361,
+   "url": "https://centraldoffc.vercel.app/dados/estatisticas-2026.json"
+  },
+  {
+   "arquivo": "estatisticas-2027.json",
+   "registros": 2,
+   "bytes": 420,
+   "url": "https://centraldoffc.vercel.app/dados/estatisticas-2027.json"
+  },
+  {
+   "arquivo": "estatisticas-jogadores.json",
+   "registros": 2,
+   "bytes": 560781,
+   "url": "https://centraldoffc.vercel.app/dados/estatisticas-jogadores.json"
+  },
+  {
+   "arquivo": "feira-2027.json",
+   "registros": 30,
+   "bytes": 6598,
+   "url": "https://centraldoffc.vercel.app/dados/feira-2027.json"
+  },
+  {
+   "arquivo": "feira-supabase-jogadores.json",
+   "registros": 30,
+   "bytes": 10551,
+   "url": "https://centraldoffc.vercel.app/dados/feira-supabase-jogadores.json"
+  },
+  {
+   "arquivo": "fichas-feira.json",
+   "registros": 2,
+   "bytes": 5307,
+   "url": "https://centraldoffc.vercel.app/dados/fichas-feira.json"
+  },
+  {
+   "arquivo": "fotos-2026.json",
+   "registros": 29,
+   "bytes": 3481,
+   "url": "https://centraldoffc.vercel.app/dados/fotos-2026.json"
+  },
+  {
+   "arquivo": "jogadores-mercado.json",
+   "registros": 20647,
+   "bytes": 7193675,
+   "url": "https://centraldoffc.vercel.app/dados/jogadores-mercado.json"
+  },
+  {
+   "arquivo": "jogadores.json",
+   "registros": 20699,
+   "bytes": 7205267,
+   "url": "https://centraldoffc.vercel.app/dados/jogadores.json"
+  },
+  {
+   "arquivo": "jogos-serie-b-2026.json",
+   "registros": 51,
+   "bytes": 85312,
+   "url": "https://centraldoffc.vercel.app/dados/jogos-serie-b-2026.json"
+  },
+  {
+   "arquivo": "ligas.json",
+   "descricao": "Competições/ligas: Brasil A/B/C/D, 27 estaduais, copas e ligas de fora, com clubes",
+   "registros": 172,
+   "bytes": 86297,
+   "url": "https://centraldoffc.vercel.app/dados/ligas.json"
+  },
+  {
+   "arquivo": "tabela-baianao-2027-fbf.json",
+   "registros": 5,
+   "bytes": 10149,
+   "url": "https://centraldoffc.vercel.app/dados/tabela-baianao-2027-fbf.json"
+  },
+  {
+   "arquivo": "tabela-serie-b-2026.json",
+   "registros": 7,
+   "bytes": 3072,
+   "url": "https://centraldoffc.vercel.app/dados/tabela-serie-b-2026.json"
+  },
+  {
+   "arquivo": "tecnicos.json",
+   "registros": 982,
+   "bytes": 183318,
+   "url": "https://centraldoffc.vercel.app/dados/tecnicos.json"
+  },
+  {
+   "arquivo": "transferencias.json",
+   "registros": 2,
+   "bytes": 211816,
+   "url": "https://centraldoffc.vercel.app/dados/transferencias.json"
+  }
+ ]
+}

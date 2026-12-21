@@ -30,14 +30,15 @@ const jogadores = await (await fetch('https://centraldoffc.vercel.app/dados/joga
 | Arquivo | Conteúdo | Registros |
 |---|---|---|
 | `index.json` | Índice: arquivos, contagens, tamanhos e URLs | — |
-| `jogadores.json` | Todos os jogadores (mercado + Feira 2027 + base do Feira), campo `origem` | 8.710 |
-| `jogadores-mercado.json` | Mercado do Reconstruindo: nome, posição, clube, idade, valor (EUR), foto | 8.658 |
+| `jogadores.json` | Todos os jogadores (mercado + Feira 2027 + base do Feira), campo `origem` | 20.699 |
+| `jogadores-mercado.json` | Mercado do Reconstruindo: nome, posição, clube, idade, valor (EUR), foto | 20.647 |
 | `feira-2027.json` | Elenco oficial do Feira Forte Club 2027 | 30 |
 | `base-feira.json` | Sub-20 do Feira (Calangos do Sertão) | 22 |
 | `feira-supabase-jogadores.json` | Export da tabela `jogadores` do Supabase (Scores/Gerenciar) | 30 |
 | `clubes.json` | Clubes do Carreira enriquecidos com dados do Reconstruindo (técnico, caixa, orçamento) | 2.384 |
 | `clubes-reconstruindo.json` | Clubes do Reconstruindo (escudo, divisão, técnico, orçamento/caixa) | 562 |
-| `tecnicos.json` | Técnicos (nome, clube, país, foto) | 963 |
+| `tecnicos.json` | Técnicos (nome, clube, país, foto) | 982 |
+| `ligas.json` | Competições: Série A/B/C/D, 27 estaduais, copas, ligas de fora (clubes por liga) | 172 |
 | `elencos-baianao-2027.json` | Elencos curados dos clubes do Baianão 2027 (Scores) | 9 clubes |
 | `fichas-feira.json` | Fichas de jogadores do Feira (Scores) | — |
 | `transferencias.json` | Histórico de transferências por jogador (Scores) | — |
@@ -80,3 +81,16 @@ Os dados nascem no repositório do site (`centraldoffc/centraldoffc`):
 `web/public/games/dados.js`, `web/public/games/clubes-carreira.js` e `web/src/data/*.json`,
 mais a tabela `jogadores` do Supabase. Ao atualizar lá, regenerar este banco e republicar
 os JSONs em `web/public/dados/` do site (é o que alimenta os endpoints acima).
+
+## Expansão 2026-12-21 (modo carreira)
+
+Elencos completados via Transfermarkt API (teto 30/clube): 20.699 jogadores,
+775 clubes com elenco (602 com 25+), Brasil A/B completos, C 16/20 e D 39/96
+com 25+ (restante é elenco curto na fonte), 115 clubes estaduais, Argentina e
+ligas grandes completas. Campos novos em parte dos jogadores:
+`nacionalidade`, `pe`, `alturaCm`, `contratoAte`. Clubes ganharam
+`estadio`/`capacidade` (381 principais), `tecnico` (928) e `caixa` (2.368,
+estimativa = 15% do orçamento, parâmetro de jogo). `ligas.json` lista 172
+competições; estaduais agrupam os clubes do banco por UF (não é a lista
+oficial de participantes) e copas/continentais aguardam lista oficial.
+Foto segue 73%: a fonte não publica foto de ~5,6 mil jogadores.
