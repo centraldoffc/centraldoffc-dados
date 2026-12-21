@@ -126,6 +126,12 @@
    "url": "https://centraldoffc.vercel.app/dados/ligas.json"
   },
   {
+   "arquivo": "patrocinios-clubes.json",
+   "registros": 2384,
+   "bytes": 415328,
+   "url": "https://centraldoffc.vercel.app/dados/patrocinios-clubes.json"
+  },
+  {
    "arquivo": "patrocinios.json",
    "descricao": "Master/fornecedor Série A/B e Baianão, naming rights, veículos de imprensa e faixas estimadas",
    "registros": 50,
