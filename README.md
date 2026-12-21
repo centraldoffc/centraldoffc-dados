@@ -30,10 +30,10 @@ const jogadores = await (await fetch('https://centraldoffc.vercel.app/dados/joga
 | Arquivo | Conteúdo | Registros |
 |---|---|---|
 | `index.json` | Índice: arquivos, contagens, tamanhos e URLs | — |
-| `jogadores.json` | Todos os jogadores (mercado + Feira 2027 + base do Feira), campo `origem` | 8.715 |
+| `jogadores.json` | Todos os jogadores (mercado + Feira 2027 + base do Feira), campo `origem` | 8.710 |
 | `jogadores-mercado.json` | Mercado do Reconstruindo: nome, posição, clube, idade, valor (EUR), foto | 8.658 |
 | `feira-2027.json` | Elenco oficial do Feira Forte Club 2027 | 30 |
-| `base-feira.json` | Sub-20 do Feira (Calangos do Sertão) | 27 |
+| `base-feira.json` | Sub-20 do Feira (Calangos do Sertão) | 22 |
 | `feira-supabase-jogadores.json` | Export da tabela `jogadores` do Supabase (Scores/Gerenciar) | 30 |
 | `clubes.json` | Clubes do Carreira enriquecidos com dados do Reconstruindo (técnico, caixa, orçamento) | 2.384 |
 | `clubes-reconstruindo.json` | Clubes do Reconstruindo (escudo, divisão, técnico, orçamento/caixa) | 562 |
