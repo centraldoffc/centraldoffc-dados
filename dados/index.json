@@ -1,7 +1,7 @@
 {
  "nome": "Central do FFC — Banco de Dados",
  "atualizadoEm": "2026-12-21",
- "descricao": "Dados puros (JSON) de jogadores, clubes, técnicos, ligas, elencos, fichas, transferências, estatísticas, jogos e tabelas usados no Reconstruindo, no Copero BR, no Scores e no novo modo carreira.",
+ "descricao": "Dados puros (JSON) de jogadores, clubes, técnicos, ligas, elencos, fichas, transferências, estatísticas, jogos, tabelas, patrocínios, regulamentos e finanças usados no Reconstruindo, no Copero BR, no Scores e no Manager Central.",
  "arquivos": [
   {
    "arquivo": "base-feira.json",
@@ -70,6 +70,13 @@
    "url": "https://centraldoffc.vercel.app/dados/fichas-feira.json"
   },
   {
+   "arquivo": "financas.json",
+   "descricao": "Taxas BCB (Selic/CDI/crédito PJ), empréstimo bancário (estimativa) e faixas salariais por divisão",
+   "registros": 13,
+   "bytes": 7644,
+   "url": "https://centraldoffc.vercel.app/dados/financas.json"
+  },
+  {
    "arquivo": "fotos-2026.json",
    "registros": 29,
    "bytes": 3481,
@@ -117,6 +124,20 @@
    "registros": 172,
    "bytes": 86297,
    "url": "https://centraldoffc.vercel.app/dados/ligas.json"
+  },
+  {
+   "arquivo": "patrocinios.json",
+   "descricao": "Master/fornecedor Série A/B e Baianão, naming rights, veículos de imprensa e faixas estimadas",
+   "registros": 50,
+   "bytes": 24020,
+   "url": "https://centraldoffc.vercel.app/dados/patrocinios.json"
+  },
+  {
+   "arquivo": "regulamentos.json",
+   "descricao": "Formato oficial/resumido das ligas: Brasil A–D, Baianão (FBF), estaduais e principais ligas do exterior",
+   "registros": 35,
+   "bytes": 14149,
+   "url": "https://centraldoffc.vercel.app/dados/regulamentos.json"
   },
   {
    "arquivo": "tabela-baianao-2027-fbf.json",

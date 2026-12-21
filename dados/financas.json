@@ -1,0 +1,351 @@
+{
+ "nome": "Finanças — Central do FFC (Manager Central)",
+ "atualizadoEm": "2026-12-21",
+ "aviso": "Taxas de referência públicas (Banco Central) + parâmetros de jogo rotulados 'estimativa'. Não é oferta de crédito nem dado oficial de clube.",
+ "referenciasBrasil": [
+  {
+   "indicador": "Selic (meta)",
+   "valorAA": 13.75,
+   "data": "2026-12-09",
+   "obs": "Copom manteve; próxima decisão 27/01/2027",
+   "fonte": "Banco Central/Copom via imprensa"
+  },
+  {
+   "indicador": "CDI",
+   "valorAA": 13.65,
+   "data": "2026-12-14",
+   "obs": "~1,07% ao mês",
+   "fonte": "mercado/BCB via imprensa"
+  },
+  {
+   "indicador": "Crédito livre PJ — taxa média novas operações",
+   "valorAA": 25.08,
+   "data": "2026-10",
+   "fonte": "BCB/SGS via imprensa"
+  },
+  {
+   "indicador": "Capital de giro até 365 dias (PJ)",
+   "valorAA": 25.17,
+   "data": "2026-10",
+   "fonte": "BCB/SGS série 20722"
+  },
+  {
+   "indicador": "Capital de giro acima de 365 dias (PJ)",
+   "valorAA": 23.72,
+   "data": "2026-10",
+   "fonte": "BCB/SGS via imprensa"
+  },
+  {
+   "indicador": "Desconto de duplicatas/recebíveis (PJ)",
+   "valorAA": 18.28,
+   "data": "2026-10",
+   "fonte": "BCB/SGS série 20719"
+  },
+  {
+   "indicador": "Antecipação de faturas de cartão (PJ)",
+   "valorAA": 15.24,
+   "data": "2026-10",
+   "fonte": "BCB/SGS série 20721"
+  },
+  {
+   "indicador": "Conta garantida (PJ)",
+   "valorAA": 56.14,
+   "data": "2026-10",
+   "fonte": "BCB/SGS série 20726"
+  },
+  {
+   "indicador": "Cheque especial PJ",
+   "valorAA": 365.78,
+   "data": "2026-10",
+   "fonte": "BCB/SGS série 20727"
+  },
+  {
+   "indicador": "Pronampe (teto)",
+   "valorAA": 19.75,
+   "data": "2026-12",
+   "obs": "Selic + 6 p.p.; prazo até 72 meses, carência até 12; limite 30% da receita bruta do ano anterior (Lei 13.999) — voltado a micro/pequenas empresas",
+   "fonte": "Lei 13.999 via imprensa"
+  },
+  {
+   "indicador": "Cartão BNDES",
+   "valorAM": 1.82,
+   "data": "2026-12",
+   "obs": "~24,2% a.a.; até 48 parcelas",
+   "fonte": "BNDES via imprensa"
+  },
+  {
+   "indicador": "Inadimplência crédito livre PJ",
+   "valorPct": 4.25,
+   "data": "2026-10",
+   "fonte": "BCB/SGS série 21086"
+  },
+  {
+   "indicador": "Salário mínimo 2026",
+   "valorBRL": 1621,
+   "data": "2026",
+   "fonte": "governo federal via imprensa"
+  }
+ ],
+ "emprestimoBancarioJogo": {
+  "tipo": "estimativa (parâmetro de jogo ancorado nas taxas BCB acima)",
+  "modalidades": [
+   {
+    "nome": "Capital de giro com garantia (recebíveis/direitos de TV)",
+    "taxaMensalPct": [
+     1.4,
+     2.1
+    ],
+    "prazoMeses": [
+     12,
+     60
+    ],
+    "garantia": "cessão de recebíveis (TV/patrocínio/bilheteria), aval dos dirigentes/SAF",
+    "obs": "clube grande com TV previsível paga perto do piso"
+   },
+   {
+    "nome": "Capital de giro sem garantia real",
+    "taxaMensalPct": [
+     2.0,
+     3.5
+    ],
+    "prazoMeses": [
+     6,
+     36
+    ],
+    "garantia": "aval/fiança, fluxo de caixa",
+    "obs": "clube pequeno/estadual tende ao teto ou é negado"
+   },
+   {
+    "nome": "Antecipação de recebíveis (TV/patrocínio)",
+    "taxaMensalPct": [
+     1.1,
+     1.8
+    ],
+    "prazoMeses": [
+     3,
+     12
+    ],
+    "garantia": "o próprio recebível",
+    "obs": "comum p/ fechar folha no meio da temporada"
+   },
+   {
+    "nome": "Conta garantida / cheque especial PJ",
+    "taxaMensalPct": [
+     4,
+     13.5
+    ],
+    "prazoMeses": [
+     1,
+     12
+    ],
+    "garantia": "limite rotativo",
+    "obs": "emergência; custo altíssimo (BCB out/2026)"
+   },
+   {
+    "nome": "Linha incentivada tipo Pronampe/BNDES",
+    "taxaMensalPct": [
+     1.2,
+     1.6
+    ],
+    "prazoMeses": [
+     36,
+     72
+    ],
+    "garantia": "fundo garantidor (FGI/FGO) + aval",
+    "obs": "só p/ clube-empresa pequeno que se enquadre; teto Selic+6"
+   }
+  ],
+  "limiteSugeridoPorDivisaoMiBRL": [
+   {
+    "divisao": "Série A (gigante)",
+    "limite": [
+     50,
+     300
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "divisao": "Série A (médio/pequeno)",
+    "limite": [
+     10,
+     60
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "divisao": "Série B",
+    "limite": [
+     3,
+     25
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "divisao": "Série C",
+    "limite": [
+     0.5,
+     5
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "divisao": "Série D / estadual (ex.: Baianão)",
+    "limite": [
+     0.05,
+     1.5
+    ],
+    "tipo": "estimativa"
+   }
+  ],
+  "regrasSugeridas": [
+   "juros mensais compostos sobre o saldo; parcela mensal (Price/SAC simplificado)",
+   "atraso: multa + juros de mora e bloqueio de novas contratações no jogo (estimativa)",
+   "garantia executada se inadimplir 3 meses: penhora de cota de TV/patrocínio (estimativa de jogo)",
+   "limite cresce com receita recorrente (TV+patrocínio) e cai com rebaixamento"
+  ]
+ },
+ "salarios": {
+  "fonteMedia": "ANRESF/CBF Academy, contratos da 1ª janela de 2026, via ESPN (divulgado dez/2026)",
+  "mediaPorDivisao": [
+   {
+    "divisao": "Série A",
+    "mediaAnualMiBRL": 1.71,
+    "mediaMensalMilBRL": 143,
+    "duracaoMediaContratoMeses": 22
+   },
+   {
+    "divisao": "Série B",
+    "mediaAnualMiBRL": 0.318,
+    "mediaMensalMilBRL": 26.5,
+    "duracaoMediaContratoMeses": null
+   },
+   {
+    "divisao": "Série C",
+    "mediaAnualMiBRL": 0.121,
+    "mediaMensalMilBRL": 9.8,
+    "duracaoMediaContratoMeses": null
+   },
+   {
+    "divisao": "Série D",
+    "mediaAnualMiBRL": 0.044,
+    "mediaMensalMilBRL": 3.7,
+    "duracaoMediaContratoMeses": 9
+   },
+   {
+    "divisao": "Sem divisão nacional",
+    "mediaAnualMiBRL": 0.035,
+    "mediaMensalMilBRL": 2.9,
+    "duracaoMediaContratoMeses": 5.6
+   }
+  ],
+  "faixasEstimadasMensaisMilBRL": [
+   {
+    "perfil": "estrela Série A (topo)",
+    "faixa": [
+     500,
+     1800
+    ],
+    "tipo": "estimativa divulgada na imprensa"
+   },
+   {
+    "perfil": "titular regular Série A",
+    "faixa": [
+     100,
+     300
+    ],
+    "tipo": "estimativa divulgada na imprensa"
+   },
+   {
+    "perfil": "composição/reserva Série A",
+    "faixa": [
+     30,
+     60
+    ],
+    "tipo": "estimativa divulgada na imprensa"
+   },
+   {
+    "perfil": "titular Série B",
+    "faixa": [
+     30,
+     100
+    ],
+    "tipo": "estimativa divulgada na imprensa"
+   },
+   {
+    "perfil": "titular Série C",
+    "faixa": [
+     8,
+     40
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "perfil": "titular Série D",
+    "faixa": [
+     3,
+     15
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "perfil": "estadual pequeno (Baianão, fora Bahia/Vitória)",
+    "faixa": [
+     1.6,
+     10
+    ],
+    "tipo": "estimativa (piso = salário mínimo 2026)"
+   }
+  ],
+  "folhaMensalEstimadaMiBRL": [
+   {
+    "divisao": "Série A (gigante)",
+    "faixa": [
+     15,
+     35
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "divisao": "Série A (médio/pequeno)",
+    "faixa": [
+     4,
+     12
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "divisao": "Série B",
+    "faixa": [
+     1.5,
+     5
+    ],
+    "tipo": "estimativa (imprensa 2026: Fortaleza ~R$5 mi, Ceará ~R$4,5 mi, Sport/Goiás ~R$3,5 mi)"
+   },
+   {
+    "divisao": "Série C",
+    "faixa": [
+     0.4,
+     1.5
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "divisao": "Série D",
+    "faixa": [
+     0.15,
+     0.6
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "divisao": "Estadual pequeno (Baianão)",
+    "faixa": [
+     0.05,
+     0.4
+    ],
+    "tipo": "estimativa"
+   }
+  ],
+  "obs": "Média é puxada pelos salários altos; mediana é bem menor. Direito de imagem, luvas e premiações ficam fora do salário CLT em muitos contratos (não incluídos nas médias acima)."
+ }
+}

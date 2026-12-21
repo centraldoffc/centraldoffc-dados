@@ -96,3 +96,20 @@ oficial de participantes) e copas/continentais aguardam lista oficial.
 Foto segue 73%: a fonte não publica foto de ~5,6 mil jogadores.
 
 `jogadores.json` virou manifesto das partes `jogadores-1/2/3.json` (limite de tamanho do GitHub): baixe as três e concatene.
+
+## Expansão 2026-12-21 (Manager Central: patrocínios, regulamentos, finanças)
+
+- `patrocinios.json` — master/fornecedor dos 20 da Série A e masters dos 20 da
+  Série B (2026), Baianão 2027, naming rights das ligas, veículos de imprensa
+  esportiva e faixas estimadas rotuladas. Valor só quando divulgado na
+  imprensa. Aviso: a MP 1.394/2026 proibiu bets e seu patrocínio (marcas
+  retiradas até 05/10/2026) — status de vários contratos é incerto.
+- `regulamentos.json` — formato das ligas (32): Brasil A/B/C/D no formato
+  CBF 2026 (C/D em transição até 2028), Copa do Brasil, Baianão conforme a
+  FBF, estadual genérico rotulado e principais ligas do exterior; fonte por
+  liga, "formato simplificado" onde varia.
+- `financas.json` — referências públicas do Banco Central (Selic 13,75% em
+  09/12/2026, CDI 13,65%, crédito livre PJ 25,08% a.a. e capital de giro
+  25,17% a.a. em out/2026, Pronampe/BNDES), parâmetros de empréstimo
+  bancário p/ o jogo (estimativa) e salários médios por divisão
+  (ANRESF/CBF Academy 2026 via ESPN) + faixas estimadas rotuladas.

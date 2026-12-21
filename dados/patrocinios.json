@@ -1,0 +1,895 @@
+{
+ "nome": "Patrocínios — Central do FFC (Manager Central)",
+ "atualizadoEm": "2026-12-21",
+ "temporadaReferencia": 2026,
+ "aviso": "Valores só quando divulgados na imprensa (campo valorTipo); o resto é null ou faixa rotulada 'estimativa' — nunca oficial. ATENÇÃO: a MP 1.394/2026 (25/09/2026) proibiu apostas de quota fixa e sua publicidade/patrocínio, com retirada das marcas até 05/10/2026; a maioria dos masters abaixo era de bets e o status/substituto em dez/2026 é incerto em vários clubes — trate como 'contrato anunciado em 2026', não como vigente garantido.",
+ "fontes": [
+  "MKT Esportivo — maiores patrocínios 2026 e fornecedoras do Brasileirão 2026",
+  "Adnews — bets nos masters da Série A (13/20)",
+  "Máquina do Esporte — masters da Série B 2026",
+  "Futebol Interior/NC News — MP 1.394 e naming rights CBF (out/2026)",
+  "Mundo do Marketing — estaduais 2026 (Bahia/Bmg, Vitória/Skokka, Paulistão Casas Bahia)",
+  "FBF (Baianão)"
+ ],
+ "clubesSerieA": [
+  {
+   "clube": "Flamengo",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Betano",
+   "valorMasterAnualMiBRL": 268.5,
+   "valorTipo": "divulgado na imprensa",
+   "contratoAte": "2028",
+   "fornecedorMaterial": "Adidas",
+   "obs": "maior master do Brasil; imprensa dez/2026 relata suspensão após MP 1.394/2026, sem confirmação oficial"
+  },
+  {
+   "clube": "Corinthians",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Esportes da Sorte",
+   "valorMasterAnualMiBRL": 150,
+   "valorTipo": "divulgado na imprensa",
+   "contratoAte": "2029",
+   "fornecedorMaterial": "Nike",
+   "obs": "fixo; até R$200 mi/ano com metas (renovação fev/2026)"
+  },
+  {
+   "clube": "Palmeiras",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Sportingbet",
+   "valorMasterAnualMiBRL": 100,
+   "valorTipo": "divulgado na imprensa",
+   "contratoAte": "2027 (+1 opção)",
+   "fornecedorMaterial": "Puma",
+   "obs": "fixo; até R$170 mi/ano com bônus"
+  },
+  {
+   "clube": "São Paulo",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Superbet",
+   "valorMasterAnualMiBRL": 95,
+   "valorTipo": "divulgado na imprensa",
+   "contratoAte": "2030",
+   "fornecedorMaterial": "New Balance",
+   "obs": "fixo 2026, progressivo; média ~R$113 mi/ano; imprensa relata troca de marca no fim de 2026 (Superscore) em disputa"
+  },
+  {
+   "clube": "Fluminense",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Superbet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Puma",
+   "obs": "valor não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Vasco",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Sportingbet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Nike",
+   "obs": "valor não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Botafogo",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Vbet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Reebok",
+   "obs": "valor não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Atlético-MG",
+   "divisao": "Série A",
+   "patrocinadorMaster": "H2bet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Nike",
+   "obs": "valor não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Cruzeiro",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Betnacional",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Adidas",
+   "obs": "valor não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Santos",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Novibet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Umbro",
+   "obs": "valor não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Athletico-PR",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Viva Sorte Bet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Umbro",
+   "obs": "valor não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Vitória",
+   "divisao": "Série A",
+   "patrocinadorMaster": "7K (Bet7K)",
+   "valorMasterAnualMiBRL": 20,
+   "valorTipo": "divulgado na imprensa",
+   "contratoAte": "2027",
+   "fornecedorMaterial": "Volt",
+   "obs": "~R$20 mi/ano reportado; Skokka entrou em jan/2026 como patrocinador (master do feminino)"
+  },
+  {
+   "clube": "Remo",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Vaidebet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Volt",
+   "obs": "valor não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Bahia",
+   "divisao": "Série A",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Puma",
+   "obs": "sem master no início de 2026 (Viva Sorte Bet saiu jan/2026, era ~R$40 mi/ano); ponte curta Esportiva Bet abr–jul/2026 reportada; Banco Bmg nas costas até 2028"
+  },
+  {
+   "clube": "Grêmio",
+   "divisao": "Série A",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Umbro (transição p/ New Balance em 2026, segundo imprensa)",
+   "obs": "começou 2026 sem master confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Internacional",
+   "divisao": "Série A",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Adidas",
+   "obs": "começou 2026 sem master; modelo rotativo reportado no 2º semestre (ex.: Speedmax Pneus em jogos pontuais)"
+  },
+  {
+   "clube": "Bragantino",
+   "divisao": "Série A",
+   "patrocinadorMaster": "Red Bull (dona do clube)",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Puma",
+   "obs": "marca do grupo proprietário no nome/uniforme"
+  },
+  {
+   "clube": "Chapecoense",
+   "divisao": "Série A",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Kappa",
+   "obs": "master não confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Coritiba",
+   "divisao": "Série A",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Diadora",
+   "obs": "começou 2026 sem master confirmado nas fontes consultadas"
+  },
+  {
+   "clube": "Mirassol",
+   "divisao": "Série A",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "contratoAte": null,
+   "fornecedorMaterial": "Athleta",
+   "obs": "master não confirmado nas fontes consultadas"
+  }
+ ],
+ "clubesSerieB": [
+  {
+   "clube": "Ceará",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Esportes da Sorte",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Fortaleza",
+   "divisao": "Série B",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "sem master confirmado no levantamento de 2026"
+  },
+  {
+   "clube": "Juventude",
+   "divisao": "Série B",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "sem master confirmado no levantamento de 2026"
+  },
+  {
+   "clube": "Novorizontino",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Pagol Bet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Vila Nova",
+   "divisao": "Série B",
+   "patrocinadorMaster": "GingaBet → BYD (concessionária, out/2026)",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Atlético-GO",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Blaze",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Botafogo-SP",
+   "divisao": "Série B",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "sem master confirmado no levantamento de 2026"
+  },
+  {
+   "clube": "Criciúma",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Bolsa de Aposta (até fim de 2026)",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Cuiabá",
+   "divisao": "Série B",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "sem master confirmado no levantamento de 2026"
+  },
+  {
+   "clube": "Goiás",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Viva Sorte Bet (encerrado antes da MP; em negociação out/2026)",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Náutico",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Esportes da Sorte",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Sport",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Betnacional → Banlek (jogo pontual, out/2026)",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "América-MG",
+   "divisao": "Série B",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "sem master confirmado no levantamento de 2026"
+  },
+  {
+   "clube": "Athletic",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Betnacional → Esquadrão 1909 (loja do clube, out/2026)",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Avaí",
+   "divisao": "Série B",
+   "patrocinadorMaster": "1 Pra 1 Bet",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "CRB",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Bolsa de Aposta",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Londrina",
+   "divisao": "Série B",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "sem master confirmado no levantamento de 2026"
+  },
+  {
+   "clube": "Operário-PR",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Espaço Smart",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "Ponte Preta",
+   "divisao": "Série B",
+   "patrocinadorMaster": "GingaBet → Crear Empreendimentos (out/2026)",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  },
+  {
+   "clube": "São Bernardo",
+   "divisao": "Série B",
+   "patrocinadorMaster": "Magnum Bank/SCD",
+   "valorMasterAnualMiBRL": null,
+   "valorTipo": null,
+   "fornecedorMaterial": null,
+   "obs": "master conforme levantamento fev–out/2026; valor/fornecedor não confirmados nas fontes consultadas"
+  }
+ ],
+ "clubesBaianao2027": [
+  {
+   "clube": "Bahia",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": "Puma",
+   "faixaEstimadaMasterAnualMiBRL": [
+    20,
+    60
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "ver Série A; faixa estimativa"
+  },
+  {
+   "clube": "Vitória",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": "7K / Skokka (2026, ver Série A)",
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": "Volt",
+   "faixaEstimadaMasterAnualMiBRL": [
+    10,
+    25
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "valores reportados na imprensa p/ 2026; status pós-MP incerto"
+  },
+  {
+   "clube": "Fluminense de Feira",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": null,
+   "faixaEstimadaMasterAnualMiBRL": [
+    0.2,
+    3
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "sem master/fornecedor confirmados em fonte pública consultada; faixa é estimativa de jogo p/ clube estadual pequeno"
+  },
+  {
+   "clube": "Feira Forte Club",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": null,
+   "faixaEstimadaMasterAnualMiBRL": [
+    0.05,
+    1.5
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "sem master/fornecedor confirmados em fonte pública consultada; faixa é estimativa de jogo p/ clube estadual pequeno"
+  },
+  {
+   "clube": "Galícia",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": null,
+   "faixaEstimadaMasterAnualMiBRL": [
+    0.05,
+    1.5
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "sem master/fornecedor confirmados em fonte pública consultada; faixa é estimativa de jogo p/ clube estadual pequeno"
+  },
+  {
+   "clube": "Jacuipense",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": null,
+   "faixaEstimadaMasterAnualMiBRL": [
+    0.2,
+    3
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "sem master/fornecedor confirmados em fonte pública consultada; faixa é estimativa de jogo p/ clube estadual pequeno"
+  },
+  {
+   "clube": "Jequié",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": null,
+   "faixaEstimadaMasterAnualMiBRL": [
+    0.2,
+    3
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "sem master/fornecedor confirmados em fonte pública consultada; faixa é estimativa de jogo p/ clube estadual pequeno"
+  },
+  {
+   "clube": "Juazeirense",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": null,
+   "faixaEstimadaMasterAnualMiBRL": [
+    0.2,
+    3
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "sem master/fornecedor confirmados em fonte pública consultada; faixa é estimativa de jogo p/ clube estadual pequeno"
+  },
+  {
+   "clube": "Porto",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": null,
+   "faixaEstimadaMasterAnualMiBRL": [
+    0.05,
+    1.5
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "sem master/fornecedor confirmados em fonte pública consultada; faixa é estimativa de jogo p/ clube estadual pequeno"
+  },
+  {
+   "clube": "SSA FC",
+   "competicao": "Baianão Série A 2027",
+   "patrocinadorMaster": null,
+   "valorMasterAnualMiBRL": null,
+   "fornecedorMaterial": null,
+   "faixaEstimadaMasterAnualMiBRL": [
+    0.05,
+    1.5
+   ],
+   "faixaTipo": "estimativa",
+   "obs": "sem master/fornecedor confirmados em fonte pública consultada; faixa é estimativa de jogo p/ clube estadual pequeno"
+  }
+ ],
+ "ligas": [
+  {
+   "liga": "Brasileirão Série A",
+   "namingRights": "Betano (desde 2024; marcas retiradas out/2026 por força da MP 1.394)",
+   "valorAnualMiBRL": null,
+   "faixaEstimadaAnualMiBRL": [
+    70,
+    80
+   ],
+   "faixaTipo": "estimativa divulgada na imprensa",
+   "fonte": "imprensa 2024–2026"
+  },
+  {
+   "liga": "Copa do Brasil",
+   "namingRights": "Betano (desde 2023; idem MP)",
+   "valorAnualMiBRL": null,
+   "fonte": "CBF/imprensa"
+  },
+  {
+   "liga": "Brasileirão Série B",
+   "namingRights": "Superbet em 2025; não mantido no início de 2026",
+   "valorAnualMiBRL": null,
+   "fonte": "imprensa"
+  },
+  {
+   "liga": "Supercopa do Brasil",
+   "namingRights": "Betano (Supercopa Rei; idem MP)",
+   "valorAnualMiBRL": null,
+   "fonte": "imprensa"
+  },
+  {
+   "liga": "Baianão",
+   "namingRights": null,
+   "patrocinadorOficial2026": "Esportiva Bet (anunciado; fonte secundária, confirmar na FBF)",
+   "valorAnualMiBRL": null,
+   "faixaEstimadaAnualMiBRL": [
+    0.5,
+    5
+   ],
+   "faixaTipo": "estimativa",
+   "fonte": "imprensa regional/FBF"
+  },
+  {
+   "liga": "Paulistão",
+   "namingRights": "Casas Bahia (2026)",
+   "valorAnualMiBRL": null,
+   "fonte": "FPF/imprensa"
+  },
+  {
+   "liga": "CONMEBOL Libertadores / Sul-Americana",
+   "namingRights": null,
+   "patrocinadores": "patrocinadores oficiais CONMEBOL (rodízio por ciclo); bets em camisas de clubes",
+   "valorAnualMiBRL": null,
+   "fonte": "CONMEBOL (formato simplificado)"
+  }
+ ],
+ "fornecedoresMaterial": {
+  "serieA2026": {
+   "Puma": [
+    "Bahia",
+    "Fluminense",
+    "Palmeiras",
+    "Bragantino"
+   ],
+   "Nike": [
+    "Atlético-MG",
+    "Corinthians",
+    "Vasco"
+   ],
+   "Adidas": [
+    "Cruzeiro",
+    "Flamengo",
+    "Internacional"
+   ],
+   "Umbro": [
+    "Athletico-PR",
+    "Grêmio (transição)",
+    "Santos"
+   ],
+   "Volt": [
+    "Remo",
+    "Vitória"
+   ],
+   "New Balance": [
+    "São Paulo"
+   ],
+   "Reebok": [
+    "Botafogo"
+   ],
+   "Diadora": [
+    "Coritiba"
+   ],
+   "Athleta": [
+    "Mirassol"
+   ],
+   "Kappa": [
+    "Chapecoense"
+   ]
+  },
+  "valoresDivulgadosMiBRL": [
+   {
+    "clube": "Corinthians",
+    "marca": "Nike",
+    "valorAnual": 89,
+    "tipo": "divulgado na imprensa"
+   },
+   {
+    "clube": "São Paulo",
+    "marca": "New Balance",
+    "valorAnual": 60,
+    "tipo": "divulgado na imprensa (aprox.)"
+   },
+   {
+    "clube": "Palmeiras",
+    "marca": "Puma",
+    "valorAnual": 50,
+    "tipo": "divulgado na imprensa"
+   }
+  ],
+  "faixasEstimadasAnuaisMiBRL": [
+   {
+    "porte": "gigante Série A",
+    "faixa": [
+     40,
+     90
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "porte": "grande/médio Série A",
+    "faixa": [
+     8,
+     40
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "porte": "Série B",
+    "faixa": [
+     1,
+     10
+    ],
+    "tipo": "estimativa"
+   },
+   {
+    "porte": "estadual pequeno (Baianão)",
+    "faixa": [
+     0.05,
+     1
+    ],
+    "tipo": "estimativa"
+   }
+  ]
+ },
+ "faixasEstimadasMasterAnuaisMiBRL": [
+  {
+   "porte": "gigante nacional (top-4)",
+   "faixa": [
+    95,
+    270
+   ],
+   "tipo": "estimativa ancorada nos contratos divulgados"
+  },
+  {
+   "porte": "grande Série A",
+   "faixa": [
+    20,
+    80
+   ],
+   "tipo": "estimativa"
+  },
+  {
+   "porte": "médio/pequeno Série A",
+   "faixa": [
+    8,
+    30
+   ],
+   "tipo": "estimativa"
+  },
+  {
+   "porte": "Série B",
+   "faixa": [
+    2,
+    15
+   ],
+   "tipo": "estimativa"
+  },
+  {
+   "porte": "Série C",
+   "faixa": [
+    0.5,
+    4
+   ],
+   "tipo": "estimativa"
+  },
+  {
+   "porte": "Série D / estadual",
+   "faixa": [
+    0.05,
+    1.5
+   ],
+   "tipo": "estimativa"
+  }
+ ],
+ "espacosCamisa": [
+  {
+   "espaco": "master (peito)",
+   "pesoRelativo": 1.0
+  },
+  {
+   "espaco": "costas superior",
+   "pesoRelativo": 0.35
+  },
+  {
+   "espaco": "barra frontal",
+   "pesoRelativo": 0.25
+  },
+  {
+   "espaco": "manga",
+   "pesoRelativo": 0.15
+  },
+  {
+   "espaco": "calção",
+   "pesoRelativo": 0.1
+  },
+  {
+   "espaco": "treino",
+   "pesoRelativo": 0.2
+  }
+ ],
+ "espacosNota": "pesos relativos = estimativa de jogo, calibrada em exemplos divulgados (ex.: Flamengo/Ademicon barra R$14 mi, Shopee manga R$12 mi, GAC calção R$12,5 mi/ano)",
+ "veiculosImprensa": [
+  {
+   "nome": "TV Globo / ge.globo",
+   "tipo": "TV aberta + portal",
+   "alcance": "nacional",
+   "obs": "Brasileirão/Copa/seleção; maior audiência"
+  },
+  {
+   "nome": "SporTV",
+   "tipo": "TV fechada",
+   "alcance": "nacional",
+   "obs": "canal esportivo do Grupo Globo"
+  },
+  {
+   "nome": "Premiere",
+   "tipo": "pay-per-view/streaming",
+   "alcance": "nacional",
+   "obs": "jogos do Brasileirão A/B"
+  },
+  {
+   "nome": "CazéTV",
+   "tipo": "streaming/YouTube",
+   "alcance": "nacional (digital)",
+   "obs": "estaduais (ex.: Paulistão), Copa, eventos"
+  },
+  {
+   "nome": "ESPN (Disney)",
+   "tipo": "TV fechada + streaming",
+   "alcance": "nacional",
+   "obs": "Libertadores, ligas europeias"
+  },
+  {
+   "nome": "TNT Sports / Max",
+   "tipo": "TV fechada + streaming",
+   "alcance": "nacional",
+   "obs": "Champions, Paulistão (histórico)"
+  },
+  {
+   "nome": "Amazon Prime Video",
+   "tipo": "streaming",
+   "alcance": "nacional",
+   "obs": "pacotes de jogos (Copa do Brasil/Brasileirão em ciclos recentes)"
+  },
+  {
+   "nome": "Record",
+   "tipo": "TV aberta",
+   "alcance": "nacional",
+   "obs": "Paulistão e pacotes recentes do Brasileirão"
+  },
+  {
+   "nome": "Band",
+   "tipo": "TV aberta",
+   "alcance": "nacional",
+   "obs": "Séries C/D 2026 (acordo CBF, até 81 jogos)"
+  },
+  {
+   "nome": "SBT",
+   "tipo": "TV aberta",
+   "alcance": "nacional",
+   "obs": "Champions (histórico), copas"
+  },
+  {
+   "nome": "UOL Esporte / Folha",
+   "tipo": "portal",
+   "alcance": "nacional",
+   "obs": "notícias e colunas"
+  },
+  {
+   "nome": "Lance!",
+   "tipo": "portal/jornal",
+   "alcance": "nacional",
+   "obs": "notícias e rankings de patrocínio"
+  },
+  {
+   "nome": "Placar",
+   "tipo": "revista/portal",
+   "alcance": "nacional",
+   "obs": "revista esportiva tradicional"
+  },
+  {
+   "nome": "Máquina do Esporte / MKT Esportivo",
+   "tipo": "portal especializado",
+   "alcance": "nacional (negócios do esporte)",
+   "obs": "patrocínios e marketing esportivo"
+  },
+  {
+   "nome": "Rádio Itatiaia",
+   "tipo": "rádio",
+   "alcance": "MG/nacional digital",
+   "obs": "referência em MG"
+  },
+  {
+   "nome": "Rádio Gaúcha",
+   "tipo": "rádio",
+   "alcance": "RS/nacional digital",
+   "obs": "referência no RS"
+  },
+  {
+   "nome": "Jovem Pan Esportes",
+   "tipo": "rádio/YouTube",
+   "alcance": "nacional",
+   "obs": "debates e transmissões"
+  },
+  {
+   "nome": "TV Bahia (Rede Bahia)",
+   "tipo": "TV aberta regional",
+   "alcance": "Bahia",
+   "obs": "afiliada Globo; Baianão e clubes baianos"
+  },
+  {
+   "nome": "Bahia Notícias",
+   "tipo": "portal regional",
+   "alcance": "Bahia",
+   "obs": "cobertura dos clubes baianos"
+  },
+  {
+   "nome": "Correio (BA)",
+   "tipo": "portal/jornal regional",
+   "alcance": "Bahia",
+   "obs": "cobertura esportiva baiana"
+  },
+  {
+   "nome": "Rádio Sociedade da Bahia",
+   "tipo": "rádio regional",
+   "alcance": "Bahia",
+   "obs": "transmissões de Bahia/Vitória"
+  },
+  {
+   "nome": "Central do FFC",
+   "tipo": "página digital (Instagram/site)",
+   "alcance": "Feira de Santana/Baianão",
+   "obs": "cobertura do Feira Forte Club e do futebol de Feira"
+  }
+ ]
+}
