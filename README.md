@@ -30,8 +30,8 @@ const jogadores = await (await fetch('https://centraldoffc.vercel.app/dados/joga
 | Arquivo | Conteúdo | Registros |
 |---|---|---|
 | `index.json` | Índice: arquivos, contagens, tamanhos e URLs | — |
-| `jogadores.json` | Todos os jogadores (mercado + Feira 2027 + base do Feira), campo `origem` | 20.699 |
-| `jogadores-mercado.json` | Mercado do Reconstruindo: nome, posição, clube, idade, valor (EUR), foto | 20.647 |
+| `jogadores.json` | Todos os jogadores (mercado + Feira 2027 + base do Feira), campo `origem` | 20.698 |
+| `jogadores-mercado.json` | Mercado do Reconstruindo: nome, posição, clube, idade, valor (EUR), foto | 20.646 |
 | `feira-2027.json` | Elenco oficial do Feira Forte Club 2027 | 30 |
 | `base-feira.json` | Sub-20 do Feira (Calangos do Sertão) | 22 |
 | `feira-supabase-jogadores.json` | Export da tabela `jogadores` do Supabase (Scores/Gerenciar) | 30 |
@@ -55,7 +55,11 @@ const jogadores = await (await fetch('https://centraldoffc.vercel.app/dados/joga
 `setor`, `det` (posição detalhada), `clube`, `uf`, `paisClube`, `divisao`, `idade`,
 `valorEUR` (valor de mercado real em euros; `0` = custo zero/sem valor publicado),
 `foto` (URL ou `null`), `overall` (força interna dos jogos, estimativa — não é dado oficial),
-`origem` (`mercado` | `feira-2027` | `base-feira`).
+`origem` (`mercado` | `feira-2027` | `base-feira`), `noClubeDesde`/`noClubeDesdeFonte`
+(chegada real ao clube atual — data ou ano — só quando há ficha confiável:
+Transfermarkt, `estatisticas-jogadores.json` ou `transferencias.json`; ausente =
+sem registro confiável, não inventar tempo de clube/carinho; `noClubeDesdeMinimo`
+= chegou naquele ano ou antes). Correção 22/12/2026: 19.431/20.698 com fonte.
 
 **Clube** (`clubes.json`): `nome`, `pais`, `uf`, `cidade`, `divisao`, `nivel` (1–10, interno),
 `escudo` (URL), `orc` (orçamento anual estimado, R$ milhões), `caixa` (caixa de contratações

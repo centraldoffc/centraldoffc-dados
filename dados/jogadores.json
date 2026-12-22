@@ -1,10 +1,10 @@
 {
- "total": 20699,
- "descricao": "Jogadores em partes (limite de tamanho do GitHub). Baixe todas as partes e concatene. Mercado = origem mercado; feira-2027/base-feira dentro das partes.",
+ "total": 20698,
+ "descricao": "Jogadores em partes (limite de tamanho do GitHub). Baixe todas as partes e concatene. Mercado = origem mercado; feira-2027/base-feira dentro das partes. noClubeDesde/noClubeDesdeFonte = chegada real ao clube atual quando ha ficha confiavel (transfermarkt/estatisticas-jogadores/transferencias); ausente = sem registro confiavel, nao inventar tempo de clube/carinho.",
  "partes": [
   {
    "arquivo": "jogadores-1.json",
-   "registros": 7000
+   "registros": 6999
   },
   {
    "arquivo": "jogadores-2.json",
@@ -15,5 +15,5 @@
    "registros": 6699
   }
  ],
- "atualizadoEm": "2026-12-21"
+ "atualizadoEm": "2026-12-22"
 }

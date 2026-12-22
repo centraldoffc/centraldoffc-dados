@@ -11,7 +11,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 30,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/387925-1543832595.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 230014,
@@ -21,7 +23,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 34,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/230014-1771859930.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-07-10",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 67144,
@@ -31,7 +35,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 36,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/67144-1634133119.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1109027,
@@ -41,7 +47,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 20,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1109027-1769163453.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-01-01",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1241022,
@@ -51,7 +59,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 22,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1241022-1739826938.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 676035,
@@ -61,7 +71,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/676035-1694193133.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1084816,
@@ -71,7 +83,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 21,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1084816-1754959084.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 534376,
@@ -81,7 +95,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 25,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/534376-1786995651.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 524446,
@@ -91,7 +107,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 29,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/524446-1771071945.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 373446,
@@ -101,7 +119,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 31,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/373446-1599723818.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1220468,
@@ -111,7 +131,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 20,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1220468-1768996016.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 980463,
@@ -121,7 +143,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 24,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/980463-1748479271.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1254082,
@@ -131,7 +155,10 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 20,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1254082-1769167388.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 625569,
@@ -141,7 +168,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/625569-1748913870.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 578872,
@@ -151,7 +180,9 @@
     "posicaoDetalhada": "Central Midfield",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/578872-1666691882.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 727751,
@@ -161,7 +192,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/727751-1630778955.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 52896,
@@ -171,7 +204,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 37,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/52896-1610006872.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 468304,
@@ -181,7 +216,9 @@
     "posicaoDetalhada": "Central Midfield",
     "idade": 26,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/468304-1770035471.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 633212,
@@ -191,7 +228,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 29,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/633212-1598603032.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1036450,
@@ -201,7 +240,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 21,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1036450-1742573484.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-09-10",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1044131,
@@ -211,7 +252,10 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 19,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1044131-1769176570.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 544259,
@@ -221,7 +265,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 31,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/544259-1606987987.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 888493,
@@ -231,7 +277,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 23,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/888493-1674736266.JPG",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 122155,
@@ -241,7 +289,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 35,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/122155-1720075360.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 482144,
@@ -251,7 +301,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 30,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/482144-1748913974.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 936544,
@@ -261,7 +313,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 26,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/936544-1706875369.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 984480,
@@ -271,7 +325,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 22,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/984480-1721935871.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 205041,
@@ -281,7 +337,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 35,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/205041-1751719002.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1220614,
@@ -291,7 +349,10 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 18,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1220614-1761654623.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1423021,
@@ -301,7 +362,10 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 17,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1423021-1796264733.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1328021,
@@ -311,7 +375,10 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 18,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1328021-1761655044.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 657746,
@@ -321,7 +388,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 24,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/657746-1709932388.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    }
   ],
   "Vitória": [
@@ -333,7 +402,10 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/645602-1756951365.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2019",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 740272,
@@ -343,7 +415,10 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 25,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 540963,
@@ -353,7 +428,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 25,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/540963-1663006394.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 663578,
@@ -363,7 +440,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 25,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/663578-1785749892.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 432166,
@@ -373,7 +452,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 25,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/432166-1662650775.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 887801,
@@ -383,7 +464,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 24,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/887801-1662692466.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 657387,
@@ -393,7 +476,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 26,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/657387-1705663208.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 613641,
@@ -403,7 +488,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/613641-1679499822.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 870778,
@@ -413,7 +500,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/870778-1685711841.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 262851,
@@ -423,7 +512,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 34,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/262851-1785749545.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1316690,
@@ -433,7 +524,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 23,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-09-10",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 607817,
@@ -443,7 +536,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 33,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/607817-1678905178.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 646677,
@@ -453,7 +548,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/646677-1634205500.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 603122,
@@ -463,7 +560,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/603122-1760493152.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1223829,
@@ -473,7 +572,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 21,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1223829-1772736356.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 371250,
@@ -483,7 +584,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 26,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/371250-1674432318.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 323850,
@@ -493,7 +596,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/323850-1698671340.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 360526,
@@ -503,7 +608,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 32,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/360526-1785749161.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 348354,
@@ -513,7 +620,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 30,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/348354-1644877968.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 365368,
@@ -523,7 +632,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 29,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/365368-1785749982.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 323954,
@@ -533,7 +644,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 31,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/323954-1661511672.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 468332,
@@ -543,7 +656,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/468332-1705663732.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 691811,
@@ -553,7 +668,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/691811-1683397765.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 552242,
@@ -563,7 +680,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/552242-1756951248.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 825780,
@@ -573,7 +692,9 @@
     "posicaoDetalhada": "Central Midfield",
     "idade": 26,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/825780-1674929981.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 555310,
@@ -583,7 +704,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 31,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/555310-1663785343.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 740162,
@@ -593,7 +716,9 @@
     "posicaoDetalhada": "Central Midfield",
     "idade": 26,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/740162-1663016763.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1100071,
@@ -603,7 +728,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 23,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 74758,
@@ -613,7 +740,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 36,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/74758-1729175331.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 979994,
@@ -623,7 +752,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 27,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1225755,
@@ -633,7 +764,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 23,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1225755-1720466155.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 608943,
@@ -643,7 +776,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/608943-1537365616.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 642589,
@@ -653,7 +788,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 26,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/642589-1701788278.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1519143,
@@ -663,7 +800,10 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 24,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 515638,
@@ -673,7 +813,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 29,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/515638-1662314037.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 577407,
@@ -683,7 +825,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/577407-1717523216.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 404321,
@@ -693,7 +837,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 30,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/404321-1600328011.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1093951,
@@ -703,7 +849,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 23,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1093951-1785749666.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    }
   ],
   "Fluminense de Feira": [
@@ -715,7 +863,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 32,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/550653-1663237259.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 95261,
@@ -725,7 +875,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 36,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/95261-1669161347.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-04-29",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1505888,
@@ -735,7 +887,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 19,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-03-05",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 891316,
@@ -745,7 +899,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 24,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 800225,
@@ -755,7 +911,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 26,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 982255,
@@ -765,7 +923,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 30,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/982255-1706553727.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 286264,
@@ -775,7 +935,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 33,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 798109,
@@ -785,7 +947,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 28,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 653905,
@@ -795,7 +959,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/653905-1561054203.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 976989,
@@ -805,7 +971,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 35,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 976681,
@@ -815,7 +983,10 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 32,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1237950,
@@ -825,7 +996,9 @@
     "posicaoDetalhada": null,
     "idade": 20,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-09-11",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1615315,
@@ -835,7 +1008,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 19,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-01-01",
+    "noClubeDesdeFonte": "transferencias"
    },
    {
     "id": 1094476,
@@ -845,7 +1020,9 @@
     "posicaoDetalhada": null,
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-04-29",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 866637,
@@ -855,7 +1032,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 28,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 350016,
@@ -865,7 +1044,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 33,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 979424,
@@ -875,7 +1056,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 28,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 186579,
@@ -885,7 +1068,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 38,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/s_186579_2863_2012_2.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 665988,
@@ -895,7 +1080,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 34,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 159820,
@@ -905,7 +1092,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 37,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1221730,
@@ -915,7 +1104,10 @@
     "posicaoDetalhada": null,
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1500739,
@@ -925,7 +1117,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-04-29",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1083105,
@@ -935,7 +1129,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 23,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1083105-1784764407.jpeg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025-05-14",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1222307,
@@ -945,7 +1141,9 @@
     "posicaoDetalhada": null,
     "idade": 22,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-04-30",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1093680,
@@ -955,7 +1153,9 @@
     "posicaoDetalhada": null,
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-04-29",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1094906,
@@ -975,7 +1175,9 @@
     "posicaoDetalhada": null,
     "idade": 19,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-09-04",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 680379,
@@ -985,7 +1187,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 29,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/680379-1699056902.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1220390,
@@ -995,7 +1199,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 23,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 992060,
@@ -1005,7 +1211,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 34,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 658603,
@@ -1015,7 +1223,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 29,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    }
   ],
   "Galícia": [
@@ -1027,7 +1237,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -32,
@@ -1037,7 +1249,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -33,
@@ -1047,7 +1261,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -34,
@@ -1057,7 +1273,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -35,
@@ -1067,7 +1285,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -36,
@@ -1077,7 +1297,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 520459,
@@ -1087,7 +1309,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 30,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/520459-1649958930.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -37,
@@ -1107,7 +1331,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -39,
@@ -1117,7 +1343,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -40,
@@ -1127,7 +1355,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -41,
@@ -1137,7 +1367,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1501586,
@@ -1147,7 +1379,10 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": -42,
@@ -1157,7 +1392,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -43,
@@ -1167,7 +1404,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -44,
@@ -1177,7 +1416,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1501583,
@@ -1187,7 +1428,10 @@
     "posicaoDetalhada": null,
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": -45,
@@ -1197,7 +1441,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -49,
@@ -1207,7 +1453,9 @@
     "posicaoDetalhada": null,
     "idade": 32,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -46,
@@ -1217,7 +1465,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -47,
@@ -1227,7 +1477,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -48,
@@ -1237,7 +1489,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    }
   ],
   "Jacuipense": [
@@ -1249,7 +1503,10 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 30,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2022",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1082827,
@@ -1259,7 +1516,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 22,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-01-01",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 889807,
@@ -1269,7 +1528,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 25,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 975482,
@@ -1279,7 +1540,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 26,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 642593,
@@ -1289,7 +1552,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 31,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/642593-1663005294.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1365450,
@@ -1299,7 +1564,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 27,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 680404,
@@ -1309,7 +1576,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 32,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/680404-1664380837.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 542072,
@@ -1319,7 +1588,10 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/542072-1759497830.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2022",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1091998,
@@ -1329,7 +1601,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 23,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023-01-04",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 1558891,
@@ -1349,7 +1623,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 21,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1220392-1769167440.png",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1094182,
@@ -1359,7 +1635,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 22,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-01-01",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 688873,
@@ -1369,7 +1647,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 27,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 692905,
@@ -1379,7 +1659,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 29,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 684234,
@@ -1389,7 +1671,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/684234-1598364503.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 982982,
@@ -1399,7 +1683,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 30,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/982982-1667751363.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1082636,
@@ -1409,7 +1695,10 @@
     "posicaoDetalhada": "Central Midfield",
     "idade": 22,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/1082636-1670980989.jpeg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 976599,
@@ -1419,7 +1708,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 25,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 739418,
@@ -1429,7 +1720,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 25,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/739418-1678904829.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 979509,
@@ -1439,7 +1732,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 27,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 578633,
@@ -1449,7 +1744,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 28,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/578633-1543834203.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1501581,
@@ -1459,7 +1756,10 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 18,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 982646,
@@ -1469,7 +1769,10 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 24,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2023",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    }
   ],
   "Jequié": [
@@ -1481,7 +1784,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -16,
@@ -1491,7 +1796,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -17,
@@ -1501,7 +1808,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -18,
@@ -1511,7 +1820,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -19,
@@ -1521,7 +1832,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -20,
@@ -1541,7 +1854,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -22,
@@ -1551,7 +1866,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -23,
@@ -1561,7 +1878,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -24,
@@ -1571,7 +1890,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -25,
@@ -1581,7 +1902,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -26,
@@ -1591,7 +1914,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1378937,
@@ -1601,7 +1926,9 @@
     "posicaoDetalhada": null,
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027-01-01",
+    "noClubeDesdeFonte": "transferencias"
    },
    {
     "id": -27,
@@ -1611,7 +1938,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 373173,
@@ -1621,7 +1950,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 34,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027-01-01",
+    "noClubeDesdeFonte": "transferencias"
    },
    {
     "id": -28,
@@ -1631,7 +1962,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -29,
@@ -1641,7 +1974,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -30,
@@ -1651,7 +1986,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 374413,
@@ -1671,7 +2008,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 25,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-10-01",
+    "noClubeDesdeFonte": "transferencias"
    }
   ],
   "Juazeirense": [
@@ -1683,7 +2022,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 31,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1098073,
@@ -1693,7 +2034,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 36,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1039255,
@@ -1703,7 +2046,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 24,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 538130,
@@ -1713,7 +2058,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 37,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 906773,
@@ -1723,7 +2070,9 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 25,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 984055,
@@ -1733,7 +2082,9 @@
     "posicaoDetalhada": "Right-Back",
     "idade": 27,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1228461,
@@ -1743,7 +2094,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025-02-01",
+    "noClubeDesdeFonte": "transferencias"
    },
    {
     "id": 93178,
@@ -1753,7 +2106,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 37,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/93178-1682386439.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 935711,
@@ -1763,7 +2118,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 32,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 665693,
@@ -1773,7 +2130,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 34,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1221202,
@@ -1783,7 +2142,10 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 26,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1432186,
@@ -1793,7 +2155,10 @@
     "posicaoDetalhada": null,
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 129125,
@@ -1803,7 +2168,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 34,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/s_129125_221_2010_1.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 302735,
@@ -1813,7 +2180,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 43,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 742132,
@@ -1823,7 +2192,9 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 42,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2012",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 68851,
@@ -1833,7 +2204,10 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 39,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/68851-1703285700.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1558941,
@@ -1843,7 +2217,9 @@
     "posicaoDetalhada": "Left Winger",
     "idade": 19,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-01-01",
+    "noClubeDesdeFonte": "transferencias"
    },
    {
     "id": 604096,
@@ -1853,7 +2229,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 29,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1165479,
@@ -1863,7 +2241,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 26,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1094619,
@@ -1873,7 +2253,10 @@
     "posicaoDetalhada": null,
     "idade": 23,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1029803,
@@ -1883,7 +2266,10 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 22,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    }
   ],
   "Porto": [
@@ -1895,7 +2281,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 23,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024-06-01",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 799200,
@@ -1905,7 +2293,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 27,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/799200-1678886483.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-04-01",
+    "noClubeDesdeFonte": "transfermarkt"
    },
    {
     "id": 729592,
@@ -1915,7 +2305,9 @@
     "posicaoDetalhada": "Goalkeeper",
     "idade": 40,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1503261,
@@ -1935,7 +2327,10 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 26,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1018610,
@@ -1945,7 +2340,10 @@
     "posicaoDetalhada": "Left-Back",
     "idade": 23,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 980903,
@@ -1955,7 +2353,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 33,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 492919,
@@ -1965,7 +2365,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 31,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 801260,
@@ -1975,7 +2377,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 26,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 525536,
@@ -1985,7 +2389,9 @@
     "posicaoDetalhada": "Centre-Back",
     "idade": 31,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1501580,
@@ -1995,7 +2401,10 @@
     "posicaoDetalhada": null,
     "idade": 19,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1365182,
@@ -2005,7 +2414,10 @@
     "posicaoDetalhada": "Defensive Midfield",
     "idade": 25,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 258368,
@@ -2015,7 +2427,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 33,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/258368-1619362179.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1366435,
@@ -2025,7 +2439,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 26,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1238737,
@@ -2035,7 +2451,9 @@
     "posicaoDetalhada": "Attacking Midfield",
     "idade": 26,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1096821,
@@ -2045,7 +2463,9 @@
     "posicaoDetalhada": "Right Winger",
     "idade": 24,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1501579,
@@ -2055,7 +2475,10 @@
     "posicaoDetalhada": null,
     "idade": 18,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1010297,
@@ -2065,7 +2488,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 30,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 1083097,
@@ -2075,7 +2500,10 @@
     "posicaoDetalhada": null,
     "idade": 22,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 1508620,
@@ -2085,7 +2513,10 @@
     "posicaoDetalhada": null,
     "idade": 21,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": 492925,
@@ -2095,7 +2526,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 30,
     "foto": "https://img.a.transfermarkt.technology/portrait/big/492925-1619362266.jpg",
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    }
   ],
   "SSA FC": [
@@ -2107,7 +2540,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -2,
@@ -2117,7 +2552,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -3,
@@ -2127,7 +2564,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2024",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -4,
@@ -2137,7 +2576,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -5,
@@ -2147,7 +2588,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -6,
@@ -2157,7 +2600,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -7,
@@ -2167,7 +2612,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -8,
@@ -2177,7 +2624,10 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2025",
+    "noClubeDesdeFonte": "estatisticas-jogadores",
+    "noClubeDesdeMinimo": true
    },
    {
     "id": -9,
@@ -2187,7 +2637,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -10,
@@ -2197,7 +2649,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -11,
@@ -2207,7 +2661,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": 866990,
@@ -2217,7 +2673,9 @@
     "posicaoDetalhada": "Centre-Forward",
     "idade": 32,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026-12-01",
+    "noClubeDesdeFonte": "transferencias"
    },
    {
     "id": -12,
@@ -2227,7 +2685,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -13,
@@ -2237,7 +2697,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2027",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    },
    {
     "id": -14,
@@ -2247,7 +2709,9 @@
     "posicaoDetalhada": null,
     "idade": null,
     "foto": null,
-    "pais": null
+    "pais": null,
+    "noClubeDesde": "2026",
+    "noClubeDesdeFonte": "estatisticas-jogadores"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "nome": "Central do FFC — Banco de Dados",
- "atualizadoEm": "2026-12-21",
+ "atualizadoEm": "2026-12-22",
  "descricao": "Dados puros (JSON) de jogadores, clubes, técnicos, ligas, elencos, fichas, transferências, estatísticas, jogos, tabelas, patrocínios, regulamentos e finanças usados no Reconstruindo, no Copero BR, no Scores e no Manager Central.",
  "arquivos": [
   {
@@ -24,7 +24,7 @@
   {
    "arquivo": "elencos-baianao-2027.json",
    "registros": 3,
-   "bytes": 49027,
+   "bytes": 67061,
    "url": "https://centraldoffc.vercel.app/dados/elencos-baianao-2027.json"
   },
   {
@@ -54,7 +54,7 @@
   {
    "arquivo": "feira-2027.json",
    "registros": 30,
-   "bytes": 6598,
+   "bytes": 9734,
    "url": "https://centraldoffc.vercel.app/dados/feira-2027.json"
   },
   {
@@ -84,20 +84,20 @@
   },
   {
    "arquivo": "jogadores-1.json",
-   "registros": 7000,
-   "bytes": 2566441,
+   "registros": 6999,
+   "bytes": 2991410,
    "url": "https://centraldoffc.vercel.app/dados/jogadores-1.json"
   },
   {
    "arquivo": "jogadores-2.json",
    "registros": 7000,
-   "bytes": 2357173,
+   "bytes": 2757035,
    "url": "https://centraldoffc.vercel.app/dados/jogadores-2.json"
   },
   {
    "arquivo": "jogadores-3.json",
    "registros": 6699,
-   "bytes": 2281655,
+   "bytes": 2701751,
    "url": "https://centraldoffc.vercel.app/dados/jogadores-3.json"
   },
   {
@@ -109,7 +109,7 @@
   {
    "arquivo": "jogadores.json",
    "registros": 4,
-   "bytes": 428,
+   "bytes": 641,
    "url": "https://centraldoffc.vercel.app/dados/jogadores.json"
   },
   {
@@ -129,7 +129,7 @@
    "arquivo": "midia-clubes.json",
    "descricao": "Mídia/torcida/páginas/rivais/veículos/presidente por clube (2.384; completo/parcial coletado, base genérico rotulado)",
    "registros": 2384,
-   "bytes": 905357,
+   "bytes": 1206587,
    "url": "https://centraldoffc.vercel.app/dados/midia-clubes.json"
   },
   {
@@ -148,7 +148,7 @@
   {
    "arquivo": "rede-social.json",
    "registros": 18,
-   "bytes": 30032,
+   "bytes": 47851,
    "url": "https://centraldoffc.vercel.app/dados/rede-social.json"
   },
   {

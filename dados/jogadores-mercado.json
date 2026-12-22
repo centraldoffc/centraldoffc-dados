@@ -1,10 +1,10 @@
 {
- "total": 20647,
+ "total": 20646,
  "descricao": "Ver jogadores.json (partes); filtrar origem=mercado.",
  "partes": [
   {
    "arquivo": "jogadores-1.json",
-   "registros": 7000
+   "registros": 6999
   },
   {
    "arquivo": "jogadores-2.json",
