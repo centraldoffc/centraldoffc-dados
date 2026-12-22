@@ -53,7 +53,17 @@
    "mataMata": "mata-mata ida/volta desde a 2ª fase",
    "vagasContinentais": "—",
    "fonte": "CBF 2026 via imprensa",
-   "confianca": "oficial/resumo fiel"
+   "confianca": "oficial/resumo fiel",
+   "acesso": {
+    "total": 96,
+    "criterios": [
+     "Critério 1: rebaixados da Série C do ano anterior",
+     "Critério 2: 64 vagas das federações pelo Ranking Nacional das Federações (SP 4; RJ, MG, RS, PR, SC, BA, GO e CE 3 cada; demais estados 2 cada), pros melhores do estadual sem divisão A, B ou C — estadual de um ano classifica pra Série D do ano seguinte",
+     "Critério 3: quem chegou à 3ª fase da Série D anterior e não subiu garante vaga",
+     "Critério 4: vagas restantes pelo Ranking Nacional de Clubes, entre clubes sem divisão"
+    ],
+    "fonte": "CBF — Regulamento Específico Série D 2026 (critérios de participação)"
+   }
   },
   {
    "id": "copa-do-brasil",
@@ -79,7 +89,8 @@
    "mataMata": "semifinal + final (jogo único)",
    "vagasContinentais": "vagas Copa do Brasil/Copa do Nordeste por critério FBF/CBF",
    "fonte": "FBF — tabela básica Conselho Técnico 21/10/2026 (fonte oficial)",
-   "confianca": "oficial/resumo fiel"
+   "confianca": "oficial/resumo fiel",
+   "vagasSerieD": "3 vagas na Série D do ano seguinte pros 3 melhores colocados sem divisão A, B ou C (FBF/CBF); campeão, vice e 3º também vão à Copa do Brasil seguinte"
   },
   {
    "id": "baiano-serie-b",
@@ -105,7 +116,8 @@
    "mataMata": "geralmente sim",
    "vagasContinentais": "vagas Copa do Brasil/Série D por desempenho",
    "fonte": "federações estaduais",
-   "confianca": "formato simplificado — rotulado genérico"
+   "confianca": "formato simplificado — rotulado genérico",
+   "vagasSerieD": "vagas da federação na Série D do ano seguinte pelo Ranking Nacional das Federações (SP 4; RJ, MG, RS, PR, SC, BA, GO e CE 3; demais 2), pros melhores do estadual sem divisão A, B ou C"
   },
   {
    "id": "libertadores",

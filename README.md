@@ -113,3 +113,11 @@ Foto segue 73%: a fonte não publica foto de ~5,6 mil jogadores.
   25,17% a.a. em out/2026, Pronampe/BNDES), parâmetros de empréstimo
   bancário p/ o jogo (estimativa) e salários médios por divisão
   (ANRESF/CBF Academy 2026 via ESPN) + faixas estimadas rotuladas.
+- `rede-social.json` — perfis reais da rede social do Manager (torcedores,
+  organizada, páginas e rivais do Feira): foto só de perfil público do
+  Instagram (coletada em 21/12/2026, reduzida pra avatar) e seguidores do
+  dia da coleta; perfil privado/sem foto fica sem foto.
+- `regulamentos.json` ganhou o acesso à Série D: 96 clubes, vagas das
+  federações pelo Ranking Nacional das Federações (SP 4; RJ, MG, RS, PR, SC,
+  BA, GO e CE 3; demais 2) pros melhores do estadual sem divisão A, B ou C,
+  estadual de um ano classificando pro ano seguinte (CBF, REC Série D 2026).
