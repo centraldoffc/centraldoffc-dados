@@ -28,6 +28,12 @@
    "url": "https://centraldoffc.vercel.app/dados/elencos-baianao-2027.json"
   },
   {
+   "arquivo": "emojis-clubes.json",
+   "registros": 2384,
+   "bytes": 321988,
+   "url": "https://centraldoffc.vercel.app/dados/emojis-clubes.json"
+  },
+  {
    "arquivo": "estatisticas-2025.json",
    "registros": 2,
    "bytes": 361,
