@@ -121,3 +121,19 @@ Foto segue 73%: a fonte não publica foto de ~5,6 mil jogadores.
   federações pelo Ranking Nacional das Federações (SP 4; RJ, MG, RS, PR, SC,
   BA, GO e CE 3; demais 2) pros melhores do estadual sem divisão A, B ou C,
   estadual de um ano classificando pro ano seguinte (CBF, REC Série D 2026).
+
+## Expansão 2026-12-21 (Manager Central: mídia e torcida por clube)
+
+- `midia-clubes.json` — para os 2.384 clubes: porte/seguidores estimados
+  (jogo), página central do clube, torcida organizada, rivais, veículos de
+  comunicação, presidente, Instagram oficial, páginas de torcida e contagem
+  de jogadores com foto. Camadas honestas em `nivelDados`: **completo (118)**
+  e **parcial (45)** foram coletados em fonte pública em 21/12/2026 (Baianão
+  10, Série A/B/C completas, principais D/estaduais e ligas grandes do
+  exterior — presidente já é o de 2027 quando houve eleição); **base
+  (2.221)** traz central + organizada genérica **rotulada** + veículos reais
+  da UF/país. Nenhum @ real é inventado: @ só quando visto em fonte.
+  Foto de jogador continua em `jogadores-1/2/3.json` (15.110/20.699 com
+  foto); @ de jogador não é coletado em massa. Lacunas conhecidas: @ oficial
+  do Porto não confirmado; fan accounts do exterior sem @ confirmado;
+  foto do @nunnofranca não é retornada pelo Instagram.
