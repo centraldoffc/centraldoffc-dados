@@ -5,7 +5,7 @@ fichas, transferências, estatísticas, jogos e tabelas coletados para o
 **Reconstruindo o Feira**, o **Carreira** e o **Scores** da Central do FFC.
 Sem HTML, sem lógica de jogo: só dados.
 
-Atualizado em 2026-12-21. Índice com contagens e URLs: `dados/index.json`.
+Atualizado em 2026-12-23. Índice com contagens e URLs: `dados/index.json`.
 
 ## Como consumir (API)
 
@@ -34,6 +34,7 @@ const jogadores = await (await fetch('https://centraldoffc.vercel.app/dados/joga
 | `jogadores-mercado.json` | Mercado do Reconstruindo: nome, posição, clube, idade, valor (EUR), foto | 20.646 |
 | `feira-2027.json` | Elenco oficial do Feira Forte Club 2027 | 30 |
 | `base-feira.json` | Sub-20 do Feira (Calangos do Sertão) | 22 |
+| `base-clubes.json` | Calendário/elencos de base: Copinha 2027, Baiano/Brasileirão Sub-20 e Sub-17, elencos pesquisados e jovens do banco por clube | 2.580 jovens |
 | `feira-supabase-jogadores.json` | Export da tabela `jogadores` do Supabase (Scores/Gerenciar) | 30 |
 | `clubes.json` | Clubes do Carreira enriquecidos com dados do Reconstruindo (técnico, caixa, orçamento) | 2.384 |
 | `clubes-reconstruindo.json` | Clubes do Reconstruindo (escudo, divisão, técnico, orçamento/caixa) | 562 |
