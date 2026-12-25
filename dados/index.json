@@ -1,6 +1,6 @@
 {
  "nome": "Central do FFC — Banco de Dados",
- "atualizadoEm": "2026-12-23",
+ "atualizadoEm": "2026-12-25",
  "descricao": "Dados puros (JSON) de jogadores, clubes, técnicos, ligas, elencos, fichas, transferências, estatísticas, jogos, tabelas, patrocínios, regulamentos e finanças usados no Reconstruindo, no Copero BR, no Scores e no Manager Central.",
  "arquivos": [
   {
@@ -194,6 +194,13 @@
    "registros": 2,
    "bytes": 211816,
    "url": "https://centraldoffc.vercel.app/dados/transferencias.json"
+  },
+  {
+   "arquivo": "clubes-negocios.json",
+   "descricao": "Sócios, camisas/ano, público médio, SAF real e grupo multi-clubes por clube (real com fonte; resto estimativa marcada) + grupos e potenciais compradores",
+   "registros": 2384,
+   "bytes": 462477,
+   "url": "https://centraldoffc.vercel.app/dados/clubes-negocios.json"
   }
  ]
 }
