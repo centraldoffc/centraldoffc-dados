@@ -321,7 +321,7 @@
    "masterMensalMi": 2.92,
    "materialMensalMi": 0.746,
    "tipo": "real",
-   "masterLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Banrisul_Logo_(2022).svg",
+   "masterLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Banrisul_Logo_%282022%29.svg/500px-Banrisul_Logo_%282022%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20241226024521",
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/New_Balance_logo.svg",
    "faces": {
     "costas": {
@@ -338,7 +338,10 @@
     }
    },
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.banrisul.com.br/bob/site/link/noticia-completa_224992.html"
+   ]
   },
   "Santos": {
    "master": "Agibank",
@@ -483,7 +486,7 @@
    "masterMensalMi": 2.21,
    "materialMensalMi": 0.604,
    "tipo": "real",
-   "masterLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Banrisul_Logo_(2022).svg",
+   "masterLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Banrisul_Logo_%282022%29.svg/500px-Banrisul_Logo_%282022%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20241226024521",
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_2022_logo.svg",
    "faces": {
     "costas": {
@@ -508,7 +511,10 @@
     }
    },
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.banrisul.com.br/bob/site/link/noticia-completa_224992.html"
+   ]
   },
   "Mirassol": {
    "master": "Guaraná Poty",
@@ -550,10 +556,24 @@
     "numero": {
      "nome": "Mtech",
      "logo": null
+    },
+    "apoiador_8": {
+     "nome": "Guaraná Poty (Bebidas Poty / Poty Cia de Bebidas)",
+     "logo": null,
+     "face": "apoiador"
+    },
+    "apoiador_9": {
+     "nome": "Guaraná Poty",
+     "logo": null,
+     "face": "apoiador"
     }
    },
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/lfu-garante-maioria-no-brasileirao-2025-com-acessos-de-sport-mirassol-e-ceara/",
+    "https://mirassolfc.com.br/blogs/news/pela-1%C2%AA-vez-na-historia-mirassol-fc-e-athleta-lancam-uniforme-rosa-em-apoio-a-campanha-do-outubro-rosa"
+   ]
   },
   "Vitória": {
    "master": "Sem patrocinador master",
@@ -562,7 +582,7 @@
    "materialMensalMi": 0.569,
    "tipo": "real parcial",
    "masterLogo": null,
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "faces": {
     "costas_inferior": {
      "nome": "Supermercados BH",
@@ -583,7 +603,10 @@
    },
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/"
+   ]
   },
   "Ceará": {
    "master": "Sem patrocinador master",
@@ -617,10 +640,29 @@
     "ombro": {
      "nome": "GWM Tozzo",
      "logo": null
+    },
+    "apoiador_3": {
+     "nome": "Sicoob (Sistema de Cooperativas Financeiras do Brasil)",
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Logotipo_do_Sicoob.svg/500px-Logotipo_do_Sicoob.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260425042650",
+     "face": "apoiador"
+    },
+    "apoiador_4": {
+     "nome": "Aurora Alimentos (Cooperativa Central Aurora Alimentos / Aurora Coop)",
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Logotipo_da_Aurora_Coop.svg/330px-Logotipo_da_Aurora_Coop.svg.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "face": "apoiador"
+    },
+    "apoiador_5": {
+     "nome": "Aurora Alimentos",
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Logotipo_da_Aurora_Coop.svg/330px-Logotipo_da_Aurora_Coop.svg.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "face": "apoiador"
     }
    },
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.sicoob.com.br/web/sicoob/noticias/-/asset_publisher/xAioIawpOI5S/content/id/322906091",
+    "https://chapecoense.com/2026/02/03/chapecoense-e-aurora-renovam-parceria-em-solenidade-na-arena-conda/"
+   ]
   },
   "Fortaleza": {
    "master": "Santana Textiles",
@@ -629,9 +671,13 @@
    "materialMensalMi": 0.169,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/",
+    "https://fortaleza1918.com.br/fortaleza-e-santana-textiles-reeditam-parceria-para-reta-final-da-temporada/"
+   ]
   },
   "Juventude": {
    "master": "Sem patrocinador master",
@@ -662,8 +708,8 @@
    "masterMensalMi": 0.5,
    "materialMensalMi": 0.134,
    "tipo": "real",
-   "masterLogo": "https://www.ciriodenazare.com.br/public_html/index.php/img-render/sponsor/g/banpara-page-0001_b6fb31ca894f88bbb9d3b30a0835aa3f.jpg",
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "masterLogo": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d8/Banpara_logo.png/250px-Banpara_logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "faces": {
     "costas": {
      "nome": "Gazin",
@@ -679,7 +725,11 @@
     }
    },
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://igamingbrazil.com/casas-de-apostas/2024/02/16/sites-de-apostas-dominam-68-dos-patrocinios-de-clubes-brasileiros/",
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/"
+   ]
   },
   "Vila Nova": {
    "master": "BYD Saga",
@@ -688,9 +738,12 @@
    "materialMensalMi": 0.209,
    "tipo": "real",
    "masterLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/BYD_Auto_2022_logo.svg",
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/"
+   ]
   },
   "Atlético-GO": {
    "master": "IPM",
@@ -710,10 +763,13 @@
    "materialMensalMi": 0.0716,
    "tipo": "real parcial",
    "masterLogo": null,
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/"
+   ]
   },
   "Criciúma": {
    "master": "Hipper Freios",
@@ -722,9 +778,20 @@
    "materialMensalMi": 0.116,
    "tipo": "real",
    "masterLogo": "https://propagafacil13.lwsite.com.br/uploads/widget/image/617/800/61780064/Logomarca_nova_Hipper_Freios.jpg",
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/",
+    "https://www.hipperfreios.com.br/pt-br/noticia/hipper-freios-e-nova-patrocinadora-master-criciuma-esporte-clube-457"
+   ],
+   "faces": {
+    "apoiador_0": {
+     "nome": "Hipper Freios",
+     "logo": "https://www.hipperfreios.com.br/pt-br/img/logo-hipper-freios-3.png",
+     "face": "apoiador"
+    }
+   }
   },
   "Cuiabá": {
    "master": "Dourado",
@@ -759,7 +826,22 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Reebok_red_logo.svg",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "faces": {
+    "apoiador_0": {
+     "nome": "Sicoob (Sistema de Cooperativas Financeiras do Brasil)",
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Logotipo_do_Sicoob.svg/500px-Logotipo_do_Sicoob.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260425042650",
+     "face": "apoiador"
+    },
+    "apoiador_1": {
+     "nome": "Sicoob",
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Logotipo_do_Sicoob.svg/500px-Logotipo_do_Sicoob.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260425042650",
+     "face": "apoiador"
+    }
+   },
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DhD2oJAoJ4G/"
+   ]
   },
   "Sport": {
    "master": "Moura Dubeux",
@@ -768,9 +850,36 @@
    "materialMensalMi": 0.067,
    "tipo": "real",
    "masterLogo": "https://noticiariobaiano.com.br/wp-content/uploads/elementor/thumbs/moura-dubeux-rc1b2ipyynkushw57sdej9tath4es63eddoiqup18o.png",
-   "materialLogo": "https://en.wikipedia.org/wiki/Special:FilePath/Kappa_logo_(full).svg",
+   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta_sportsbrand_logo.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "faces": {
+    "apoiador_0": {
+     "nome": "Meias Neres",
+     "logo": null,
+     "face": "apoiador"
+    },
+    "apoiador_1": {
+     "nome": "Moura Dubeux (grupo MDNE)",
+     "logo": "https://www.mouradubeux.com.br/assets/aboutUs/empreendimento-10.svg",
+     "face": "apoiador"
+    },
+    "apoiador_2": {
+     "nome": "Moura Dubeux",
+     "logo": "https://www.mouradubeux.com.br/assets/aboutUs/empreendimento-10.svg",
+     "face": "apoiador"
+    }
+   },
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DUJkXSlAA8M/",
+    "https://www.sicoob.com.br:443/web/sicoobcredicarpa/noticias/-/asset_publisher/xAioIawpOI5S/content/id/282551125",
+    "https://www.sicoob.com.br:443/web/sicoobcredinor/noticias/-/asset_publisher/xAioIawpOI5S/content/sicoob-credinor-fortalece-parceria-com-north-esporte-clube-em-visita-ao-centro-de-treinamento-do-time",
+    "https://sportrecife.com.br/o-clube/sport-amplia-parceria-com-a-moura-dubeux-que-assume-o-patrocinio-master/",
+    "https://meusport.com/noticias-do-sport-recife/sport-novidade-futsal/",
+    "https://maquinadoesporte.com.br/analise/fortaleza-trocara-volt-por-athleta-que-tera-dois-clubes-na-serie-a-do-brasileirao/",
+    "https://www.instagram.com/p/DWFL0L_kRgm/",
+    "https://www.footballkitarchive.com/sc-penedense-2026-away-kit-444955/"
+   ]
   },
   "América-MG": {
    "master": "Sem patrocinador master",
@@ -779,7 +888,7 @@
    "materialMensalMi": 0.0244,
    "tipo": "real parcial",
    "masterLogo": null,
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta_sportsbrand_logo.png",
    "faces": {
     "manga": {
      "nome": "Supermercados BH",
@@ -792,7 +901,10 @@
    },
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://americafc.com.br/athleta-apresenta-as-novas-camisas-do-america-para-2027"
+   ]
   },
   "Athletic": {
    "master": "Esquadrão 1909",
@@ -812,9 +924,12 @@
    "materialMensalMi": 0.0354,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/"
+   ]
   },
   "CRB": {
    "master": "Sem patrocinador master",
@@ -849,7 +964,10 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta_sportsbrand_logo.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://onefootball.com.br/pt-br/noticias/barra-fc-anuncia-a-athleta-como-nova-fornecedora-para-2027-44008341"
+   ]
   },
   "Operário-PR": {
    "master": "Espaço Smart",
@@ -880,20 +998,26 @@
    "materialMensalMi": 0.0444,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Reebok_red_logo.svg",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://cbv.com.br/noticias/CBV/2025-05-06/volt-sport-e-a-nova-fornecedora-de-material-esportivo-da-cbv"
+   ]
   },
   "São Bernardo": {
    "master": "Magnum SCD",
-   "material": "Junpe",
+   "material": "Junpe Sports",
    "masterMensalMi": 0.139,
    "materialMensalMi": 0.0378,
    "tipo": "real",
    "masterLogo": null,
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "Amazonas": {
    "master": "Amazonas Shopping",
@@ -913,9 +1037,12 @@
    "materialMensalMi": 0.0158,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": null,
+   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta_sportsbrand_logo.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://onefootball.com.br/pt-br/noticias/barra-fc-anuncia-a-athleta-como-nova-fornecedora-para-2027-44008341"
+   ]
   },
   "Botafogo-PB": {
    "master": "Setai",
@@ -946,9 +1073,21 @@
    "materialMensalMi": 0.0122,
    "tipo": "real",
    "masterLogo": "https://www.cssergipe.com.br/img/partners/sergipe-patrocinadores-marcas-banesecard.png",
-   "materialLogo": null,
+   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta_sportsbrand_logo.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DTDIgrLkfy2/",
+    "https://www.instagram.com/p/DeCRuVih0jm/",
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Confian%C3%A7a"
+   ],
+   "faces": {
+    "apoiador_0": {
+     "nome": "Banese Card",
+     "logo": "https://www.cssergipe.com.br/img/partners/sergipe-patrocinadores-marcas-banesecard.png",
+     "face": "apoiador"
+    }
+   }
   },
   "Ferroviária": {
    "master": "Esportes da Sorte",
@@ -968,9 +1107,12 @@
    "materialMensalMi": 0.0157,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://www.instagram.com/p/Dc1thDCmKwm/",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/"
+   ]
   },
   "Itabaiana": {
    "master": "Lotese",
@@ -981,7 +1123,10 @@
    "masterLogo": "https://agrese.se.gov.br/wp-content/uploads/2026/01/lotese-png-verde-1024x291.png",
    "materialLogo": null,
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://mantosdofutebol.com.br/2025/12/camisas-itabaiana-2026-robrac/"
+   ]
   },
   "Ituano": {
    "master": "ADGM Sports",
@@ -990,9 +1135,12 @@
    "materialMensalMi": 0.0068,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": null,
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DRkkreDiQIc/"
+   ]
   },
   "Maringá": {
    "master": "CRESOL",
@@ -1001,9 +1149,12 @@
    "materialMensalMi": 0.0105,
    "tipo": "real",
    "masterLogo": "https://arhserrana.com.br/wp-content/uploads/2026/07/logo-Cresol-100x25cm_pages-to-jpg-0001-scaled.jpg",
-   "materialLogo": null,
+   "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "Paysandu": {
    "master": "Bet dá Sorte",
@@ -1014,7 +1165,10 @@
    "masterLogo": null,
    "materialLogo": null,
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.paysandu.com.br/noticias/6327/apos-ampliacao-de-parceria-com-o-governo-caldeirao-passa-a-se-chamar-estadio-banpara-curuzu"
+   ]
   },
   "Portuguesa": {
    "master": "Telhanorte",
@@ -1023,9 +1177,13 @@
    "materialMensalMi": 0.0156,
    "tipo": "real",
    "masterLogo": "https://pt.wikipedia.org/wiki/Special:FilePath/Telhanorte-newlogo-whitebg.png",
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Joma_Sport.svg",
+   "materialLogo": "https://www.karilu.com.br/img/logo.png",
    "fonte": "https://www.threads.com/@luis.lusa.personal/post/DhYStYqm1K7",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports",
+    "https://akta.pro/company-profiles/004prak/karilu-uniformes"
+   ]
   },
   "Volta Redonda": {
    "master": "BETesporte",
@@ -1036,7 +1194,10 @@
    "masterLogo": null,
    "materialLogo": null,
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://onefootball.com.br/pt-br/noticias/camisas-do-volta-redonda-fc-2027-sao-lancadas-pela-pratic-sport-43961258"
+   ]
   },
   "Ypiranga": {
    "master": "Lumanti",
@@ -1059,7 +1220,10 @@
    "materialLogo": "https://www.karilu.com.br/img/logo.png",
    "fonte": "https://www.ocuriosodofutebol.com.br/2026/02/quem-veste-os-times-do-futebol-paulista.html",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_%C3%81gua_Santa"
+   ]
   },
   "Anápolis": {
    "master": "Brejeiro",
@@ -1068,9 +1232,12 @@
    "materialMensalMi": 0.0066,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelme_new_logo.svg",
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://esportegoiano.com.br/anapolis-apresenta-uniforme-titular-2027-confira-fotos/"
+   ]
   },
   "Araguaína": {
    "master": "Sem patrocinador master",
@@ -1091,10 +1258,14 @@
    "materialMensalMi": 0.003,
    "tipo": "real parcial",
    "masterLogo": null,
-   "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://pt.wikipedia.org/wiki/Agremia%C3%A7%C3%A3o_Sportiva_Arapiraquense",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/Dd13iCOl5lf/",
+    "https://mantosdofutebol.com.br/tag/tolledo-sports/"
+   ]
   },
   "Atlético-CE": {
    "master": "Sem patrocinador master",
@@ -1130,7 +1301,10 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Betim_Futebol",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DbBCSOtsxuB/"
+   ]
   },
   "Blumenau": {
    "master": "TEKA",
@@ -1155,7 +1329,7 @@
    "verificadoEm": "2026-12-25"
   },
   "Brusque": {
-   "master": "HAVAN",
+   "master": "Havan",
    "material": "Junpe Uniformes",
    "masterMensalMi": 0.0084,
    "materialMensalMi": 0.0026,
@@ -1163,7 +1337,10 @@
    "masterLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Havan_logo.svg",
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "Capital-DF": {
    "master": "Água Mineral Orgânica",
@@ -1172,9 +1349,12 @@
    "materialMensalMi": 0.004,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": null,
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://pt.wikipedia.org/wiki/Capital_Clube_de_Futebol",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DQKTm32DSox/"
+   ]
   },
   "Democrata GV": {
    "master": "Sem patrocinador master",
@@ -1201,8 +1381,8 @@
    "semMaster": true
   },
   "Feira Forte Club": {
-   "master": "Sem patrocinador master",
-   "material": "Niory Sports",
+   "master": "Açaí NoKilo",
+   "material": "Niory Sport",
    "masterMensalMi": 0.0205,
    "materialMensalMi": 0.006,
    "tipo": "real parcial",
@@ -1210,7 +1390,6 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF",
    "verificadoEm": "2026-12-25",
-   "semMaster": true,
    "faces": {
     "apoiador_0": {
      "nome": "SIM Veículos",
@@ -1223,16 +1402,22 @@
      "face": "apoiador"
     },
     "apoiador_2": {
-     "nome": "Açaí no Kilo",
+     "nome": "Açaí NoKilo",
      "logo": null,
      "face": "apoiador"
     },
     "apoiador_3": {
-     "nome": "Metas Neres",
+     "nome": "Meias Neres",
      "logo": null,
      "face": "apoiador"
     }
-   }
+   },
+   "fontesPatrocinio": [
+    "https://feirinhadesantana.com.br/feira-fc-niory-sport-parceria-oficial-2026/",
+    "http://centraldofeira.vercel.app/noticia/manto-de-treino-do-feira-fc-para-a-temporada-2027-dgtgufagqaw",
+    "https://www.instagram.com/reel/DggC3NkyRle/",
+    "https://www.instagram.com/p/DXz1lc8EdWV/"
+   ]
   },
   "Floresta": {
    "master": "Sem patrocinador master",
@@ -1248,7 +1433,7 @@
   },
   "Fluminense de Feira": {
    "master": "Sem patrocinador master",
-   "material": "Niory",
+   "material": "Niory Sport",
    "masterMensalMi": 0.0287,
    "materialMensalMi": 0.0082,
    "tipo": "real parcial",
@@ -1256,7 +1441,18 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Fluminense_de_Feira_Futebol_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://mantosdofutebol.com.br/2026/04/fluminense-de-feira-novas-camisas-2026/",
+    "https://www.instagram.com/reel/DeNI1H7B1gW/"
+   ],
+   "faces": {
+    "apoiador_0": {
+     "nome": "Meias Neres",
+     "logo": null,
+     "face": "apoiador"
+    }
+   }
   },
   "GA Sampaio": {
    "master": "Sem patrocinador master",
@@ -1268,7 +1464,10 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Atl%C3%A9tico_Sampaio",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.footballkitarchive.com/santa-rosa-ec-2026-home-kit-450162/"
+   ]
   },
   "Gama": {
    "master": "Sem patrocinador master",
@@ -1289,10 +1488,13 @@
    "materialMensalMi": 0.0044,
    "tipo": "real parcial",
    "masterLogo": null,
-   "materialLogo": null,
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://pt.wikipedia.org/wiki/Goiatuba_Esporte_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://mantosdofutebol.com.br/tag/tolledo-sports/"
+   ]
   },
   "Guaporé": {
    "master": "Lorvanta Supermercados",
@@ -1343,10 +1545,13 @@
    "materialMensalMi": 0.0054,
    "tipo": "real parcial",
    "masterLogo": null,
-   "materialLogo": null,
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://pt.wikipedia.org/wiki/Inhumas_Esporte_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.netshoes.com.br/tolledo-sports?page=1&q=kit+5+camiseta+poliester"
+   ]
   },
   "Inter de Limeira": {
    "master": "Construjá",
@@ -1361,7 +1566,7 @@
   },
   "Jacuipense": {
    "master": "Sem patrocinador master",
-   "material": "Niory",
+   "material": "Niory Sport",
    "masterMensalMi": 0.0244,
    "materialMensalMi": 0.0069,
    "tipo": "real parcial",
@@ -1369,7 +1574,11 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Esporte_Clube_Jacuipense",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DeuwcFvvqjh/",
+    "https://www.instagram.com/p/Dgr9MHrBDmh/"
+   ]
   },
   "Jequié": {
    "master": "Sem patrocinador master",
@@ -1390,9 +1599,13 @@
    "materialMensalMi": 0.0071,
    "tipo": "real",
    "masterLogo": "https://soliduz.com.br/wp-content/uploads/2026/02/Logo-Soliduz-Branca-768x301.png",
-   "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://jec.com.br/wp-content/uploads/2026/04/JEC-Report-10-a-16-de-Abril-de-2026.pdf",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/",
+    "https://jec.com.br/jec-anuncia-a-soliduz-como-nova-patrocinadora-master-para-2026/"
+   ]
   },
   "Juazeirense": {
    "master": "Prefeitura de Juazeiro",
@@ -1403,7 +1616,17 @@
    "masterLogo": null,
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Juazeirense",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "faces": {
+    "apoiador_0": {
+     "nome": "Meias Neres",
+     "logo": null,
+     "face": "apoiador"
+    }
+   },
+   "fontesPatrocinio": [
+    "https://www.instagram.com/reel/DhVm8_BB6WC/"
+   ]
   },
   "Luverdense": {
    "master": "Lumora Supermercados",
@@ -1424,7 +1647,10 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Madureira_Esporte_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://atendimento.iconesports.com.br/conhecer"
+   ]
   },
   "Maranhão": {
    "master": "Franklin Tendas",
@@ -1435,7 +1661,10 @@
    "masterLogo": null,
    "materialLogo": null,
    "fonte": "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DQcukengSRR/"
+   ]
   },
   "Maricá": {
    "master": "Sem patrocinador master",
@@ -1447,7 +1676,10 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Maric%C3%A1_Futebol_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://atendimento.iconesports.com.br/conhecer"
+   ]
   },
   "Monte Roraima": {
    "master": "Sem patrocinador master",
@@ -1471,7 +1703,10 @@
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://pt.wikipedia.org/wiki/Esporte_Clube_Noroeste",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://onefootball.com.br/pt-br/noticias/noroeste-anuncia-a-junpe-como-nova-fornecedora-para-2027-43903704"
+   ]
   },
   "Operário-MS": {
    "master": "DigitalNet",
@@ -1506,7 +1741,10 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Porto_Sport_Club",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Porto_Sport_Club"
+   ]
   },
   "Portuguesa-RJ": {
    "master": "Sem patrocinador master",
@@ -1530,7 +1768,10 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta_sportsbrand_logo.png",
    "fonte": "https://pt.wikipedia.org/wiki/Pouso_Alegre_Futebol_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://onefootball.com.br/pt-br/noticias/barra-fc-anuncia-a-athleta-como-nova-fornecedora-para-2027-44008341"
+   ]
   },
   "Real Noroeste": {
    "master": "ÁguiaCenter Autopeças",
@@ -1572,7 +1813,10 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta_sportsbrand_logo.png",
    "fonte": "https://pt.wikipedia.org/wiki/Santa_Catarina_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://maquinadoesporte.com.br/analise/fortaleza-trocara-volt-por-athleta-que-tera-dois-clubes-na-serie-a-do-brasileirao/"
+   ]
   },
   "São Raimundo-RR": {
    "master": "Velora Farmácias",
@@ -1696,7 +1940,10 @@
    "masterLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Superbet_Logo.svg",
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta_sportsbrand_logo.png",
    "fonte": "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Football_Club_(Rio_de_Janeiro)",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://onefootball.com.br/pt-br/noticias/america-mg-anuncia-a-athleta-como-nova-fornecedora-para-2027-43930979"
+   ]
   },
   "América-RN": {
    "master": "Casa de Apostas Arena das Dunas",
@@ -1731,7 +1978,10 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Finta_Logo.svg",
    "fonte": "https://pt.wikipedia.org/wiki/Alagoinhas_Atl%C3%A9tico_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DQp5i8pCQ06/"
+   ]
   },
   "Brasil de Pelotas": {
    "master": "Sem patrocinador master",
@@ -1778,7 +2028,10 @@
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://pt.wikipedia.org/wiki/Cianorte_Futebol_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "CRAC": {
    "master": "Sem patrocinador master",
@@ -1787,10 +2040,13 @@
    "materialMensalMi": 0.0015,
    "tipo": "real parcial",
    "masterLogo": null,
-   "materialLogo": null,
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://pt.wikipedia.org/wiki/Clube_Recreativo_e_Atl%C3%A9tico_Catalano",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.tolledosports.com.br/vista-as-cores-do-seu-clube"
+   ]
   },
   "CSA": {
    "master": "PlayBet",
@@ -1801,7 +2057,10 @@
    "masterLogo": null,
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://globalgaminginsider.com/news/1687/playbet-becomes-csa-football-clubs-main-sponsor",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "CSE": {
    "master": "Sem patrocinador master",
@@ -1833,7 +2092,10 @@
    "masterLogo": null,
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://pt.wikipedia.org/wiki/Esporte_Clube_Primavera",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "Ferroviário": {
    "master": "Sem patrocinador master",
@@ -1842,10 +2104,14 @@
    "materialMensalMi": 0.0021,
    "tipo": "real parcial",
    "masterLogo": null,
-   "materialLogo": null,
+   "materialLogo": "https://www.karilu.com.br/img/logo.png",
    "fonte": "https://pt.wikipedia.org/wiki/Ferrovi%C3%A1rio_Atl%C3%A9tico_Clube_(Cear%C3%A1)",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/Df5qZh9u2-8/",
+    "https://www.instagram.com/p/DgcjIjKjvTl/"
+   ]
   },
   "Fluminense-PI": {
    "master": "Rolvax Agro",
@@ -1866,7 +2132,10 @@
    "materialLogo": null,
    "fonte": "https://galiciaec.com.br/vr-sports-parceiro-oficial-do-galicia-esporte-clube/",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://galiciaec.com.br/meias-neres-parceiro-oficial-do-galicia/"
+   ]
   },
   "Galvez": {
    "master": "Corvanta Transportes",
@@ -1910,11 +2179,14 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Sociedade_Imperatriz_de_Desportos",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://mantosdofutebol.com.br/2026/01/camisas-imperatriz-2026-allprint/"
+   ]
   },
   "Itabuna": {
    "master": "ItabunaPrime Autopeças",
-   "material": "Altavia Esportes",
+   "material": "Altavia Sport",
    "masterMensalMi": 0.0054,
    "materialMensalMi": 0.0016,
    "tipo": "fictício",
@@ -2057,7 +2329,10 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Nova_Igua%C3%A7u_Futebol_Clube",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://atendimento.iconesports.com.br/conhecer"
+   ]
   },
   "Operário VG": {
    "master": "Sem patrocinador master",
@@ -2073,12 +2348,15 @@
   },
   "Oratório": {
    "master": "MacapáMax Calçados",
-   "material": "Verax Esportes",
+   "material": "Golkiper",
    "masterMensalMi": 0.0071,
    "materialMensalMi": 0.0024,
    "tipo": "fictício",
    "status": "nao_encontrado",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.instagram.com/reel/DgXThZpJ5v8/"
+   ]
   },
   "Piauí": {
    "master": "Sem patrocinador master",
@@ -2122,9 +2400,12 @@
    "materialMensalMi": 0.0015,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": "https://en.wikipedia.org/wiki/Special:FilePath/Kappa_logo_(full).svg",
+   "materialLogo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "fonte": "https://site.riobrancoes.com.br/com-modelo-inedito-rio-branco-e-blackbox-fecham-maior-patrocinio-master-da-historia-do-futebol-capixaba/",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DhT0Lmkjt4n/"
+   ]
   },
   "Sampaio Corrêa": {
    "master": "BetAki",
@@ -2133,9 +2414,13 @@
    "materialMensalMi": 0.001,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://maranhaodeverdade.com.br/categoria/maranhao/page/424/",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.footyheadlines.com/7800976417/sampaio-correa-announces-junpe-kit-deal-for-2027.html",
+    "https://mantosdofutebol.com.br/tag/tolledo-sports/"
+   ]
   },
   "São José-RS": {
    "master": "Sem patrocinador master",
@@ -2173,16 +2458,18 @@
    "semMaster": true
   },
   "Sergipe": {
-   "master": "Sem patrocinador master",
+   "master": "Banese Card",
    "material": "Kiosk",
    "masterMensalMi": 0.0043,
    "materialMensalMi": 0.0011,
    "tipo": "real parcial",
-   "masterLogo": null,
+   "masterLogo": "https://www.cssergipe.com.br/img/partners/sergipe-patrocinadores-marcas-banesecard.png",
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Club_Sportivo_Sergipe",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DTVaxiCDYl3/"
+   ]
   },
   "Serra Branca": {
    "master": "Velora Farmácias",
@@ -2214,7 +2501,17 @@
    "masterLogo": null,
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/SSA_Futebol_Clube",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "faces": {
+    "apoiador_0": {
+     "nome": "Meias Neres",
+     "logo": null,
+     "face": "apoiador"
+    }
+   },
+   "fontesPatrocinio": [
+    "https://www.instagram.com/stories/highlights/18655587538026088/?story_media_id=4059376227868502233"
+   ]
   },
   "Tirol": {
    "master": "Sem patrocinador master",
@@ -2261,11 +2558,14 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Tuna_Luso_Brasileira",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.instagram.com/p/DehgprsGwjv/"
+   ]
   },
   "Velo Clube": {
    "master": "Sem patrocinador master",
-   "material": "Junpe",
+   "material": "Junpe Sports",
    "masterMensalMi": 0.0061,
    "materialMensalMi": 0.002,
    "tipo": "real parcial",
@@ -2294,9 +2594,12 @@
    "materialMensalMi": 0.0006,
    "tipo": "real",
    "masterLogo": null,
-   "materialLogo": null,
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Anapolina",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.tolledosports.com.br/vista-as-cores-do-seu-clube"
+   ]
   },
   "AA Coruripe": {
    "master": "Prefeitura de Coruripe",
@@ -2307,7 +2610,10 @@
    "masterLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Bras%C3%A3o_de_Coruripe_01.jpg/960px-Bras%C3%A3o_de_Coruripe_01.webp",
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Coruripe",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Coruripe"
+   ]
   },
   "AA Guarany": {
    "master": "Lotese",
@@ -2363,7 +2669,17 @@
    "masterLogo": null,
    "materialLogo": null,
    "fonte": "https://uniaomedica.com.br/noticia/uniao-medica-parabeniza-bahia-de-feira-pela-conquista-da-serie-b-do-campeonato-baiano/",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "faces": {
+    "apoiador_0": {
+     "nome": "União Médica",
+     "logo": "https://www.uniaomedica.com.br/wp-content/themes/uniao_medica/img/logo-perfil.png",
+     "face": "apoiador"
+    }
+   },
+   "fontesPatrocinio": [
+    "https://www.uniaomedica.com.br/noticia/uniao-medica-parabeniza-bahia-de-feira-pela-conquista-da-serie-b-do-campeonato-baiano/"
+   ]
   },
   "AD Jaguar": {
    "master": "Afya",
@@ -2378,7 +2694,7 @@
   },
   "AD Senador Guiomard": {
    "master": "Prefeitura de Senador Guiomard",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0029,
    "materialMensalMi": 0.0009,
    "tipo": "real parcial",
@@ -2389,7 +2705,7 @@
   },
   "AD Vasco da Gama": {
    "master": "Arasuper",
-   "material": "Lance Sports",
+   "material": "Lance",
    "masterMensalMi": 0.003,
    "materialMensalMi": 0.001,
    "tipo": "real",
@@ -2429,7 +2745,10 @@
    "masterLogo": null,
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelme_new_logo.svg",
    "fonte": "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Futebol_Clube_(Rio_Grande_do_Norte)",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://arquivodecamisolas.com/marca/robrac"
+   ]
   },
   "ARUC": {
    "master": "Sem patrocinador master",
@@ -2639,7 +2958,10 @@
    "masterLogo": null,
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://pt.wikipedia.org/wiki/Capivariano_Futebol_Clube",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "Castanhal EC": {
    "master": "Banpará",
@@ -2659,9 +2981,12 @@
    "materialMensalMi": 0.0006,
    "tipo": "real parcial",
    "masterLogo": "https://neropolis.go.gov.br/wp-content/uploads/2025/02/cropped-Logotipo-PNG-1.png",
-   "materialLogo": null,
+   "materialLogo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "fonte": "https://pt.wikipedia.org/wiki/Centro_Oeste_Futebol_Clube",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.netshoes.com.br/tolledo-sports?page=1&q=kit+5+camiseta+poliester"
+   ]
   },
   "Chapada Futebol Clube": {
    "master": "Conecta Urbanismo",
@@ -2683,11 +3008,14 @@
    "masterLogo": null,
    "materialLogo": "https://www.karilu.com.br/img/logo.png",
    "fonte": "https://pt.wikipedia.org/wiki/Clube_Andraus_Brasil",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://akta.pro/company-profiles/004prak/karilu-uniformes"
+   ]
   },
   "Clube Esportivo Naviraiense": {
    "master": "Grupo Asa Branca",
-   "material": "Altavia Esportes",
+   "material": "Altavia Sport",
    "masterMensalMi": 0.0022,
    "materialMensalMi": 0.0006,
    "tipo": "real parcial",
@@ -2698,7 +3026,7 @@
   },
   "Concórdia AC": {
    "master": "Sem patrocinador master",
-   "material": "Catê",
+   "material": "CATÊ",
    "masterMensalMi": 0.0027,
    "materialMensalMi": 0.0009,
    "tipo": "real parcial",
@@ -2749,7 +3077,10 @@
    "masterLogo": null,
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://pt.wikipedia.org/wiki/Clube_de_Regatas_Aquidauana",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "CS Sinop": {
    "master": "Prefeitura de Sinop",
@@ -2771,7 +3102,10 @@
    "masterLogo": "https://agrese.se.gov.br/wp-content/uploads/2026/01/lotese-png-verde-1024x291.png",
    "materialLogo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
    "fonte": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Aracaju",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://pt.wikipedia.org/wiki/Junpe_Sports"
+   ]
   },
   "Desportiva Ferroviária": {
    "master": "Soliduz",
@@ -2782,7 +3116,18 @@
    "masterLogo": "https://soliduz.com.br/wp-content/uploads/2026/02/Logo-Soliduz-Branca-768x301.png",
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Ferrovi%C3%A1ria_Vale_do_Rio_Doce",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "faces": {
+    "apoiador_0": {
+     "nome": "Soliduz Soluções Financeiras",
+     "logo": null,
+     "face": "apoiador"
+    }
+   },
+   "fontesPatrocinio": [
+    "https://www.instagram.com/reel/DhViDrLJ-Z-/",
+    "https://atendimento.iconesports.com.br/conhecer"
+   ]
   },
   "Dorense FC": {
    "master": "Prefeitura de Nossa Senhora das Dores",
@@ -2793,7 +3138,10 @@
    "masterLogo": null,
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Dorense_Futebol_Clube",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://arquivodecamisolas.com/marca/robrac"
+   ]
   },
   "Dourados AC": {
    "master": "Grupo ABV",
@@ -2808,7 +3156,7 @@
   },
   "EC Águia Negra": {
    "master": "Sem patrocinador master",
-   "material": "Olé Sports",
+   "material": "Olé Esportes",
    "masterMensalMi": 0.0018,
    "materialMensalMi": 0.0005,
    "tipo": "real parcial",
@@ -2866,7 +3214,7 @@
   },
   "EC Novo Hamburgo": {
    "master": "Comusa",
-   "material": "Dresch Sports",
+   "material": "Dresch Sport",
    "masterMensalMi": 0.0033,
    "materialMensalMi": 0.0009,
    "tipo": "real",
@@ -3196,7 +3544,7 @@
   },
   "Princesa do Solimões EC": {
    "master": "Prefeitura de Manacapuru",
-   "material": "Zelvia Esportes",
+   "material": "Zelvia Sport",
    "masterMensalMi": 0.002,
    "materialMensalMi": 0.0006,
    "tipo": "real parcial",
@@ -3227,7 +3575,7 @@
   },
   "Quixadá FC": {
    "master": "Prefeitura de Quixadá",
-   "material": "Senagraff",
+   "material": "SenaGraff",
    "masterMensalMi": 0.0029,
    "materialMensalMi": 0.0009,
    "tipo": "real",
@@ -3340,7 +3688,10 @@
    "masterLogo": null,
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Santa_Rosa_Esporte_Clube",
-   "verificadoEm": "2026-12-25"
+   "verificadoEm": "2026-12-25",
+   "fontesPatrocinio": [
+    "https://www.footballkitarchive.com/santa-rosa-ec-2026-home-kit-450162/"
+   ]
   },
   "Santos FC": {
    "master": "2A Importados",
@@ -3396,7 +3747,10 @@
    "materialLogo": null,
    "fonte": "https://pt.wikipedia.org/wiki/Sport_Club_Penedense",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://www.footballkitarchive.com/sc-penedense-2026-away-kit-444955/"
+   ]
   },
   "SD Serra FC": {
    "master": "Sem patrocinador master",
@@ -6792,7 +7146,7 @@
    "verificadoEm": "2026-12-25"
   },
   "CA Chacarita Juniors": {
-   "master": "Mr.Bet",
+   "master": "Mr. Bet",
    "material": "Hummel",
    "masterMensalMi": 0.0295,
    "materialMensalMi": 0.0074,
@@ -8530,7 +8884,7 @@
    "verificadoEm": "2026-12-25"
   },
   "Club Brugge KV": {
-   "master": "Betsson.sport",
+   "master": "Betsson",
    "material": "Castore",
    "masterMensalMi": 1.26,
    "materialMensalMi": 0.344,
@@ -8539,7 +8893,7 @@
    "materialLogo": "https://en.wikipedia.org/wiki/Special:FilePath/Castore_brand_logo.svg",
    "faces": {
     "master": {
-     "nome": "Betsson.sport",
+     "nome": "Betsson",
      "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Betsson_AB_Logo.svg"
     },
     "costas": {
@@ -9212,7 +9566,7 @@
   },
   "Bolívar La Paz": {
    "master": "Suzuki",
-   "material": "Marathon Sports",
+   "material": "Marathon",
    "masterMensalMi": 0.0675,
    "materialMensalMi": 0.019,
    "tipo": "real",
@@ -11449,7 +11803,7 @@
    "verificadoEm": "2026-12-25"
   },
   "AEK Larnaca": {
-   "master": "novibet",
+   "master": "Novibet",
    "material": "Puma",
    "masterMensalMi": 0.129,
    "materialMensalMi": 0.0443,
@@ -11458,7 +11812,7 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Puma-logo-(text).svg",
    "faces": {
     "master": {
-     "nome": "novibet",
+     "nome": "Novibet",
      "logo": null
     },
     "costas": {
@@ -13694,7 +14048,7 @@
   },
   "HB Köge": {
    "master": "Castus",
-   "material": "Capelli",
+   "material": "Capelli Sport",
    "masterMensalMi": 0.0495,
    "materialMensalMi": 0.0167,
    "tipo": "real",
@@ -15575,7 +15929,7 @@
    "verificadoEm": "2026-12-25"
   },
   "Slovan Bratislava": {
-   "master": "Niké",
+   "master": "Nike",
    "material": "Adidas",
    "masterMensalMi": 0.322,
    "materialMensalMi": 0.0977,
@@ -15584,7 +15938,7 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_2022_logo.svg",
    "faces": {
     "master": {
-     "nome": "Niké",
+     "nome": "Nike",
      "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nik%C3%A9_logo.png"
     },
     "costas": {
@@ -15673,7 +16027,7 @@
    "verificadoEm": "2026-12-25"
   },
   "FC Kosice": {
-   "master": "Niké",
+   "master": "Nike",
    "material": "Adidas",
    "masterMensalMi": 0.0365,
    "materialMensalMi": 0.0113,
@@ -15695,7 +16049,7 @@
    "verificadoEm": "2026-12-25"
   },
   "MFK Ruzomberok": {
-   "master": "Niké",
+   "master": "Nike",
    "material": "Adidas",
    "masterMensalMi": 0.0322,
    "materialMensalMi": 0.0094,
@@ -15717,7 +16071,7 @@
    "verificadoEm": "2026-12-25"
   },
   "Zeleziarne Podbrezova": {
-   "master": "Niké",
+   "master": "Nike",
    "material": "Adidas",
    "masterMensalMi": 0.0553,
    "materialMensalMi": 0.018,
@@ -16537,7 +16891,7 @@
   },
   "CD Castellón": {
    "master": "DoYouSpain",
-   "material": "Errea",
+   "material": "Erreà",
    "masterMensalMi": 0.378,
    "materialMensalMi": 0.121,
    "tipo": "real",
@@ -17629,7 +17983,7 @@
    "verificadoEm": "2026-12-25"
   },
   "San Diego FC": {
-   "master": "DIRECTV",
+   "master": "DirecTV",
    "material": "Adidas",
    "masterMensalMi": 0.297,
    "materialMensalMi": 0.103,
@@ -17638,7 +17992,7 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_2022_logo.svg",
    "faces": {
     "master": {
-     "nome": "DIRECTV",
+     "nome": "DirecTV",
      "logo": null
     },
     "costas": {
@@ -17852,7 +18206,7 @@
   },
   "Paide Linnameeskond": {
    "master": "Verston",
-   "material": "Capelli",
+   "material": "Capelli Sport",
    "masterMensalMi": 0.0113,
    "materialMensalMi": 0.0029,
    "tipo": "real",
@@ -19642,7 +19996,7 @@
   },
   "FC Ashantigold 04": {
    "master": "Vantora Motors",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0085,
    "materialMensalMi": 0.0025,
    "tipo": "fictício",
@@ -20127,7 +20481,7 @@
   },
   "Atromitos Athens": {
    "master": "Novibet",
-   "material": "Capelli",
+   "material": "Capelli Sport",
    "masterMensalMi": 0.143,
    "materialMensalMi": 0.0369,
    "tipo": "real",
@@ -20433,7 +20787,7 @@
   },
   "Ellas Syros": {
    "master": "ONEX / betsson",
-   "material": "Capelli",
+   "material": "Capelli Sport",
    "masterMensalMi": 0.0084,
    "materialMensalMi": 0.0024,
    "tipo": "real",
@@ -22127,7 +22481,7 @@
    "verificadoEm": "2026-12-25"
   },
   "Stoke City": {
-   "master": "bet365",
+   "master": "Bet365",
    "material": "Macron",
    "masterMensalMi": 0.754,
    "materialMensalMi": 0.213,
@@ -22136,7 +22490,7 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Macron_logo_horizontal_2025.svg",
    "faces": {
     "master": {
-     "nome": "bet365",
+     "nome": "Bet365",
      "logo": null
     },
     "costas": {
@@ -23263,7 +23617,7 @@
   },
   "Tamworth FC": {
    "master": "Dervyn Motors",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0021,
    "materialMensalMi": 0.0005,
    "tipo": "fictício",
@@ -24509,7 +24863,7 @@
    "verificadoEm": "2026-12-25"
   },
   "Inter Milan": {
-   "master": "Betsson.sport",
+   "master": "Betsson",
    "material": "Nike",
    "masterMensalMi": 4.28,
    "materialMensalMi": 1.23,
@@ -24518,7 +24872,7 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
    "faces": {
     "master": {
-     "nome": "Betsson.sport",
+     "nome": "Betsson",
      "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Betsson_AB_Logo.svg"
     },
     "costas": {
@@ -25981,7 +26335,7 @@
    "verificadoEm": "2026-12-25"
   },
   "SSC Bari": {
-   "master": "Betsson.sport",
+   "master": "Betsson",
    "material": "Erreà",
    "masterMensalMi": 0.0665,
    "materialMensalMi": 0.0176,
@@ -28102,7 +28456,7 @@
    "verificadoEm": "2026-12-25"
   },
   "FC RFS": {
-   "master": "Tonybet",
+   "master": "TonyBet",
    "material": "Nike",
    "masterMensalMi": 0.0486,
    "materialMensalMi": 0.0165,
@@ -28123,7 +28477,7 @@
   },
   "FK Liepaja": {
    "master": "Kelvora Retail",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0247,
    "materialMensalMi": 0.0064,
    "tipo": "fictício",
@@ -28583,7 +28937,7 @@
   },
   "US Hostert": {
    "master": "Xelvyn Telecom",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0072,
    "materialMensalMi": 0.0024,
    "tipo": "fictício",
@@ -28709,7 +29063,7 @@
   },
   "Floriana FC": {
    "master": "Kelvora Energy",
-   "material": "Errea",
+   "material": "Erreà",
    "masterMensalMi": 0.0548,
    "materialMensalMi": 0.0176,
    "tipo": "real",
@@ -31281,7 +31635,7 @@
   },
   "Auckland United FC": {
    "master": "Fervyn Foods",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0045,
    "materialMensalMi": 0.0015,
    "tipo": "fictício",
@@ -31299,7 +31653,7 @@
   },
   "Ferrymead Bays FC": {
    "master": "Xelvyn Energy",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0044,
    "materialMensalMi": 0.0012,
    "tipo": "fictício",
@@ -32186,7 +32540,7 @@
   },
   "De Graafschap Doetinchem": {
    "master": "Autohopper",
-   "material": "Robey Sports",
+   "material": "Robey",
    "masterMensalMi": 0.0526,
    "materialMensalMi": 0.0147,
    "tipo": "real",
@@ -32275,7 +32629,7 @@
   },
   "MVV Maastricht": {
    "master": "Estora Telecom",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0643,
    "materialMensalMi": 0.0214,
    "tipo": "fictício",
@@ -32284,7 +32638,7 @@
   },
   "NAC Breda": {
    "master": "OK Tankstations",
-   "material": "Robey Sports",
+   "material": "Robey",
    "masterMensalMi": 0.027,
    "materialMensalMi": 0.0069,
    "tipo": "real",
@@ -32326,7 +32680,7 @@
   },
   "Vitesse Arnhem": {
    "master": "Woolsocks",
-   "material": "Robey Sports",
+   "material": "Robey",
    "masterMensalMi": 0.0676,
    "materialMensalMi": 0.023,
    "tipo": "real",
@@ -33094,7 +33448,7 @@
   },
   "Pogon Szczecin": {
    "master": "Port Szczecin-Świnoujście / STS",
-   "material": "Capelli",
+   "material": "Capelli Sport",
    "masterMensalMi": 0.234,
    "materialMensalMi": 0.0595,
    "tipo": "real",
@@ -34620,7 +34974,7 @@
    "verificadoEm": "2026-12-25"
   },
   "Corvinul Hunedoara": {
-   "master": "Vbet",
+   "master": "VBET",
    "material": "Adidas",
    "masterMensalMi": 0.0912,
    "materialMensalMi": 0.0315,
@@ -34629,7 +34983,7 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_2022_logo.svg",
    "faces": {
     "master": {
-     "nome": "Vbet",
+     "nome": "VBET",
      "logo": null
     },
     "costas": {
@@ -34985,7 +35339,7 @@
   },
   "CS Dinamo Bucuresti": {
    "master": "Corvyn Beverages",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0084,
    "materialMensalMi": 0.0023,
    "tipo": "fictício",
@@ -35121,7 +35475,7 @@
   },
   "Zenit": {
    "master": "Gazprom",
-   "material": "Jögel",
+   "material": "Jogël",
    "masterMensalMi": 2.43,
    "materialMensalMi": 0.707,
    "tipo": "real",
@@ -35222,7 +35576,7 @@
   },
   "Spartak Moscow": {
    "master": "Lukoil",
-   "material": "Jögel",
+   "material": "Jogël",
    "masterMensalMi": 0.867,
    "materialMensalMi": 0.245,
    "tipo": "real",
@@ -35243,7 +35597,7 @@
   },
   "Akhmat Grozny": {
    "master": "Akhmat Foundation",
-   "material": "Jögel",
+   "material": "Jogël",
    "masterMensalMi": 0.205,
    "materialMensalMi": 0.0617,
    "tipo": "real",
@@ -35360,7 +35714,7 @@
   },
   "FC Orenburg": {
    "master": "EcoGas",
-   "material": "PRIMERA",
+   "material": "Primera",
    "masterMensalMi": 0.233,
    "materialMensalMi": 0.0751,
    "tipo": "real",
@@ -35389,7 +35743,7 @@
   },
   "FC Rostov": {
    "master": "Atlantis-Pak",
-   "material": "Jögel",
+   "material": "Jogël",
    "masterMensalMi": 0.401,
    "materialMensalMi": 0.117,
    "tipo": "real",
@@ -35732,7 +36086,7 @@
   },
   "SKA Khabarovsk": {
    "master": "Valvyn Energy",
-   "material": "Kinetta Sport",
+   "material": "Kinetta Esportes",
    "masterMensalMi": 0.0468,
    "materialMensalMi": 0.0126,
    "tipo": "fictício",
@@ -37694,7 +38048,7 @@
   },
   "Neuchâtel Xamax FCS": {
    "master": "Groupe E",
-   "material": "Capelli",
+   "material": "Capelli Sport",
    "masterMensalMi": 0.048,
    "materialMensalMi": 0.0138,
    "tipo": "real",
@@ -39899,7 +40253,7 @@
    "verificadoEm": "2026-12-25"
   },
   "Shakhtar Donetsk": {
-   "master": "FavBet",
+   "master": "Favbet",
    "material": "Puma",
    "masterMensalMi": 1.63,
    "materialMensalMi": 0.465,
@@ -39908,7 +40262,7 @@
    "materialLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Puma-logo-(text).svg",
    "faces": {
     "master": {
-     "nome": "FavBet",
+     "nome": "Favbet",
      "logo": null
     }
    },
@@ -41558,7 +41912,7 @@
   },
   "Feirense": {
    "master": "NUV Energia",
-   "material": "Niory",
+   "material": "Niory Sport",
    "masterMensalMi": 0.0027,
    "materialMensalMi": 0.0008,
    "tipo": "real",
@@ -41588,7 +41942,10 @@
    "materialLogo": null,
    "fonte": "https://www.instagram.com/p/DYZ_LZZx5GJ/",
    "verificadoEm": "2026-12-25",
-   "semMaster": true
+   "semMaster": true,
+   "fontesPatrocinio": [
+    "https://mantosdofutebol.com.br/2023/12/camisa-titular-barcelona-ilheus-2024/"
+   ]
   },
   "Feira FC": {
    "master": "Superbet",
@@ -41751,7 +42108,7 @@
    "verificadoEm": "2026-12-25"
   },
   "AS Roma": {
-   "master": "EUROBET.live",
+   "master": "Eurobet.live",
    "material": "Adidas",
    "masterMensalMi": 4.17,
    "materialMensalMi": 1.38,

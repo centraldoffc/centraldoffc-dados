@@ -1,10 +1,10 @@
 {
  "nome": "Perfis de patrocinadores — Central do FFC (Manager Central)",
  "atualizadoEm": "2026-12-25",
- "aviso": "Perfil de TODOS os patrocinadores reais que aparecem em patrocinios-clubes.json (master, material e faces; clubes fictício/nao_encontrado fora). Logo só quando já conferida nos dados ou Wikidata P154 com match exato de nome — sem logo inventada (null = não encontrada). Setor por indústria Wikidata (P452), face de material ou palavra clara do nome; null = não identificado com segurança. Clubes/face vêm dos dados por clube, com fontes de amostra por perfil.",
- "totalPatrocinadores": 2745,
- "comLogo": 634,
- "comSetor": 1072,
+ "aviso": "Perfil de TODOS os patrocinadores reais que aparecem em patrocinios-clubes.json (master, material e faces; clubes fictício/nao_encontrado fora). Logo só quando já conferida nos dados ou Wikidata P154 com match exato de nome — sem logo inventada (null = não encontrada). Setor por indústria Wikidata (P452), face de material ou palavra clara do nome; null = não identificado com segurança. Clubes/face vêm dos dados por clube, com fontes de amostra por perfil. Rodada 2 (25/12/2026): marcas pequenas brasileiras pesquisadas nos sites/redes das empresas; variantes de nome unificadas (Niory Sport, Junpe Sports etc.); Meias Neres (não Metas Neres); logo só com fonte; sem fonte fica null/nao_encontrado. Rodada 2 (25/12/2026): marcas pequenas brasileiras pesquisadas nos sites/redes das empresas; variantes de nome unificadas (Niory Sport, Junpe Sports etc.); Meias Neres (não Metas Neres); logo só com fonte; sem fonte fica null/nao_encontrado.",
+ "totalPatrocinadores": 2722,
+ "comLogo": 628,
+ "comSetor": 1059,
  "comWikidata": 1130,
  "patrocinadores": {
   "Adidas": {
@@ -3005,19 +3005,38 @@
     {
      "clube": "ÍBV Vestmannaeyjar",
      "face": "material"
+    },
+    {
+     "clube": "FC Kosice",
+     "face": "master"
+    },
+    {
+     "clube": "MFK Ruzomberok",
+     "face": "master"
+    },
+    {
+     "clube": "Slovan Bratislava",
+     "face": "master"
+    },
+    {
+     "clube": "Zeleziarne Podbrezova",
+     "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q483915",
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Bundesliga",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_2._Bundesliga",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_3._Liga"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Bundesliga",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_3._Liga",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Slovak_First_Football_League",
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
+    "https://www.wikidata.org/wiki/Q165023",
+    "https://www.wikidata.org/wiki/Q483915"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 133,
+   "totalClubes": 137,
    "faces": {
-    "material": 133
+    "material": 133,
+    "master": 4
    },
    "wikidata": "https://www.wikidata.org/wiki/Q483915",
    "descricao": "American athletic equipment company",
@@ -4603,19 +4622,29 @@
     {
      "clube": "Yeovil Town FC",
      "face": "material"
+    },
+    {
+     "clube": "CD Castellón",
+     "face": "material"
+    },
+    {
+     "clube": "Floriana FC",
+     "face": "material"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q1361595",
     "https://en.wikipedia.org/wiki/2026%E2%80%9327_3._Liga",
-    "https://www.footyheadlines.com/league/Jupiler Pro League",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Maltese_Premier_League",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Qatar_Stars_League",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Segunda_Divisi%C3%B3n",
     "https://www.footballkitarchive.com/kv-mechelen-2026-27-gk-1-kit-503100/history/",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Qatar_Stars_League"
+    "https://www.footyheadlines.com/league/Jupiler Pro League",
+    "https://www.wikidata.org/wiki/Q1361595"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 36,
+   "totalClubes": 38,
    "faces": {
-    "material": 36
+    "material": 38
    },
    "wikidata": "https://www.wikidata.org/wiki/Q1361595",
    "descricao": "Italian sports equipment company supplier",
@@ -5225,19 +5254,48 @@
     {
      "clube": "Viborg FF",
      "face": "material"
+    },
+    {
+     "clube": "Atromitos Athens",
+     "face": "material"
+    },
+    {
+     "clube": "Ellas Syros",
+     "face": "material"
+    },
+    {
+     "clube": "HB Köge",
+     "face": "material"
+    },
+    {
+     "clube": "Neuchâtel Xamax FCS",
+     "face": "material"
+    },
+    {
+     "clube": "Paide Linnameeskond",
+     "face": "material"
+    },
+    {
+     "clube": "Pogon Szczecin",
+     "face": "material"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q55146336",
     "https://en.wikipedia.org/wiki/2026%E2%80%9327_2._Bundesliga",
     "https://en.wikipedia.org/wiki/2026%E2%80%9327_3._Liga",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Danish_1st_Division",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece_2",
+    "https://en.wikipedia.org/wiki/2026_Liga_de_Primera",
+    "https://en.wikipedia.org/wiki/2026_Meistriliiga",
     "https://www.footyheadlines.com/league/2. Liga (Austria)",
-    "https://en.wikipedia.org/wiki/2026_Liga_de_Primera"
+    "https://www.wikidata.org/wiki/Q30525782",
+    "https://www.wikidata.org/wiki/Q55146336"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 12,
+   "totalClubes": 18,
    "faces": {
-    "material": 12
+    "material": 18
    },
    "wikidata": "https://www.wikidata.org/wiki/Q55146336",
    "descricao": "American sportswear company",
@@ -5257,7 +5315,7 @@
      "face": "master"
     },
     {
-     "clube": "Feira FC",
+     "clube": "Feira Forte Club",
      "face": "master"
     },
     {
@@ -5439,8 +5497,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 11,
    "faces": {
-    "master": 1,
-    "material": 10
+    "material": 10,
+    "master": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q841014",
    "descricao": "cycling team",
@@ -5681,27 +5739,65 @@
     {
      "clube": "Sampaio Corrêa",
      "face": "material"
+    },
+    {
+     "clube": "São Bernardo",
+     "face": "material"
+    },
+    {
+     "clube": "Velo Clube",
+     "face": "material"
+    },
+    {
+     "clube": "Brusque",
+     "face": "material",
+     "fonte": "https://pt.wikipedia.org/wiki/Junpe_Sports"
+    },
+    {
+     "clube": "Maringá",
+     "face": "material",
+     "fonte": "https://pt.wikipedia.org/wiki/Junpe_Sports"
+    },
+    {
+     "clube": "Portuguesa",
+     "face": "material",
+     "fonte": "https://pt.wikipedia.org/wiki/Junpe_Sports"
+    },
+    {
+     "clube": "Sport",
+     "face": "material",
+     "fonte": "https://meusport.com/noticias-do-sport-recife/sport-novidade-futsal/"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q139970089",
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
+    "https://globalgaminginsider.com/news/1687/playbet-becomes-csa-football-clubs-main-sponsor",
+    "https://meusport.com/noticias-do-sport-recife/sport-novidade-futsal/",
+    "https://onefootball.com.br/pt-br/noticias/noroeste-anuncia-a-junpe-como-nova-fornecedora-para-2027-43903704",
     "https://pt.wikipedia.org/wiki/Agremia%C3%A7%C3%A3o_Sportiva_Arapiraquense",
-    "https://pt.wikipedia.org/wiki/Esporte_Clube_Noroeste",
     "https://pt.wikipedia.org/wiki/Cianorte_Futebol_Clube",
-    "https://globalgaminginsider.com/news/1687/playbet-becomes-csa-football-clubs-main-sponsor"
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_Noroeste",
+    "https://pt.wikipedia.org/wiki/Junpe_Sports",
+    "https://www.footyheadlines.com/1638273399/no-more-tolledo-asa-de-arapiraca-announce-junpe-kit-deal.html",
+    "https://www.footyheadlines.com/7800976417/sampaio-correa-announces-junpe-kit-deal-for-2027.html",
+    "https://www.instagram.com/p/Dd13iCOl5lf/",
+    "https://www.ocuriosodofutebol.com.br/2026/02/quem-veste-os-times-do-futebol-paulista.html",
+    "https://www.wikidata.org/wiki/Q139970089"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 10,
+   "totalClubes": 16,
    "faces": {
-    "material": 10
+    "material": 16
    },
    "wikidata": "https://www.wikidata.org/wiki/Q139970089",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
+   "setor": "Material esportivo (uniformes de clubes, profissional e escolar)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://junpeuniformes.com.br",
+   "instagram": "https://www.instagram.com/junpeuniformes/"
   },
   "Volt Sport": {
    "nome": "Volt Sport",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Volt_Sport_logo_in_Commons.png",
+   "logo": "https://d2hsmyz2lp9oef.cloudfront.net/Custom/Content/Themes/volt/Images/icons/favicon-volt.png",
    "clubes": [
     {
      "clube": "América-MG",
@@ -5742,6 +5838,21 @@
     {
      "clube": "Vitória",
      "face": "material"
+    },
+    {
+     "clube": "Santa Cruz",
+     "face": "material",
+     "fonte": "https://cbv.com.br/noticias/CBV/2025-05-06/volt-sport-e-a-nova-fornecedora-de-material-esportivo-da-cbv"
+    },
+    {
+     "clube": "Rio Branco-ES",
+     "face": "material",
+     "fonte": "https://www.instagram.com/p/DhT0Lmkjt4n/"
+    },
+    {
+     "clube": "Barra-SC",
+     "face": "material",
+     "fonte": "https://www.footyheadlines.com/5411831047/no-more-volt-barra-fc-announce-athleta-kit-deal-until-2029.html"
     }
    ],
    "fontes": [
@@ -5749,16 +5860,23 @@
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
     "https://www.instagram.com/p/Dc1thDCmKwm/",
-    "https://jec.com.br/wp-content/uploads/2026/04/JEC-Report-10-a-16-de-Abril-de-2026.pdf"
+    "https://jec.com.br/wp-content/uploads/2026/04/JEC-Report-10-a-16-de-Abril-de-2026.pdf",
+    "https://maquinadoesporte.com.br/futebol/volt-sport-quer-se-tornar-a-maior-marca-esportiva-brasileira-e-mira-expansao-internacional/",
+    "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/com-nova-fornecedora-america-mg-lanca-camisas-para-2027-veja-fotos.ghtm",
+    "https://cbv.com.br/noticias/CBV/2025-05-06/volt-sport-e-a-nova-fornecedora-de-material-esportivo-da-cbv",
+    "https://www.footyheadlines.com/5411831047/no-more-volt-barra-fc-announce-athleta-kit-deal-until-2029.html",
+    "https://www.instagram.com/p/DhT0Lmkjt4n/"
    ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 10,
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "totalClubes": 13,
    "faces": {
-    "material": 10
+    "material": 13
    },
    "wikidata": "https://www.wikidata.org/wiki/Q136996285",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
+   "setor": "Material esportivo e moda casual (uniformes, calcados, acessorios)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://www.voltsport.com.br",
+   "instagram": "https://www.instagram.com/somosvolt/"
   },
   "Athleta": {
    "nome": "Athleta",
@@ -5799,24 +5917,52 @@
     {
      "clube": "Tokyo Verdy",
      "face": "material"
+    },
+    {
+     "clube": "Confiança",
+     "face": "material",
+     "fonte": "https://www.instagram.com/p/DeCRuVih0jm/"
+    },
+    {
+     "clube": "América-MG",
+     "face": "material",
+     "fonte": "https://americafc.com.br/athleta-apresenta-as-novas-camisas-do-america-para-2027"
+    },
+    {
+     "clube": "Barra-SC",
+     "face": "material",
+     "fonte": "https://onefootball.com.br/pt-br/noticias/barra-fc-anuncia-a-athleta-como-nova-fornecedora-para-2027-44008341"
+    },
+    {
+     "clube": "Sport",
+     "face": "material",
+     "fonte": "https://maquinadoesporte.com.br/analise/fortaleza-trocara-volt-por-athleta-que-tera-dois-clubes-na-serie-a-do-brasileirao/"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q3784882",
+    "https://americafc.com.br/athleta-apresenta-as-novas-camisas-do-america-para-2027",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
+    "https://maquinadoesporte.com.br/analise/fortaleza-trocara-volt-por-athleta-que-tera-dois-clubes-na-serie-a-do-brasileirao/",
+    "https://mirassolfc.com.br/blogs/news/pela-1%C2%AA-vez-na-historia-mirassol-fc-e-athleta-lancam-uniforme-rosa-em-apoio-a-campanha-do-outubro-rosa",
+    "https://onefootball.com.br/pt-br/noticias/america-mg-anuncia-a-athleta-como-nova-fornecedora-para-2027-43930979",
+    "https://onefootball.com.br/pt-br/noticias/barra-fc-anuncia-a-athleta-como-nova-fornecedora-para-2027-44008341",
     "https://pt.wikipedia.org/wiki/Pouso_Alegre_Futebol_Clube",
-    "https://pt.wikipedia.org/wiki/Santa_Catarina_Clube"
+    "https://pt.wikipedia.org/wiki/Santa_Catarina_Clube",
+    "https://www.instagram.com/p/DeCRuVih0jm/",
+    "https://www.wikidata.org/wiki/Q3784882"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 9,
+   "totalClubes": 13,
    "faces": {
-    "material": 9
+    "material": 13
    },
    "wikidata": "https://www.wikidata.org/wiki/Q3784882",
    "descricao": "genus of molluscs",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
+   "setor": "Material esportivo (vestuario de futebol e futevolei)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://athletabrasil.com",
+   "instagram": "https://www.instagram.com/athletabrasil/"
   },
   "Caliente": {
    "nome": "Caliente",
@@ -5935,7 +6081,7 @@
   },
   "Tolledo Sports": {
    "nome": "Tolledo Sports",
-   "logo": null,
+   "logo": "https://images.tcdn.com.br/files/757343/themes/67/img/settings/Branca.png",
    "clubes": [
     {
      "clube": "AE Jataiense",
@@ -5972,6 +6118,31 @@
     {
      "clube": "Real Brasília FC",
      "face": "material"
+    },
+    {
+     "clube": "AA Anapolina",
+     "face": "material",
+     "fonte": "https://www.tolledosports.com.br/vista-as-cores-do-seu-clube"
+    },
+    {
+     "clube": "Sampaio Corrêa",
+     "face": "material",
+     "fonte": "https://mantosdofutebol.com.br/tag/tolledo-sports/"
+    },
+    {
+     "clube": "ASA",
+     "face": "material",
+     "fonte": "https://mantosdofutebol.com.br/tag/tolledo-sports/"
+    },
+    {
+     "clube": "Centro Oeste FC",
+     "face": "material",
+     "fonte": "https://www.netshoes.com.br/tolledo-sports?page=1&q=kit+5+camiseta+poliester"
+    },
+    {
+     "clube": "Anápolis",
+     "face": "material",
+     "fonte": "https://esportegoiano.com.br/anapolis-apresenta-uniforme-titular-2027-confira-fotos/"
     }
    ],
    "fontes": [
@@ -5979,19 +6150,29 @@
     "https://pt.wikipedia.org/wiki/Capital_Clube_de_Futebol",
     "https://pt.wikipedia.org/wiki/Goiatuba_Esporte_Clube",
     "https://pt.wikipedia.org/wiki/Inhumas_Esporte_Clube",
-    "https://pt.wikipedia.org/wiki/Monte_Roraima_Futebol_Clube"
+    "https://pt.wikipedia.org/wiki/Monte_Roraima_Futebol_Clube",
+    "https://www.tolledosports.com.br/vista-as-cores-do-seu-clube",
+    "https://www.instagram.com/p/DTDIgrLkfy2/",
+    "https://www.instagram.com/p/DRkkreDiQIc/",
+    "https://mantosdofutebol.com.br/tag/tolledo-sports/",
+    "https://www.instagram.com/p/DQKTm32DSox/",
+    "https://www.netshoes.com.br/tolledo-sports?page=1&q=kit+5+camiseta+poliester",
+    "https://esportegoiano.com.br/anapolis-apresenta-uniforme-titular-2027-confira-fotos/",
+    "https://esportegoiano.com.br/rio-verde-apresenta-uniformes-goianao-inova-camisa-goleiro-veja-fotos/"
    ],
-   "totalClubes": 9,
+   "totalClubes": 14,
    "faces": {
-    "material": 9
+    "material": 14
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Material esportivo (uniformes de clubes profissionais e sport wear)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://www.tolledosports.com.br",
+   "instagram": "https://www.instagram.com/tolledosports/"
   },
   "Marathon": {
    "nome": "Marathon",
-   "logo": null,
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marathon%20blue%20logo.png",
    "clubes": [
     {
      "clube": "Barcelona SC Guayaquil",
@@ -6024,24 +6205,30 @@
     {
      "clube": "Universitario de Vinto",
      "face": "material"
+    },
+    {
+     "clube": "Bolívar La Paz",
+     "face": "material"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q40244",
-    "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2026",
-    "https://en.wikipedia.org/wiki/2026_Liga_de_Primera",
     "https://en.wikipedia.org/wiki/2026_LigaPro_Serie_A",
-    "https://en.wikipedia.org/wiki/2026_Liga_1_(Peru)"
+    "https://en.wikipedia.org/wiki/2026_Liga_1_(Peru)",
+    "https://en.wikipedia.org/wiki/2026_Liga_de_Primera",
+    "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2026",
+    "https://www.footballkitarchive.com/club-bolivar-2026-home-kit/448137/",
+    "https://www.wikidata.org/wiki/Q3027516",
+    "https://www.wikidata.org/wiki/Q40244"
    ],
-   "totalClubes": 8,
+   "totalClubes": 9,
    "faces": {
-    "material": 8
+    "material": 9
    },
    "wikidata": "https://www.wikidata.org/wiki/Q40244",
    "descricao": "long-distance running event with an official distance of 42.195 km",
    "setor": "Material esportivo",
    "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "logoFonte": "Wikidata Q3027516 (P154)"
   },
   "Select": {
    "nome": "Select",
@@ -6281,8 +6468,8 @@
    "totalClubes": 7,
    "faces": {
     "costas": 2,
-    "manga": 1,
-    "master": 4
+    "master": 4,
+    "manga": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q224710",
    "descricao": "Romanian telecommunications company",
@@ -6370,22 +6557,39 @@
     {
      "clube": "Tuna Luso",
      "face": "material"
+    },
+    {
+     "clube": "Santa Rosa EC",
+     "face": "material",
+     "fonte": "https://www.footballkitarchive.com/santa-rosa-ec-2026-home-kit-450162/"
+    },
+    {
+     "clube": "Oratório",
+     "face": "material",
+     "fonte": "https://www.instagram.com/reel/DgXThZpJ5v8/"
     }
    ],
    "fontes": [
-    "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Atl%C3%A9tico_Sampaio",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-    "https://pt.wikipedia.org/wiki/Tuna_Luso_Brasileira",
     "https://pt.wikipedia.org/wiki/Capit%C3%A3o_Po%C3%A7o_Esporte_Clube",
-    "https://pt.wikipedia.org/wiki/Independente_Esporte_Clube_%28Amap%C3%A1%29"
+    "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Atl%C3%A9tico_Sampaio",
+    "https://pt.wikipedia.org/wiki/Independente_Esporte_Clube_%28Amap%C3%A1%29",
+    "https://pt.wikipedia.org/wiki/Tuna_Luso_Brasileira",
+    "https://www.footballkitarchive.com/santa-rosa-ec-2026-home-kit-450162/",
+    "https://www.footballkitarchive.com/sao-raimundo-pa-2026-home-kit-440046/",
+    "https://www.instagram.com/p/DQcukengSRR/",
+    "https://www.instagram.com/p/DehgprsGwjv/",
+    "https://www.instagram.com/reel/DgXThZpJ5v8/"
    ],
-   "totalClubes": 7,
+   "totalClubes": 9,
    "faces": {
-    "material": 7
+    "material": 9
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Material esportivo (uniformes personalizados, Braganca-PA)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://www.lojagolkiper.com.br",
+   "instagram": "https://www.instagram.com/golkiper_oficial/"
   },
   "Red Bull": {
    "nome": "Red Bull",
@@ -6438,8 +6642,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 7,
    "faces": {
-    "master": 7,
-    "costas": 2
+    "costas": 2,
+    "master": 7
    },
    "wikidata": "https://www.wikidata.org/wiki/Q51482",
    "descricao": "brand of energy drinks sold by Red Bull GmbH",
@@ -6618,11 +6822,15 @@
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q106807198",
+    "https://mantosdofutebol.com.br/2026/01/camisas-imperatriz-2026-allprint/",
     "https://pt.wikipedia.org/wiki/%C3%81guia_de_Marab%C3%A1_Futebol_Clube",
-    "https://pt.wikipedia.org/wiki/Sociedade_Imperatriz_de_Desportos",
+    "https://pt.wikipedia.org/wiki/Camet%C3%A1_Sport_Club",
     "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Cristal",
-    "https://pt.wikipedia.org/wiki/Camet%C3%A1_Sport_Club"
+    "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_e_Recreativa_S%C3%A3o_Jos%C3%A9",
+    "https://pt.wikipedia.org/wiki/Sociedade_Imperatriz_de_Desportos",
+    "https://www.instagram.com/p/Demc9MXlOXO/",
+    "https://www.instagram.com/p/DhFvHQMpNEn/",
+    "https://www.wikidata.org/wiki/Q106807198"
    ],
    "totalClubes": 6,
    "faces": {
@@ -6631,7 +6839,8 @@
    "wikidata": "https://www.wikidata.org/wiki/Q106807198",
    "setor": "Material esportivo",
    "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "logoFonte": null,
+   "instagram": "https://www.instagram.com/allprintsport/"
   },
   "Betsson": {
    "nome": "Betsson",
@@ -6660,70 +6869,39 @@
     {
      "clube": "Sliema Wanderers",
      "face": "master"
+    },
+    {
+     "clube": "Club Brugge KV",
+     "face": "master"
+    },
+    {
+     "clube": "Inter Milan",
+     "face": "master"
+    },
+    {
+     "clube": "SSC Bari",
+     "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q2723182",
+    "https://cornerofsport.com/en/articles/inter-sign-record-euro85m-sleeve-sponsorship-with-bbva-qkz4",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_A",
     "https://en.wikipedia.org/wiki/2025_AFA_Liga_Profesional_de_F%C3%BAtbol",
-    "https://www.threads.com/@nacionaloficial/post/DXwj_xvkf7L",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_C",
     "https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece",
-    "https://cornerofsport.com/en/articles/inter-sign-record-euro85m-sleeve-sponsorship-with-bbva-qkz4"
+    "https://www.threads.com/@nacionaloficial/post/DXwj_xvkf7L",
+    "https://www.wikidata.org/wiki/Q2723182"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 6,
+   "totalClubes": 9,
    "faces": {
-    "master": 6
+    "master": 9
    },
    "wikidata": "https://www.wikidata.org/wiki/Q2723182",
    "descricao": "online gambling company",
    "setor": "Apostas esportivas / jogos",
    "setorFonte": "nome da marca (palavra do setor)"
-  },
-  "Capelli": {
-   "nome": "Capelli",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Capelli_Sport_Logo.svg",
-   "clubes": [
-    {
-     "clube": "Atromitos Athens",
-     "face": "material"
-    },
-    {
-     "clube": "Ellas Syros",
-     "face": "material"
-    },
-    {
-     "clube": "HB Köge",
-     "face": "material"
-    },
-    {
-     "clube": "Neuchâtel Xamax FCS",
-     "face": "material"
-    },
-    {
-     "clube": "Paide Linnameeskond",
-     "face": "material"
-    },
-    {
-     "clube": "Pogon Szczecin",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q30525782",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Danish_1st_Division",
-    "https://en.wikipedia.org/wiki/2026_Meistriliiga",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece_2"
-   ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 6,
-   "faces": {
-    "material": 6
-   },
-   "wikidata": "https://www.wikidata.org/wiki/Q30525782",
-   "descricao": "family name",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
   },
   "Etihad Airways": {
    "nome": "Etihad Airways",
@@ -6805,15 +6983,19 @@
     "https://pt.wikipedia.org/wiki/Maric%C3%A1_Futebol_Clube",
     "https://pt.wikipedia.org/wiki/Nova_Igua%C3%A7u_Futebol_Clube",
     "https://pt.wikipedia.org/wiki/Vit%C3%B3ria_Futebol_Clube_(Brasil)",
-    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Ferrovi%C3%A1ria_Vale_do_Rio_Doce"
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Ferrovi%C3%A1ria_Vale_do_Rio_Doce",
+    "https://atendimento.iconesports.com.br/conhecer",
+    "https://www.instagram.com/p/DVyhl5nDlXO/"
    ],
    "totalClubes": 6,
    "faces": {
     "material": 6
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Material esportivo (fabrica de uniformes personalizados, Vila Velha-ES)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://atendimento.iconesports.com.br/conhecer",
+   "instagram": "https://www.instagram.com/iconesports/"
   },
   "Robey": {
    "nome": "Robey",
@@ -6842,16 +7024,31 @@
     {
      "clube": "Sparta Rotterdam",
      "face": "material"
+    },
+    {
+     "clube": "De Graafschap Doetinchem",
+     "face": "material"
+    },
+    {
+     "clube": "NAC Breda",
+     "face": "material"
+    },
+    {
+     "clube": "Vitesse Arnhem",
+     "face": "material"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q30106431",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Eredivisie",
-    "https://wikiless.reallyaweso.me/wiki/2026–27_Eredivisie"
+    "https://wikiless.reallyaweso.me/wiki/2026–27_Eredivisie",
+    "https://www.footballkitarchive.com/de-graafschap-2026-27-home-kit-494048/",
+    "https://www.footballkitarchive.com/nac-breda-2026-27-third-kit-488856/",
+    "https://www.footballkitarchive.com/vitesse-2026-27-special-kit-517746/",
+    "https://www.wikidata.org/wiki/Q30106431"
    ],
-   "totalClubes": 6,
+   "totalClubes": 9,
    "faces": {
-    "material": 6
+    "material": 9
    },
    "wikidata": "https://www.wikidata.org/wiki/Q30106431",
    "descricao": "family name",
@@ -6994,7 +7191,7 @@
   },
   "Banpará": {
    "nome": "Banpará",
-   "logo": "https://www.ciriodenazare.com.br/public_html/index.php/img-render/sponsor/g/banpara-page-0001_b6fb31ca894f88bbb9d3b30a0835aa3f.jpg",
+   "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d8/Banpara_logo.png/250px-Banpara_logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
    "clubes": [
     {
      "clube": "Amazônia Independente FC",
@@ -7015,24 +7212,34 @@
     {
      "clube": "São Raimundo EC",
      "face": "master"
+    },
+    {
+     "clube": "Paysandu",
+     "face": "master",
+     "fonte": "https://www.paysandu.com.br/noticias/6327/apos-ampliacao-de-parceria-com-o-governo-caldeirao-passa-a-se-chamar-estadio-banpara-curuzu"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q16496450",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
+    "https://en.wikipedia.org/wiki/Banpar%C3%A1",
+    "https://igamingbrazil.com/casas-de-apostas/2024/02/16/sites-de-apostas-dominam-68-dos-patrocinios-de-clubes-brasileiros/",
     "https://pt.wikipedia.org/wiki/Amazônia_Independente_Futebol_Clube",
+    "https://pt.wikipedia.org/wiki/S%C3%A3o_Francisco_Futebol_Clube_(Santar%C3%A9m)",
+    "https://www.banpara.b.br/socioambiental/esporte/",
     "https://www.footyheadlines.com/league/Campeonato%20Paraense",
-    "https://pt.wikipedia.org/wiki/S%C3%A3o_Francisco_Futebol_Clube_(Santar%C3%A9m)"
+    "https://www.paysandu.com.br/noticias/6327/apos-ampliacao-de-parceria-com-o-governo-caldeirao-passa-a-se-chamar-estadio-banpara-curuzu",
+    "https://www.wikidata.org/wiki/Q16496450"
    ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 5,
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "totalClubes": 6,
    "faces": {
-    "master": 5
+    "master": 6
    },
    "wikidata": "https://www.wikidata.org/wiki/Q16496450",
    "descricao": "Brazilian banking institution",
-   "setor": "banco",
-   "setorFonte": "Wikidata Q16496450 (indústria P452)"
+   "setor": "Banco estatal / servicos financeiros",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://www.banpara.b.br/"
   },
   "Boman": {
    "nome": "Boman",
@@ -7385,18 +7592,23 @@
     {
      "clube": "Kalamata FC",
      "face": "master"
+    },
+    {
+     "clube": "AEK Larnaca",
+     "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q142282939",
     "https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece",
     "https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece_2",
-    "https://www.mediotiempo.com/futbol/liga-mx/de-casas-de-apuestas-hasta-una-funeraria-las-119-marcas-que-saturan-los-uniformes-de-la-liga-mx"
+    "https://www.instagram.com/p/DctgmiNiPC7/",
+    "https://www.mediotiempo.com/futbol/liga-mx/de-casas-de-apuestas-hasta-una-funeraria-las-119-marcas-que-saturan-los-uniformes-de-la-liga-mx",
+    "https://www.wikidata.org/wiki/Q142282939"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 5,
+   "totalClubes": 6,
    "faces": {
-    "master": 4,
+    "master": 5,
     "frente": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q142282939",
@@ -7623,9 +7835,9 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 4,
    "faces": {
-    "barra_frontal": 1,
     "costas": 1,
-    "ombro": 2
+    "ombro": 2,
+    "barra_frontal": 1
    },
    "setor": "Financeiro / consórcio / investimentos",
    "setorFonte": "nome da marca (palavra do setor)"
@@ -7663,10 +7875,10 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 4,
    "faces": {
+    "master": 2,
     "shorts": 1,
     "costas": 1,
-    "manga": 1,
-    "master": 2
+    "manga": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q11958562",
    "descricao": "Danish bank",
@@ -7779,42 +7991,6 @@
    "setor": "Material esportivo",
    "setorFonte": "face de fornecedora de material nos dados",
    "logoFonte": null
-  },
-  "Jögel": {
-   "nome": "Jögel",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_J%C3%B6gel.svg",
-   "clubes": [
-    {
-     "clube": "Akhmat Grozny",
-     "face": "material"
-    },
-    {
-     "clube": "FC Rostov",
-     "face": "material"
-    },
-    {
-     "clube": "Spartak Moscow",
-     "face": "material"
-    },
-    {
-     "clube": "Zenit",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q125143329",
-    "https://wiki.autismit.com/content/wikipedia_en_all_maxi_2026-08/2025%E2%80%9326_Russian_Premier_League",
-    "https://wiki.autismit.com/content/wikipedia_en_all_maxi_2026-08/2026%E2%80%9327_Russian_Premier_League"
-   ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 4,
-   "faces": {
-    "material": 4
-   },
-   "wikidata": "https://www.wikidata.org/wiki/Q125143329",
-   "descricao": "Brand Sportswear",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
   },
   "Kyrios": {
    "nome": "Kyrios",
@@ -7959,41 +8135,6 @@
    "setorFonte": "nome da marca (palavra do setor)",
    "logoFonte": null
   },
-  "Niké": {
-   "nome": "Niké",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nik%C3%A9_logo.png",
-   "clubes": [
-    {
-     "clube": "FC Kosice",
-     "face": "master"
-    },
-    {
-     "clube": "MFK Ruzomberok",
-     "face": "master"
-    },
-    {
-     "clube": "Slovan Bratislava",
-     "face": "master"
-    },
-    {
-     "clube": "Zeleziarne Podbrezova",
-     "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q165023",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Slovak_First_Football_League"
-   ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 4,
-   "faces": {
-    "master": 4
-   },
-   "wikidata": "https://www.wikidata.org/wiki/Q165023",
-   "descricao": "goddess of victory in Greek mythology",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
-  },
   "Niory Sport": {
    "nome": "Niory Sport",
    "logo": null,
@@ -8003,7 +8144,7 @@
      "face": "material"
     },
     {
-     "clube": "Feira FC",
+     "clube": "Feira Forte Club",
      "face": "material"
     },
     {
@@ -8013,20 +8154,56 @@
     {
      "clube": "Sertão FC",
      "face": "material"
+    },
+    {
+     "clube": "Feirense",
+     "face": "material"
+    },
+    {
+     "clube": "Fluminense de Feira",
+     "face": "material"
+    },
+    {
+     "clube": "Jacuipense",
+     "face": "material"
+    },
+    {
+     "clube": "Atlético de Alagoinhas",
+     "face": "material",
+     "fonte": "https://www.instagram.com/p/DQp5i8pCQ06/"
+    },
+    {
+     "clube": "Petrolina",
+     "face": "material",
+     "fonte": "https://www.instagram.com/reel/DEsgDB2Pzx9/"
     }
    ],
    "fontes": [
-    "https://pt.wikipedia.org/wiki/Porto_Sport_Club",
     "https://feirinhadesantana.com.br/feira-fc-niory-sport-parceria-oficial-2026/",
-    "https://www.instagram.com/p/DYZ_LZZx5GJ/"
+    "https://fluminensedefeira.com.br/Noticias.html",
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_Jacuipense",
+    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF",
+    "https://pt.wikipedia.org/wiki/Fluminense_de_Feira_Futebol_Clube",
+    "https://pt.wikipedia.org/wiki/Porto_Sport_Club",
+    "https://www.instagram.com/p/DYZ_LZZx5GJ/",
+    "https://niorysport.com/sobre/",
+    "https://loja.niorysport.com/",
+    "https://www.instagram.com/reel/DEsgDB2Pzx9/",
+    "https://www.instagram.com/p/DeuwcFvvqjh/",
+    "https://mantosdofutebol.com.br/2026/04/fluminense-de-feira-novas-camisas-2026/",
+    "https://www.instagram.com/p/DQp5i8pCQ06/",
+    "https://mantosdofutebol.com.br/2023/12/camisa-titular-barcelona-ilheus-2024/",
+    "https://www.futebol.feira.br/noticia/core3-tecnologia-sera-patrocinadora-master-da-selecao-de-feira-de-santana-no-intermunicipal-2026"
    ],
-   "totalClubes": 4,
+   "totalClubes": 9,
    "faces": {
-    "material": 4
+    "material": 9
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Material esportivo / confeccao de uniformes personalizados",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://niorysport.com/",
+   "instagram": "@niorysport"
   },
   "Oxen": {
    "nome": "Oxen",
@@ -8117,21 +8294,32 @@
     {
      "clube": "Volta Redonda",
      "face": "material"
+    },
+    {
+     "clube": "Betim",
+     "face": "material",
+     "fonte": "https://www.instagram.com/p/DbBCSOtsxuB/"
     }
    ],
    "fontes": [
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
     "https://pt.wikipedia.org/wiki/Sampaio_Corr%C3%AAa_Futebol_e_Esporte",
     "https://pt.wikipedia.org/wiki/Ferrovi%C3%A1rio_Atl%C3%A9tico_Clube_(Cear%C3%A1)",
-    "https://pt.wikipedia.org/wiki/Tocantin%C3%B3polis_Esporte_Clube"
+    "https://pt.wikipedia.org/wiki/Tocantin%C3%B3polis_Esporte_Clube",
+    "https://onefootball.com.br/pt-br/noticias/camisas-do-volta-redonda-fc-2027-sao-lancadas-pela-pratic-sport-43961258",
+    "https://www.instagram.com/p/Df5qZh9u2-8/",
+    "https://www.instagram.com/p/DbBCSOtsxuB/",
+    "https://www.instagram.com/reel/DYmoLq1PRGE/"
    ],
-   "totalClubes": 4,
+   "totalClubes": 5,
    "faces": {
-    "material": 4
+    "material": 5
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Material esportivo (uniformes personalizados, Cariacica-ES)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "http://www.praticsport.com.br/",
+   "instagram": "https://www.instagram.com/praticsport_/"
   },
   "Rapicuotas": {
    "nome": "Rapicuotas",
@@ -8161,8 +8349,8 @@
    ],
    "totalClubes": 4,
    "faces": {
-    "frente": 1,
-    "master": 3
+    "master": 3,
+    "frente": 1
    },
    "setor": "Financeiro",
    "setorFonte": "nome da marca (palavra do setor)",
@@ -8187,23 +8375,39 @@
     {
      "clube": "SC Penedense",
      "face": "material"
+    },
+    {
+     "clube": "Sport",
+     "face": "material",
+     "fonte": "https://www.instagram.com/p/DWFL0L_kRgm/"
+    },
+    {
+     "clube": "América FC",
+     "face": "material",
+     "fonte": "https://arquivodecamisolas.com/marca/robrac"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q96724381",
+    "https://arquivodecamisolas.com/marca/robrac",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
+    "https://mantosdofutebol.com.br/2025/12/camisas-itabaiana-2026-robrac/",
     "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Coruripe",
     "https://pt.wikipedia.org/wiki/Dorense_Futebol_Clube",
-    "https://pt.wikipedia.org/wiki/Sport_Club_Penedense"
+    "https://pt.wikipedia.org/wiki/Sport_Club_Penedense",
+    "https://www.footballkitarchive.com/aa-guarany-porto-da-folha-2026-home-kit-445787/",
+    "https://www.footballkitarchive.com/sc-penedense-2026-away-kit-444955/",
+    "https://www.instagram.com/p/DWFL0L_kRgm/",
+    "https://www.wikidata.org/wiki/Q96724381"
    ],
-   "totalClubes": 4,
+   "totalClubes": 6,
    "faces": {
-    "material": 4
+    "material": 6
    },
    "wikidata": "https://www.wikidata.org/wiki/Q96724381",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Material esportivo (uniformes, Santana do Ipanema-AL)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "instagram": "https://www.instagram.com/robracuniformes/"
   },
   "Sina Sport": {
    "nome": "Sina Sport",
@@ -8570,16 +8774,21 @@
     {
      "clube": "Parintins FC",
      "face": "material"
+    },
+    {
+     "clube": "Clube Esportivo Naviraiense",
+     "face": "material"
     }
    ],
    "fontes": [
-    "https://www.instagram.com/p/DTYIjECgN1N/",
+    "https://pt.wikipedia.org/wiki/Clube_Esportivo_Naviraiense",
     "https://pt.wikipedia.org/wiki/Dourados_Atl%C3%A9tico_Clube",
-    "https://pt.wikipedia.org/wiki/Parintins_Futebol_Clube"
+    "https://pt.wikipedia.org/wiki/Parintins_Futebol_Clube",
+    "https://www.instagram.com/p/DTYIjECgN1N/"
    ],
-   "totalClubes": 3,
+   "totalClubes": 4,
    "faces": {
-    "material": 3
+    "material": 4
    },
    "setor": "Material esportivo",
    "setorFonte": "face de fornecedora de material nos dados",
@@ -8684,7 +8893,7 @@
   },
   "Banrisul": {
    "nome": "Banrisul",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Banrisul_Logo_(2022).svg",
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Banrisul_Logo_%282022%29.svg/500px-Banrisul_Logo_%282022%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20241226024521",
    "clubes": [
     {
      "clube": "Caxias",
@@ -8708,11 +8917,14 @@
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q4857098",
+    "https://banrisul.com.br/bob/site/link/quem-somos.html",
+    "https://commons.wikimedia.org/wiki/File:Banrisul_Logo_(2022).svg",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C"
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
+    "https://www.banrisul.com.br/bob/site/link/noticia-completa_224992.html",
+    "https://www.wikidata.org/wiki/Q4857098"
    ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
    "totalClubes": 3,
    "faces": {
     "master": 3,
@@ -8720,8 +8932,9 @@
    },
    "wikidata": "https://www.wikidata.org/wiki/Q4857098",
    "descricao": "Brazilian banking institution",
-   "setor": "Banco / financeiro",
-   "setorFonte": "nome da marca (palavra do setor)"
+   "setor": "Banco estatal / servicos financeiros",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://www.banrisul.com.br"
   },
   "Bet365 Scores": {
    "nome": "Bet365 Scores",
@@ -8773,36 +8986,6 @@
     "https://www.footballkitarchive.com/cucuta-deportivo-2026-gk-4-kit-531035/",
     "https://www.footballkitarchive.com/deportes-tolima-2026-third-kit-445295/",
     "https://www.footballkitarchive.com/club-junior-fc-2026-home-v2-kit-488090/"
-   ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 3,
-   "faces": {
-    "master": 3
-   },
-   "setor": "Apostas esportivas / jogos",
-   "setorFonte": "nome da marca (palavra do setor)"
-  },
-  "Betsson.sport": {
-   "nome": "Betsson.sport",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Betsson_AB_Logo.svg",
-   "clubes": [
-    {
-     "clube": "Club Brugge KV",
-     "face": "master"
-    },
-    {
-     "clube": "Inter Milan",
-     "face": "master"
-    },
-    {
-     "clube": "SSC Bari",
-     "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_A",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_C"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 3,
@@ -9046,17 +9229,22 @@
     {
      "clube": "NK Lokomotiva Zagreb",
      "face": "master"
+    },
+    {
+     "clube": "Shakhtar Donetsk",
+     "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q16527189",
+    "http://m.gracesacramento.org/a/6414896",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Premier_League",
     "https://www.footballkitarchive.com/gnk-dinamo-zagreb-2025-26-home-kit-384622/history/",
-    "http://m.gracesacramento.org/a/6414896"
+    "https://www.wikidata.org/wiki/Q16527189"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 3,
+   "totalClubes": 4,
    "faces": {
-    "master": 3
+    "master": 4
    },
    "wikidata": "https://www.wikidata.org/wiki/Q16527189",
    "setor": "entretenimento, gambling business",
@@ -9064,7 +9252,7 @@
   },
   "Finta": {
    "nome": "Finta",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Finta_Logo.svg",
+   "logo": "https://finta.com.br/cdn/shop/files/logotipo-finta-negativo.png?v=1732820716&width=600",
    "clubes": [
     {
      "clube": "Atlético de Alagoinhas",
@@ -9085,15 +9273,17 @@
     "https://pt.wikipedia.org/wiki/Alagoinhas_Atl%C3%A9tico_Clube",
     "https://pt.wikipedia.org/wiki/Clube_N%C3%A1utico_Marc%C3%ADlio_Dias"
    ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
    "totalClubes": 3,
    "faces": {
     "material": 3
    },
    "wikidata": "https://www.wikidata.org/wiki/Q427117",
    "descricao": "manipulative tactic in sport or military intended to mislead, confuse the adversary with an act resembling an attack",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
+   "setor": "Material esportivo (chuteiras, bolas, luvas, confecções/uniformes)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://finta.com.br/",
+   "instagram": "https://www.instagram.com/finta.br"
   },
   "Galvyn Foods": {
    "nome": "Galvyn Foods",
@@ -9206,23 +9396,46 @@
     {
      "clube": "Água Santa",
      "face": "material"
+    },
+    {
+     "clube": "Ferroviário",
+     "face": "material",
+     "fonte": "https://www.instagram.com/p/DgcjIjKjvTl/"
+    },
+    {
+     "clube": "Portuguesa",
+     "face": "material",
+     "fonte": "https://akta.pro/company-profiles/004prak/karilu-uniformes"
+    },
+    {
+     "clube": "Londrina",
+     "face": "material",
+     "fonte": "https://www.instagram.com/reel/DIWZaBbx2YU/"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q22157757",
+    "https://akta.pro/company-profiles/004prak/karilu-uniformes",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
+    "https://pt.wikipedia.org/wiki/Clube_Andraus_Brasil",
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_%C3%81gua_Santa",
+    "https://tudosobrepaulista.com.br/materia/linense-karilu-fornecedora-material-esportivo-centenario-2027/",
+    "https://www.instagram.com/p/DJWxRbYRs0r/",
+    "https://www.instagram.com/p/DgcjIjKjvTl/",
+    "https://www.instagram.com/reel/DIWZaBbx2YU/",
     "https://www.ocuriosodofutebol.com.br/2026/02/quem-veste-os-times-do-futebol-paulista.html",
-    "https://pt.wikipedia.org/wiki/Clube_Andraus_Brasil"
+    "https://www.wikidata.org/wiki/Q22157757"
    ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 3,
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "totalClubes": 6,
    "faces": {
-    "material": 3
+    "material": 6
    },
    "wikidata": "https://www.wikidata.org/wiki/Q22157757",
    "descricao": "Wikimedia disambiguation page",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
+   "setor": "Material esportivo e uniformes corporativos (Londrina-PR)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://www.karilu.com.br",
+   "instagram": "https://www.instagram.com/karilusport/"
   },
   "Kraken": {
    "nome": "Kraken",
@@ -9304,22 +9517,27 @@
     {
      "clube": "Sousa",
      "face": "material"
+    },
+    {
+     "clube": "AD Vasco da Gama",
+     "face": "material"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q1801787",
-    "https://pt.wikipedia.org/wiki/Sousa_Esporte_Clube",
     "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Cultural_e_Desportiva_Potiguar",
-    "https://pt.wikipedia.org/wiki/Esporte_Clube_de_Patos"
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Vasco_da_Gama",
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_de_Patos",
+    "https://pt.wikipedia.org/wiki/Sousa_Esporte_Clube",
+    "https://www.wikidata.org/wiki/Q1801787"
    ],
-   "totalClubes": 3,
+   "totalClubes": 4,
    "faces": {
-    "material": 3
+    "material": 4
    },
    "wikidata": "https://www.wikidata.org/wiki/Q1801787",
    "descricao": "male given name",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
+   "setor": "Material esportivo / uniformes de futebol",
+   "setorFonte": "site oficial/pesquisa rodada 2",
    "logoFonte": null
   },
   "Lotese": {
@@ -9440,8 +9658,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 3,
    "faces": {
-    "master": 2,
-    "manga": 1
+    "manga": 1,
+    "master": 2
    },
    "wikidata": "https://www.wikidata.org/wiki/Q663626",
    "descricao": "cruise line",
@@ -9478,36 +9696,6 @@
    "descricao": "health service provider in Uruguay",
    "setor": "Saúde",
    "setorFonte": "nome da marca (palavra do setor)"
-  },
-  "Niory": {
-   "nome": "Niory",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "Feirense",
-     "face": "material"
-    },
-    {
-     "clube": "Fluminense de Feira",
-     "face": "material"
-    },
-    {
-     "clube": "Jacuipense",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Fluminense_de_Feira_Futebol_Clube",
-    "https://pt.wikipedia.org/wiki/Esporte_Clube_Jacuipense",
-    "https://fluminensedefeira.com.br/Noticias.html"
-   ],
-   "totalClubes": 3,
-   "faces": {
-    "material": 3
-   },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
   },
   "Offside": {
    "nome": "Offside",
@@ -9637,39 +9825,9 @@
    "setor": "Companhia aérea",
    "setorFonte": "nome da marca (palavra do setor)"
   },
-  "Robey Sports": {
-   "nome": "Robey Sports",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "De Graafschap Doetinchem",
-     "face": "material"
-    },
-    {
-     "clube": "NAC Breda",
-     "face": "material"
-    },
-    {
-     "clube": "Vitesse Arnhem",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://www.footballkitarchive.com/de-graafschap-2026-27-home-kit-494048/",
-    "https://www.footballkitarchive.com/nac-breda-2026-27-third-kit-488856/",
-    "https://www.footballkitarchive.com/vitesse-2026-27-special-kit-517746/"
-   ],
-   "totalClubes": 3,
-   "faces": {
-    "material": 3
-   },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
-  },
   "SBE Sports": {
    "nome": "SBE Sports",
-   "logo": null,
+   "logo": "https://sbesportes.com.br/wp-content/uploads/2025/08/logo-1.webp",
    "clubes": [
     {
      "clube": "EC Avenida",
@@ -9693,9 +9851,11 @@
    "faces": {
     "material": 3
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Uniformes esportivos personalizados (Venâncio Aires-RS)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://sbesportes.com.br/",
+   "instagram": "https://www.instagram.com/sbe_sports"
   },
   "Seven": {
    "nome": "Seven",
@@ -9732,7 +9892,7 @@
   },
   "Sicoob": {
    "nome": "Sicoob",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logotipo_do_Sicoob.svg",
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Logotipo_do_Sicoob.svg/500px-Logotipo_do_Sicoob.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260425042650",
    "clubes": [
     {
      "clube": "Chapecoense",
@@ -9745,24 +9905,47 @@
     {
      "clube": "Rio Branco de Venda Nova FC",
      "face": "master"
+    },
+    {
+     "clube": "Sport",
+     "face": "master",
+     "fonte": "https://www.sicoob.com.br:443/web/sicoobcredicarpa/noticias/-/asset_publisher/xAioIawpOI5S/content/id/282551125"
+    },
+    {
+     "clube": "Náutico",
+     "face": "apoiador",
+     "fonte": "https://www.instagram.com/p/DhD2oJAoJ4G/"
+    },
+    {
+     "clube": "Chapecoense",
+     "face": "apoiador",
+     "fonte": "https://www.sicoob.com.br/web/sicoob/noticias/-/asset_publisher/xAioIawpOI5S/content/id/322906091"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q28679754",
+    "https://commons.wikimedia.org/wiki/File:Logotipo_do_Sicoob.svg",
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
     "https://pt.wikipedia.org/wiki/Forte_Futebol_Clube",
-    "https://pt.wikipedia.org/wiki/Rio_Branco_Futebol_Clube"
+    "https://pt.wikipedia.org/wiki/Rio_Branco_Futebol_Clube",
+    "https://www.instagram.com/p/DhD2oJAoJ4G/",
+    "https://www.sicoob.com.br/web/sicoob",
+    "https://www.sicoob.com.br/web/sicoob/noticias/-/asset_publisher/xAioIawpOI5S/content/id/322906091",
+    "https://www.sicoob.com.br:443/web/sicoobcredicarpa/noticias/-/asset_publisher/xAioIawpOI5S/content/id/282551125",
+    "https://www.sicoob.com.br:443/web/sicoobcredinor/noticias/-/asset_publisher/xAioIawpOI5S/content/sicoob-credinor-fortalece-parceria-com-north-esporte-clube-em-visita-ao-centro-de-treinamento-do-time",
+    "https://www.wikidata.org/wiki/Q28679754"
    ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 3,
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "totalClubes": 5,
    "faces": {
     "costas": 1,
-    "master": 2
+    "master": 3,
+    "apoiador": 2
    },
    "wikidata": "https://www.wikidata.org/wiki/Q28679754",
    "descricao": "largest cooperative financial system in Brazil",
-   "setor": "Banco / financeiro",
-   "setorFonte": "nome da marca (palavra do setor)"
+   "setor": "Instituicao financeira cooperativa",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://www.sicoob.com.br/web/sicoob"
   },
   "Six5Six": {
    "nome": "Six5Six",
@@ -9892,10 +10075,10 @@
    ],
    "totalClubes": 3,
    "faces": {
-    "costas_inferior": 2,
-    "shorts": 1,
     "manga": 1,
-    "treino": 1
+    "treino": 1,
+    "costas_inferior": 2,
+    "shorts": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q115209705",
    "descricao": "Brazilian supermarket chain",
@@ -9989,8 +10172,8 @@
    ],
    "totalClubes": 3,
    "faces": {
-    "costas": 1,
-    "manga": 2
+    "manga": 2,
+    "costas": 1
    },
    "setor": "Turismo",
    "setorFonte": "nome da marca (palavra do setor)",
@@ -10051,8 +10234,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 3,
    "faces": {
-    "frente": 2,
-    "master": 1
+    "master": 1,
+    "frente": 2
    },
    "wikidata": "https://www.wikidata.org/wiki/Q125181654",
    "descricao": "Russian sports betting company",
@@ -10146,8 +10329,8 @@
    ],
    "totalClubes": 3,
    "faces": {
-    "meia": 1,
     "torax": 1,
+    "meia": 1,
     "shorts": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q112672924",
@@ -10666,19 +10849,35 @@
     {
      "clube": "Falcon FC",
      "face": "master"
+    },
+    {
+     "clube": "Sergipe",
+     "face": "master",
+     "fonte": "https://www.instagram.com/p/DTVaxiCDYl3/"
+    },
+    {
+     "clube": "Confiança",
+     "face": "apoiador",
+     "fonte": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Confian%C3%A7a"
     }
    ],
    "fontes": [
     "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
-    "https://pt.wikipedia.org/wiki/Falcon_Futebol_Clube"
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Confian%C3%A7a",
+    "https://pt.wikipedia.org/wiki/Falcon_Futebol_Clube",
+    "https://www.banesecard.com.br/",
+    "https://www.banesecard.com.br/quem-somos",
+    "https://www.instagram.com/p/DTVaxiCDYl3/"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 2,
+   "totalClubes": 3,
    "faces": {
-    "master": 2
+    "master": 3,
+    "apoiador": 1
    },
-   "setor": "Banco / financeiro",
-   "setorFonte": "nome da marca (palavra do setor)"
+   "setor": "Cartao de credito / solucoes de pagamento (servicos financeiros)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://www.banesecard.com.br/"
   },
   "Banrural": {
    "nome": "Banrural",
@@ -10754,8 +10953,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "manga": 1,
-    "master": 1
+    "master": 1,
+    "manga": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q806189",
    "descricao": "Spanish banking group",
@@ -11026,8 +11225,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "ombro": 1,
-    "master": 1
+    "master": 1,
+    "ombro": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q10261894",
    "descricao": "Brazilian currency from 1970 to 1986",
@@ -11566,15 +11765,21 @@
     {
      "clube": "CA River Plate",
      "face": "costas"
+    },
+    {
+     "clube": "San Diego FC",
+     "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q1056839",
-    "https://en.wikipedia.org/wiki/2025_AFA_Liga_Profesional_de_F%C3%BAtbol"
+    "https://en.wikipedia.org/wiki/2025_AFA_Liga_Profesional_de_F%C3%BAtbol",
+    "https://www.forsoccer.com/insight/2026-mls-jersey-sponsors/",
+    "https://www.wikidata.org/wiki/Q1056839"
    ],
-   "totalClubes": 2,
+   "totalClubes": 3,
    "faces": {
-    "costas": 2
+    "costas": 2,
+    "master": 1
    },
    "logoFonte": "Wikidata Q1056839 (P154)",
    "wikidata": "https://www.wikidata.org/wiki/Q1056839",
@@ -11602,8 +11807,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "manga": 1,
-    "shorts": 1
+    "shorts": 1,
+    "manga": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q139836916",
    "descricao": "restaurant in Northfleet, Gravesham, Kent, England",
@@ -11749,34 +11954,6 @@
    "setorFonte": "face de fornecedora de material nos dados",
    "logoFonte": "Wikimedia Commons (arquivo de logo com nome exato)"
   },
-  "Errea": {
-   "nome": "Errea",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Erre%C3%A0%20Sport%20logo.svg",
-   "clubes": [
-    {
-     "clube": "CD Castellón",
-     "face": "material"
-    },
-    {
-     "clube": "Floriana FC",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q1361595",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Segunda_Divisi%C3%B3n",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Maltese_Premier_League"
-   ],
-   "totalClubes": 2,
-   "faces": {
-    "material": 2
-   },
-   "logoFonte": "Wikidata Q1361595 (P154)",
-   "wikidata": "https://www.wikidata.org/wiki/Q1361595",
-   "descricao": "Italian sports equipment company supplier",
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
-  },
   "Esportiva Bet": {
    "nome": "Esportiva Bet",
    "logo": null,
@@ -11905,8 +12082,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "shorts": 1,
-    "master": 1
+    "master": 1,
+    "shorts": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q20683531",
    "descricao": "song by Klumben & Raske Penge",
@@ -12012,8 +12189,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "costas": 1,
-    "master": 1
+    "master": 1,
+    "costas": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q200535",
    "descricao": "abundance of value",
@@ -12068,8 +12245,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "costas": 1,
-    "master": 1
+    "master": 1,
+    "costas": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q62705553",
    "descricao": "family name",
@@ -12177,8 +12354,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "master": 1,
-    "manga": 1
+    "manga": 1,
+    "master": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q122021485",
    "descricao": "book edition published in 2018",
@@ -12256,17 +12433,23 @@
     {
      "clube": "Grêmio",
      "face": "ombro"
+    },
+    {
+     "clube": "Brusque",
+     "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q10294065",
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A"
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
+    "https://www.wikidata.org/wiki/Q10294065"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 2,
+   "totalClubes": 3,
    "faces": {
     "manga": 2,
-    "ombro": 1
+    "ombro": 1,
+    "master": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q10294065",
    "descricao": "Brazilian department store chain",
@@ -12321,8 +12504,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "master": 1,
-    "manga": 1
+    "manga": 1,
+    "master": 1
    },
    "setor": null,
    "setorFonte": null
@@ -12398,8 +12581,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "costas": 1,
-    "master": 1
+    "master": 1,
+    "costas": 1
    },
    "setor": null,
    "setorFonte": null,
@@ -12471,15 +12654,33 @@
     {
      "clube": "FC Pyunik Yerevan",
      "face": "material"
+    },
+    {
+     "clube": "Akhmat Grozny",
+     "face": "material"
+    },
+    {
+     "clube": "FC Rostov",
+     "face": "material"
+    },
+    {
+     "clube": "Spartak Moscow",
+     "face": "material"
+    },
+    {
+     "clube": "Zenit",
+     "face": "material"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q125143329",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Armenian_Premier_League"
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Armenian_Premier_League",
+    "https://wiki.autismit.com/content/wikipedia_en_all_maxi_2026-08/2025%E2%80%9326_Russian_Premier_League",
+    "https://wiki.autismit.com/content/wikipedia_en_all_maxi_2026-08/2026%E2%80%9327_Russian_Premier_League",
+    "https://www.wikidata.org/wiki/Q125143329"
    ],
-   "totalClubes": 2,
+   "totalClubes": 6,
    "faces": {
-    "material": 2
+    "material": 6
    },
    "logoFonte": "Wikidata Q125143329 (P154)",
    "wikidata": "https://www.wikidata.org/wiki/Q125143329",
@@ -12510,31 +12711,6 @@
    "setor": "Apostas esportivas / jogos",
    "setorFonte": "nome da marca (palavra do setor)",
    "logoFonte": null
-  },
-  "Junpe": {
-   "nome": "Junpe",
-   "logo": "https://www.cianortefc.com.br/wp-content/uploads/2026/04/junpe-colorido-png.png",
-   "clubes": [
-    {
-     "clube": "São Bernardo",
-     "face": "material"
-    },
-    {
-     "clube": "Velo Clube",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
-    "https://www.ocuriosodofutebol.com.br/2026/02/quem-veste-os-times-do-futebol-paulista.html"
-   ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 2,
-   "faces": {
-    "material": 2
-   },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados"
   },
   "Kamito": {
    "nome": "Kamito",
@@ -12627,15 +12803,20 @@
     {
      "clube": "Pombal EC",
      "face": "material"
+    },
+    {
+     "clube": "AD Senador Guiomard",
+     "face": "material"
     }
    ],
    "fontes": [
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Senador_Guiomard",
     "https://pt.wikipedia.org/wiki/Fast_Clube",
     "https://www.instagram.com/p/DglAVElkWoL/"
    ],
-   "totalClubes": 2,
+   "totalClubes": 3,
    "faces": {
-    "material": 2
+    "material": 3
    },
    "setor": "Material esportivo",
    "setorFonte": "face de fornecedora de material nos dados",
@@ -12689,8 +12870,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "barra_lateral": 1,
-    "master": 1
+    "master": 1,
+    "barra_lateral": 1
    },
    "logoFonte": "Wikidata Q107395722 (P154)",
    "wikidata": "https://www.wikidata.org/wiki/Q107395722",
@@ -13043,9 +13224,10 @@
    "faces": {
     "material": 2
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Criação e produção de vestuário esportivo (Paulista-PE)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "instagram": "https://www.instagram.com/lwgacompany"
   },
   "Mastercard": {
    "nome": "Mastercard",
@@ -13173,8 +13355,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "manga": 1,
-    "master": 1
+    "master": 1,
+    "manga": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q1881443",
    "descricao": "British origin-Chinese car company",
@@ -13230,8 +13412,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "master": 1,
-    "manga": 1
+    "manga": 1,
+    "master": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q2609533",
    "descricao": "Chinese electrical appliance manufacturer",
@@ -13359,15 +13541,20 @@
     {
      "clube": "CA Huracán",
      "face": "master"
+    },
+    {
+     "clube": "CA Chacarita Juniors",
+     "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q106996097",
-    "https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol"
+    "https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol",
+    "https://www.facebook.com/chacaoficial/posts/pfbid02G23Z9VVpHXXWgHKgfafb4ZXQ2FH4WxqKvu6BTo9ZZBy68JhGroc6DbSbGoxAk94sl",
+    "https://www.wikidata.org/wiki/Q106996097"
    ],
-   "totalClubes": 2,
+   "totalClubes": 3,
    "faces": {
-    "master": 2
+    "master": 3
    },
    "wikidata": "https://www.wikidata.org/wiki/Q106996097",
    "descricao": "creative work; part of HKBU Heritage (ID = HER-010449)",
@@ -13604,8 +13791,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "manga": 1,
-    "master": 1
+    "master": 1,
+    "manga": 1
    },
    "setor": "Saúde",
    "setorFonte": "nome da marca (palavra do setor)",
@@ -14020,8 +14207,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "shorts": 1,
-    "lateral": 1
+    "lateral": 1,
+    "shorts": 1
    },
    "setor": null,
    "setorFonte": null,
@@ -14215,7 +14402,7 @@
   },
   "SenaGraff": {
    "nome": "SenaGraff",
-   "logo": null,
+   "logo": "https://senagraff.com.br/wp-content/uploads/2026/01/SENAGRAFF-ESPORTS-LOGO-1-1024x225.png",
    "clubes": [
     {
      "clube": "Atlético-CE",
@@ -14224,19 +14411,26 @@
     {
      "clube": "Iguatu",
      "face": "material"
+    },
+    {
+     "clube": "Quixadá FC",
+     "face": "material"
     }
    ],
    "fontes": [
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Iguatu",
     "https://pt.wikipedia.org/wiki/Futebol_Clube_Atl%C3%A9tico_Cearense",
-    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Iguatu"
+    "https://pt.wikipedia.org/wiki/Quixadá_Futebol_Clube"
    ],
-   "totalClubes": 2,
+   "totalClubes": 3,
    "faces": {
-    "material": 2
+    "material": 3
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Uniformes esportivos personalizados (Senador Pompeu-CE)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://senagraff.com.br/",
+   "instagram": "https://www.instagram.com/sena_graff"
   },
   "SevenSports": {
    "nome": "SevenSports",
@@ -14282,8 +14476,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "manga": 1,
-    "master": 1
+    "master": 1,
+    "manga": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q54863641",
    "descricao": "Singaporean e-commerce company",
@@ -14670,9 +14864,10 @@
    "faces": {
     "material": 2
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Material esportivo / uniformes e loja oficial de clube",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "instagram": "https://www.instagram.com/start.esporte"
   },
   "Sunderland of Scotland": {
    "nome": "Sunderland of Scotland",
@@ -14700,7 +14895,7 @@
   },
   "Super Bolla": {
    "nome": "Super Bolla",
-   "logo": null,
+   "logo": "https://images.tcdn.com.br/img/img_prod/814571/1638901214_logo-navbar.svg",
    "clubes": [
     {
      "clube": "Aparecidense",
@@ -14719,9 +14914,11 @@
    "faces": {
     "material": 2
    },
-   "setor": "Material esportivo",
-   "setorFonte": "face de fornecedora de material nos dados",
-   "logoFonte": null
+   "setor": "Uniformes esportivos personalizados / fábrica de material esportivo",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://superbolla.com.br/",
+   "instagram": "https://www.instagram.com/superbolla"
   },
   "Super Siesta": {
    "nome": "Super Siesta",
@@ -15002,8 +15199,8 @@
    ],
    "totalClubes": 2,
    "faces": {
-    "shorts": 1,
-    "costas": 1
+    "costas": 1,
+    "shorts": 1
    },
    "setor": null,
    "setorFonte": null,
@@ -15139,8 +15336,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "costas_inferior": 1,
-    "master": 1
+    "master": 1,
+    "costas_inferior": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q7865295",
    "descricao": "Brazilian medical work cooperative and health insurance operator",
@@ -15379,8 +15576,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "master": 1,
-    "shorts": 1
+    "shorts": 1,
+    "master": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q246",
    "descricao": "German automotive brand; manufacturing subsidiary of Volkswagen Group",
@@ -15510,8 +15707,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 2,
    "faces": {
-    "manga": 1,
-    "master": 1
+    "master": 1,
+    "manga": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q113381618",
    "descricao": "international company that develops products for digital asset management",
@@ -15607,15 +15804,20 @@
     {
      "clube": "Santos FC",
      "face": "material"
+    },
+    {
+     "clube": "Princesa do Solimões EC",
+     "face": "material"
     }
    ],
    "fontes": [
+    "https://pt.wikipedia.org/wiki/Princesa_do_Solim%C3%B5es_Esporte_Clube",
     "https://pt.wikipedia.org/wiki/Santos_Futebol_Clube_(Macap%C3%A1)",
     "https://www.facebook.com/usp.aspikine/posts/pfbid025FNmzXF53Fa8mV4g9vcPtQeRt3BkGuMnSAnvduZQG5gWF2cwoTqBiLHUEmhofZHJl"
    ],
-   "totalClubes": 2,
+   "totalClubes": 3,
    "faces": {
-    "material": 2
+    "material": 3
    },
    "setor": "Material esportivo",
    "setorFonte": "face de fornecedora de material nos dados",
@@ -17747,26 +17949,6 @@
    "setor": "eletrónica",
    "setorFonte": "Wikidata Q1611033 (indústria P452)"
   },
-  "Altavia Esportes": {
-   "nome": "Altavia Esportes",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "Clube Esportivo Naviraiense",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Clube_Esportivo_Naviraiense"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
-  },
   "Altay Resurs": {
    "nome": "Altay Resurs",
    "logo": null,
@@ -19361,26 +19543,36 @@
   },
   "Aurora": {
    "nome": "Aurora",
-   "logo": null,
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Logotipo_da_Aurora_Coop.svg/330px-Logotipo_da_Aurora_Coop.svg.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
    "clubes": [
     {
      "clube": "Chapecoense",
      "face": "master"
+    },
+    {
+     "clube": "Chapecoense",
+     "face": "apoiador",
+     "fonte": "https://chapecoense.com/2026/02/03/chapecoense-e-aurora-renovam-parceria-em-solenidade-na-arena-conda/"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q11326182",
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A"
+    "https://auroracoop.com.br/",
+    "https://chapecoense.com/2026/02/03/chapecoense-e-aurora-renovam-parceria-em-solenidade-na-arena-conda/",
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
+    "https://pt.wikipedia.org/wiki/Cooperativa_Central_Aurora_Alimentos",
+    "https://www.wikidata.org/wiki/Q11326182"
    ],
    "totalClubes": 1,
    "faces": {
-    "master": 1
+    "master": 1,
+    "apoiador": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q11326182",
    "descricao": "time that marks the beginning of the twilight before sunrise",
-   "setor": null,
+   "setor": "Alimentos / cooperativa agroindustrial (proteinas, lacteos)",
    "setorFonte": null,
-   "logoFonte": null
+   "logoFonte": null,
+   "site": "https://auroracoop.com.br/"
   },
   "AUS Global": {
    "nome": "AUS Global",
@@ -19777,26 +19969,6 @@
    "descricao": "American company",
    "setor": "software de projeto de circuitos integrados",
    "setorFonte": "Wikidata Q4833114 (indústria P452)",
-   "logoFonte": null
-  },
-  "Açaí no Kilo": {
-   "nome": "Açaí no Kilo",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "Feira Forte Club",
-     "face": "apoiador"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "apoiador": 1
-   },
-   "setor": "Alimentos e bebidas",
-   "setorFonte": "nome da marca (palavra do setor)",
    "logoFonte": null
   },
   "Açores / N9V.pt": {
@@ -21283,38 +21455,20 @@
     {
      "clube": "Lincoln Red Imps FC",
      "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q557620",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Gibraltar_Football_League"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "master": 1
-   },
-   "logoFonte": "Wikidata Q557620 (P154)",
-   "wikidata": "https://www.wikidata.org/wiki/Q557620",
-   "descricao": "British online gambling company",
-   "setor": "jogo de apostas, lazer, jogos de apostas online",
-   "setorFonte": "Wikidata Q557620 (indústria P452)"
-  },
-  "bet365": {
-   "nome": "bet365",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bet365%20Logo.svg",
-   "clubes": [
+    },
     {
      "clube": "Stoke City",
      "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q557620",
-    "https://football.fandom.com/wiki/2025%E2%80%9326_EFL_Championship"
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Gibraltar_Football_League",
+    "https://football.fandom.com/wiki/2025%E2%80%9326_EFL_Championship",
+    "https://www.wikidata.org/wiki/Q557620"
    ],
-   "totalClubes": 1,
+   "totalClubes": 2,
    "faces": {
-    "master": 1
+    "master": 2
    },
    "logoFonte": "Wikidata Q557620 (P154)",
    "wikidata": "https://www.wikidata.org/wiki/Q557620",
@@ -24142,34 +24296,19 @@
     {
      "clube": "Caxias",
      "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": null,
-   "setorFonte": null,
-   "logoFonte": null
-  },
-  "Catê": {
-   "nome": "Catê",
-   "logo": null,
-   "clubes": [
+    },
     {
      "clube": "Concórdia AC",
      "face": "material"
     }
    ],
    "fontes": [
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C",
     "https://www.inconcas.com.br/noticias/categoria/8-esportes"
    ],
-   "totalClubes": 1,
+   "totalClubes": 2,
    "faces": {
-    "material": 1
+    "material": 2
    },
    "setor": null,
    "setorFonte": null,
@@ -24635,8 +24774,8 @@
    ],
    "totalClubes": 1,
    "faces": {
-    "master": 1,
-    "manga": 1
+    "manga": 1,
+    "master": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q11913559",
    "descricao": "comic writer and artist (1927-2006)",
@@ -28245,29 +28384,6 @@
    "setorFonte": null,
    "logoFonte": null
   },
-  "DIRECTV": {
-   "nome": "DIRECTV",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/DIRECTV%202021%20logo.svg",
-   "clubes": [
-    {
-     "clube": "San Diego FC",
-     "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q1056839",
-    "https://www.forsoccer.com/insight/2026-mls-jersey-sponsors/"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "master": 1
-   },
-   "logoFonte": "Wikidata Q1056839 (P154)",
-   "wikidata": "https://www.wikidata.org/wiki/Q1056839",
-   "descricao": "direct streaming TV & satellite company",
-   "setor": "indústria de telecomunicações",
-   "setorFonte": "Wikidata Q1056839 (indústria P452)"
-  },
   "Divina Seguros": {
    "nome": "Divina Seguros",
    "logo": null,
@@ -28691,35 +28807,20 @@
     {
      "clube": "São Luiz",
      "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://resistenciacolorada.net.br/os-fornecedores-esportivos-dos-clubes-do-gauchao-2027/"
-   ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)"
-  },
-  "Dresch Sports": {
-   "nome": "Dresch Sports",
-   "logo": "https://saoluizdeijui.com.br/wp-content/uploads/2025/02/dresch-400x250.png",
-   "clubes": [
+    },
     {
      "clube": "EC Novo Hamburgo",
      "face": "material"
     }
    ],
    "fontes": [
-    "https://pt.wikipedia.org/wiki/Esporte_Clube_Novo_Hamburgo"
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_Novo_Hamburgo",
+    "https://resistenciacolorada.net.br/os-fornecedores-esportivos-dos-clubes-do-gauchao-2027/"
    ],
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 1,
+   "totalClubes": 2,
    "faces": {
-    "material": 1
+    "material": 2
    },
    "setor": "Material / artigos esportivos",
    "setorFonte": "nome da marca (palavra do setor)"
@@ -30476,34 +30577,19 @@
     {
      "clube": "Roma",
      "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_A"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "master": 1
-   },
-   "setor": "Apostas esportivas / jogos",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
-  },
-  "EUROBET.live": {
-   "nome": "EUROBET.live",
-   "logo": null,
-   "clubes": [
+    },
     {
      "clube": "AS Roma",
      "face": "master"
     }
    ],
    "fontes": [
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_A",
     "https://www.instagram.com/p/DhI-c8_F4Kw/"
    ],
-   "totalClubes": 1,
+   "totalClubes": 2,
    "faces": {
-    "master": 1
+    "master": 2
    },
    "setor": "Apostas esportivas / jogos",
    "setorFonte": "nome da marca (palavra do setor)",
@@ -31035,28 +31121,6 @@
    "setor": null,
    "setorFonte": null,
    "logoFonte": null
-  },
-  "FavBet": {
-   "nome": "FavBet",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Favbet%20logo%20global.jpg",
-   "clubes": [
-    {
-     "clube": "Shakhtar Donetsk",
-     "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q16527189",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Premier_League"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "master": 1
-   },
-   "logoFonte": "Wikidata Q16527189 (P154)",
-   "wikidata": "https://www.wikidata.org/wiki/Q16527189",
-   "setor": "entretenimento, gambling business",
-   "setorFonte": "Wikidata Q16527189 (indústria P452)"
   },
   "FBMG": {
    "nome": "FBMG",
@@ -33963,14 +34027,16 @@
     }
    ],
    "fontes": [
-    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF"
+    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF",
+    "https://cnpj.biz/44224378000144",
+    "https://www.instagram.com/p/DXz1lc8EdWV/"
    ],
    "totalClubes": 1,
    "faces": {
     "apoiador": 1
    },
-   "setor": null,
-   "setorFonte": null,
+   "setor": "Produtos digitais / treinamento em desenvolvimento profissional e gerencial (CNAE principal reproduzido no cadastro); atuacao publica ligada a conteudo/apostas nao confirmada em fonte oficial da empresa",
+   "setorFonte": "site oficial/pesquisa rodada 2",
    "logoFonte": null
   },
   "Grupo Madre Tereza": {
@@ -34183,18 +34249,27 @@
     {
      "clube": "Mirassol",
      "face": "master"
+    },
+    {
+     "clube": "Mirassol",
+     "face": "apoiador",
+     "fonte": "https://maquinadoesporte.com.br/futebol/lfu-garante-maioria-no-brasileirao-2025-com-acessos-de-sport-mirassol-e-ceara/"
     }
    ],
    "fontes": [
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A"
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A",
+    "https://maquinadoesporte.com.br/futebol/lfu-garante-maioria-no-brasileirao-2025-com-acessos-de-sport-mirassol-e-ceara/",
+    "https://www.futebolinterior.com.br/bebidas-poty-parabeniza-sao-jose-do-rio-preto-pelos-171-anos/"
    ],
    "totalClubes": 1,
    "faces": {
-    "master": 1
+    "master": 1,
+    "apoiador": 1
    },
-   "setor": null,
-   "setorFonte": null,
-   "logoFonte": null
+   "setor": "Bebidas (refrigerante de guarana; industria/co-packer de bebidas)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://www.bebidaspoty.com.br"
   },
   "Guerri Energia": {
    "nome": "Guerri Energia",
@@ -34797,29 +34872,6 @@
    "setor": "setor elétrico",
    "setorFonte": "Wikidata Q11974449 (indústria P452)"
   },
-  "HAVAN": {
-   "nome": "HAVAN",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Havan_logo.svg",
-   "clubes": [
-    {
-     "clube": "Brusque",
-     "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q10294065",
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C"
-   ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
-   "totalClubes": 1,
-   "faces": {
-    "master": 1
-   },
-   "wikidata": "https://www.wikidata.org/wiki/Q10294065",
-   "descricao": "Brazilian department store chain",
-   "setor": "Varejo / comércio",
-   "setorFonte": "nome da marca (palavra do setor)"
-  },
   "HD Hyundai": {
    "nome": "HD Hyundai",
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/HD%20Hyundai%20logo.svg",
@@ -35309,23 +35361,32 @@
   },
   "Hipper Freios": {
    "nome": "Hipper Freios",
-   "logo": "https://propagafacil13.lwsite.com.br/uploads/widget/image/617/800/61780064/Logomarca_nova_Hipper_Freios.jpg",
+   "logo": "https://www.hipperfreios.com.br/pt-br/img/logo-hipper-freios-3.png",
    "clubes": [
     {
      "clube": "Criciúma",
      "face": "master"
+    },
+    {
+     "clube": "Criciúma",
+     "face": "apoiador",
+     "fonte": "https://www.hipperfreios.com.br/pt-br/noticia/hipper-freios-e-nova-patrocinadora-master-criciuma-esporte-clube-457"
     }
    ],
    "fontes": [
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B"
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
+    "https://www.hipperfreios.com.br/pt-br/marca",
+    "https://www.hipperfreios.com.br/pt-br/noticia/hipper-freios-e-nova-patrocinadora-master-criciuma-esporte-clube-457"
    ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
    "totalClubes": 1,
    "faces": {
-    "master": 1
+    "master": 1,
+    "apoiador": 1
    },
-   "setor": null,
-   "setorFonte": null
+   "setor": "Autopecas / componentes de freio automotivo (discos e tambores)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://www.hipperfreios.com.br/pt-br/marca"
   },
   "Hirata": {
    "nome": "Hirata",
@@ -35710,8 +35771,8 @@
    "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
    "totalClubes": 1,
    "faces": {
-    "treino": 1,
-    "numero": 1
+    "numero": 1,
+    "treino": 1
    },
    "setor": "Saúde",
    "setorFonte": "nome da marca (palavra do setor)"
@@ -39512,26 +39573,6 @@
    "setorFonte": "nome da marca (palavra do setor)",
    "logoFonte": null
   },
-  "Kinetta Sport": {
-   "nome": "Kinetta Sport",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "AD Senador Guiomard",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Senador_Guiomard"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
-  },
   "King Sports": {
    "nome": "King Sports",
    "logo": null,
@@ -40330,26 +40371,6 @@
    },
    "setor": null,
    "setorFonte": null,
-   "logoFonte": null
-  },
-  "Lance Sports": {
-   "nome": "Lance Sports",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "AD Vasco da Gama",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Vasco_da_Gama"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)",
    "logoFonte": null
   },
   "Landesbank Baden-Württemberg": {
@@ -41823,7 +41844,7 @@
   },
   "Lupo Sport": {
    "nome": "Lupo Sport",
-   "logo": null,
+   "logo": "https://www.lsport.com.br/cdn/shop/files/Logo-2.svg?v=1787059174&width=3283",
    "clubes": [
     {
      "clube": "Ferroviária",
@@ -41837,9 +41858,11 @@
    "faces": {
     "material": 1
    },
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
+   "setor": "Vestuário esportivo (corrida, ciclismo, yoga, beach tennis) e material para equipes de futebol",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://www.lsport.com.br/",
+   "instagram": "https://www.instagram.com/luposportoficial"
   },
   "Lux": {
    "nome": "Lux",
@@ -42495,29 +42518,6 @@
    "setor": null,
    "setorFonte": null,
    "logoFonte": null
-  },
-  "Marathon Sports": {
-   "nome": "Marathon Sports",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marathon%20blue%20logo.png",
-   "clubes": [
-    {
-     "clube": "Bolívar La Paz",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q3027516",
-    "https://www.footballkitarchive.com/club-bolivar-2026-home-kit/448137/"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "logoFonte": "Wikidata Q3027516 (P154)",
-   "wikidata": "https://www.wikidata.org/wiki/Q3027516",
-   "descricao": "Ecuadorian multinational sporting goods manufacturer and retail chain",
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)"
   },
   "Marcos Automoción": {
    "nome": "Marcos Automoción",
@@ -43733,26 +43733,6 @@
    "totalClubes": 1,
    "faces": {
     "master": 1
-   },
-   "setor": null,
-   "setorFonte": null,
-   "logoFonte": null
-  },
-  "Metas Neres": {
-   "nome": "Metas Neres",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "Feira Forte Club",
-     "face": "apoiador"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "apoiador": 1
    },
    "setor": null,
    "setorFonte": null,
@@ -45004,23 +44984,32 @@
   },
   "Moura Dubeux": {
    "nome": "Moura Dubeux",
-   "logo": "https://noticiariobaiano.com.br/wp-content/uploads/elementor/thumbs/moura-dubeux-rc1b2ipyynkushw57sdej9tath4es63eddoiqup18o.png",
+   "logo": "https://www.mouradubeux.com.br/assets/aboutUs/empreendimento-10.svg",
    "clubes": [
     {
      "clube": "Sport",
      "face": "master"
+    },
+    {
+     "clube": "Sport",
+     "face": "apoiador",
+     "fonte": "https://sportrecife.com.br/o-clube/sport-amplia-parceria-com-a-moura-dubeux-que-assume-o-patrocinio-master/"
     }
    ],
    "fontes": [
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B"
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
+    "https://sportrecife.com.br/o-clube/sport-amplia-parceria-com-a-moura-dubeux-que-assume-o-patrocinio-master/",
+    "https://www.mouradubeux.com.br/quem-somos"
    ],
-   "logoFonte": "patrocinios-clubes.json (logo já conferida nos dados)",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
    "totalClubes": 1,
    "faces": {
-    "master": 1
+    "master": 1,
+    "apoiador": 1
    },
-   "setor": null,
-   "setorFonte": null
+   "setor": "Incorporacao imobiliaria e construcao civil",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "site": "https://www.mouradubeux.com.br/"
   },
   "Mouwasat Hospital, Xplere, Enterprise Rent-A-Car": {
    "nome": "Mouwasat Hospital, Xplere, Enterprise Rent-A-Car",
@@ -45083,26 +45072,6 @@
    "descricao": "Jamaican musician",
    "setor": null,
    "setorFonte": null,
-   "logoFonte": null
-  },
-  "Mr.Bet": {
-   "nome": "Mr.Bet",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "CA Chacarita Juniors",
-     "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://www.facebook.com/chacaoficial/posts/pfbid02G23Z9VVpHXXWgHKgfafb4ZXQ2FH4WxqKvu6BTo9ZZBy68JhGroc6DbSbGoxAk94sl"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "master": 1
-   },
-   "setor": "Apostas esportivas / jogos",
-   "setorFonte": "nome da marca (palavra do setor)",
    "logoFonte": null
   },
   "MrQ": {
@@ -46639,26 +46608,6 @@
    "setorFonte": null,
    "logoFonte": null
   },
-  "Niory Sports": {
-   "nome": "Niory Sports",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "Feira Forte Club",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
-  },
   "Nippon Rika": {
    "nome": "Nippon Rika",
    "logo": null,
@@ -47182,29 +47131,6 @@
    "setorFonte": null,
    "logoFonte": null
   },
-  "novibet": {
-   "nome": "novibet",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Novibet.png",
-   "clubes": [
-    {
-     "clube": "AEK Larnaca",
-     "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q142282939",
-    "https://www.instagram.com/p/DctgmiNiPC7/"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "master": 1
-   },
-   "logoFonte": "Wikidata Q142282939 (P154)",
-   "wikidata": "https://www.wikidata.org/wiki/Q142282939",
-   "descricao": "Οnline sports betting and gaming company",
-   "setor": "Apostas esportivas / jogos",
-   "setorFonte": "nome da marca (palavra do setor)"
-  },
   "Novoline": {
    "nome": "Novoline",
    "logo": null,
@@ -47678,34 +47604,19 @@
     {
      "clube": "Náutico FC Caracaraí",
      "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/N%C3%A1utico_Futebol_Clube"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
-  },
-  "Olé Sports": {
-   "nome": "Olé Sports",
-   "logo": null,
-   "clubes": [
+    },
     {
      "clube": "EC Águia Negra",
      "face": "material"
     }
    ],
    "fontes": [
+    "https://pt.wikipedia.org/wiki/N%C3%A1utico_Futebol_Clube",
     "https://www.magazineluiza.com.br/camisa-aguia-negra-modelo-i-ole-sports/p/dffdck575c/md/otmd/"
    ],
-   "totalClubes": 1,
+   "totalClubes": 2,
    "faces": {
-    "material": 1
+    "material": 2
    },
    "setor": "Material / artigos esportivos",
    "setorFonte": "nome da marca (palavra do setor)",
@@ -50561,38 +50472,20 @@
     {
      "clube": "CSKA Moscow",
      "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q37279607",
-    "https://wiki.autismit.com/content/wikipedia_en_all_maxi_2026-08/2025%E2%80%9326_Russian_Premier_League"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "wikidata": "https://www.wikidata.org/wiki/Q37279607",
-   "descricao": "family name",
-   "setor": null,
-   "setorFonte": null,
-   "logoFonte": null
-  },
-  "PRIMERA": {
-   "nome": "PRIMERA",
-   "logo": null,
-   "clubes": [
+    },
     {
      "clube": "FC Orenburg",
      "face": "material"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q37279607",
-    "https://wiki.autismit.com/content/wikipedia_en_all_maxi_2026-08/2026%E2%80%9327_Russian_Premier_League"
+    "https://wiki.autismit.com/content/wikipedia_en_all_maxi_2026-08/2025%E2%80%9326_Russian_Premier_League",
+    "https://wiki.autismit.com/content/wikipedia_en_all_maxi_2026-08/2026%E2%80%9327_Russian_Premier_League",
+    "https://www.wikidata.org/wiki/Q37279607"
    ],
-   "totalClubes": 1,
+   "totalClubes": 2,
    "faces": {
-    "material": 1
+    "material": 2
    },
    "wikidata": "https://www.wikidata.org/wiki/Q37279607",
    "descricao": "family name",
@@ -53917,17 +53810,21 @@
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q10368088",
-    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B"
+    "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B",
+    "https://fortaleza1918.com.br/fortaleza-e-santana-textiles-reeditam-parceria-para-reta-final-da-temporada/",
+    "https://www.santanatextiles.com/",
+    "https://www.santanatextiles.com/sobre/",
+    "https://www.wikidata.org/wiki/Q10368088"
    ],
    "totalClubes": 1,
    "faces": {
     "master": 1
    },
    "wikidata": "https://www.wikidata.org/wiki/Q10368088",
-   "setor": null,
-   "setorFonte": null,
-   "logoFonte": null
+   "setor": "Industria textil (fiacao e tecidos denim/jeans)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://www.santanatextiles.com/"
   },
   "Sanyo Shimbun / Bisho": {
    "nome": "Sanyo Shimbun / Bisho",
@@ -54566,26 +54463,6 @@
    },
    "setor": "Alimentos e bebidas",
    "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
-  },
-  "Senagraff": {
-   "nome": "Senagraff",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "Quixadá FC",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Quixadá_Futebol_Clube"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": null,
-   "setorFonte": null,
    "logoFonte": null
   },
   "Seongnam City": {
@@ -55349,7 +55226,7 @@
   },
   "SIM Veículos": {
    "nome": "SIM Veículos",
-   "logo": null,
+   "logo": "https://lojasimveiculos.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-colorido.1m7uxe5uairgm.png&w=3840&q=75",
    "clubes": [
     {
      "clube": "Feira Forte Club",
@@ -55357,15 +55234,20 @@
     }
    ],
    "fontes": [
-    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF"
+    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF",
+    "https://lojasimveiculos.com/",
+    "https://www.instagram.com/simveiculos_/",
+    "http://centraldofeira.vercel.app/noticia/manto-de-treino-do-feira-fc-para-a-temporada-2027-dgtgufagqaw"
    ],
    "totalClubes": 1,
    "faces": {
     "apoiador": 1
    },
-   "setor": "Automotivo",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
+   "setor": "Revenda de veiculos seminovos e premium",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://lojasimveiculos.com/",
+   "instagram": "@simveiculos_"
   },
   "Simply Clean": {
    "nome": "Simply Clean",
@@ -56523,8 +56405,8 @@
    ],
    "totalClubes": 1,
    "faces": {
-    "master": 1,
     "costas": 1,
+    "master": 1,
     "shorts": 1
    },
    "setor": null,
@@ -57068,7 +56950,7 @@
   },
   "Start": {
    "nome": "Start",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Start%20Kristiansand%20Logo.svg",
+   "logo": null,
    "clubes": [
     {
      "clube": "Esteghlal FC",
@@ -57087,7 +56969,7 @@
    "descricao": "Hungarian record label",
    "setor": null,
    "setorFonte": null,
-   "logoFonte": "Wikimedia Commons (arquivo de logo com nome exato)"
+   "logoFonte": null
   },
   "Start Iran": {
    "nome": "Start Iran",
@@ -60088,38 +59970,20 @@
     {
      "clube": "FC Nomme United",
      "face": "master"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q20504050",
-    "https://en.wikipedia.org/wiki/2026_Meistriliiga"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "master": 1
-   },
-   "logoFonte": "Wikidata Q20504050 (P154)",
-   "wikidata": "https://www.wikidata.org/wiki/Q20504050",
-   "descricao": "international operator of online casinos and sports betting services",
-   "setor": "Setor dos Jogos de Fortuna",
-   "setorFonte": "Wikidata Q20504050 (indústria P452)"
-  },
-  "Tonybet": {
-   "nome": "Tonybet",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonybet%20black.png",
-   "clubes": [
+    },
     {
      "clube": "FC RFS",
      "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q20504050",
-    "https://www.footballkitarchive.com/fk-rfs-2026-special-kit-512533/"
+    "https://en.wikipedia.org/wiki/2026_Meistriliiga",
+    "https://www.footballkitarchive.com/fk-rfs-2026-special-kit-512533/",
+    "https://www.wikidata.org/wiki/Q20504050"
    ],
-   "totalClubes": 1,
+   "totalClubes": 2,
    "faces": {
-    "master": 1
+    "master": 2
    },
    "logoFonte": "Wikidata Q20504050 (P154)",
    "wikidata": "https://www.wikidata.org/wiki/Q20504050",
@@ -60172,7 +60036,7 @@
   },
   "Tor": {
    "nome": "Tor",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Former%20Blue%20Bird%20Toffee%20Factory%20-%20logo%20-%20geograph.org.uk%20-%207408623.jpg",
+   "logo": null,
    "clubes": [
     {
      "clube": "Hamilton Academical FC",
@@ -60191,7 +60055,7 @@
    "descricao": "large, free-standing rock outcrop that rises abruptly from the surrounding smooth and gentle slopes of a rounded hill summit or ridge crest",
    "setor": null,
    "setorFonte": null,
-   "logoFonte": "Wikimedia Commons (arquivo de logo com nome exato)"
+   "logoFonte": null
   },
   "Tor Sports": {
    "nome": "Tor Sports",
@@ -61693,23 +61557,34 @@
   },
   "União Médica": {
    "nome": "União Médica",
-   "logo": null,
+   "logo": "https://www.uniaomedica.com.br/wp-content/themes/uniao_medica/img/logo-perfil.png",
    "clubes": [
     {
      "clube": "AD Bahia de Feira",
      "face": "master"
+    },
+    {
+     "clube": "AD Bahia de Feira",
+     "face": "apoiador",
+     "fonte": "https://www.uniaomedica.com.br/noticia/uniao-medica-parabeniza-bahia-de-feira-pela-conquista-da-serie-b-do-campeonato-baiano/"
     }
    ],
    "fontes": [
-    "https://uniaomedica.com.br/noticia/uniao-medica-parabeniza-bahia-de-feira-pela-conquista-da-serie-b-do-campeonato-baiano/"
+    "https://uniaomedica.com.br/noticia/uniao-medica-parabeniza-bahia-de-feira-pela-conquista-da-serie-b-do-campeonato-baiano/",
+    "https://www.uniaomedica.com.br/vai/",
+    "https://www.uniaomedica.com.br/noticia/uniao-medica-amplia-suas-instalacoes-para-ficar-mais-perto-de-voce/",
+    "https://www.uniaomedica.com.br/noticia/uniao-medica-parabeniza-bahia-de-feira-pela-conquista-da-serie-b-do-campeonato-baiano/"
    ],
    "totalClubes": 1,
    "faces": {
-    "master": 1
+    "master": 1,
+    "apoiador": 1
    },
-   "setor": "Saúde",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
+   "setor": "Saude: operadora de plano de saude (Feira de Santana/BA, registro ANS citado no site oficial)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://www.uniaomedica.com.br/",
+   "instagram": "@uniaomedicabr"
   },
   "UnoAErre": {
    "nome": "UnoAErre",
@@ -62275,37 +62150,20 @@
     {
      "clube": "OGC Nice",
      "face": "shorts"
-    }
-   ],
-   "fontes": [
-    "https://www.wikidata.org/wiki/Q97474533",
-    "https://football.fandom.com/wiki/2025%E2%80%9326_Ligue_1"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "shorts": 1
-   },
-   "logoFonte": "Wikidata Q97474533 (P154)",
-   "wikidata": "https://www.wikidata.org/wiki/Q97474533",
-   "descricao": "iGaming Online Gambling Company",
-   "setor": "Apostas esportivas / jogos",
-   "setorFonte": "nome da marca (palavra do setor)"
-  },
-  "Vbet": {
-   "nome": "Vbet",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Vbet-logo.png",
-   "clubes": [
+    },
     {
      "clube": "Corvinul Hunedoara",
      "face": "master"
     }
    ],
    "fontes": [
-    "https://www.wikidata.org/wiki/Q97474533",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liga_I"
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liga_I",
+    "https://football.fandom.com/wiki/2025%E2%80%9326_Ligue_1",
+    "https://www.wikidata.org/wiki/Q97474533"
    ],
-   "totalClubes": 1,
+   "totalClubes": 2,
    "faces": {
+    "shorts": 1,
     "master": 1
    },
    "logoFonte": "Wikidata Q97474533 (P154)",
@@ -65547,26 +65405,6 @@
    "setorFonte": null,
    "logoFonte": null
   },
-  "Zelvia Esportes": {
-   "nome": "Zelvia Esportes",
-   "logo": null,
-   "clubes": [
-    {
-     "clube": "Princesa do Solimões EC",
-     "face": "material"
-    }
-   ],
-   "fontes": [
-    "https://pt.wikipedia.org/wiki/Princesa_do_Solim%C3%B5es_Esporte_Clube"
-   ],
-   "totalClubes": 1,
-   "faces": {
-    "material": 1
-   },
-   "setor": "Material / artigos esportivos",
-   "setorFonte": "nome da marca (palavra do setor)",
-   "logoFonte": null
-  },
   "Zenit": {
    "nome": "Zenit",
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Zenit%20logo%202.svg",
@@ -66236,6 +66074,182 @@
    "setor": null,
    "setorFonte": null,
    "logoFonte": null
+  },
+  "Meias Neres": {
+   "nome": "Meias Neres",
+   "logo": null,
+   "clubes": [
+    {
+     "clube": "Feira Forte Club",
+     "face": "apoiador"
+    },
+    {
+     "clube": "Jacuipense",
+     "face": "material",
+     "fonte": "https://www.instagram.com/p/Dgr9MHrBDmh/"
+    },
+    {
+     "clube": "Fluminense de Feira",
+     "face": "apoiador",
+     "fonte": "https://www.instagram.com/reel/DeNI1H7B1gW/"
+    },
+    {
+     "clube": "Sport",
+     "face": "apoiador",
+     "fonte": "https://www.instagram.com/p/DUJkXSlAA8M/"
+    },
+    {
+     "clube": "Galícia",
+     "face": "material",
+     "fonte": "https://galiciaec.com.br/meias-neres-parceiro-oficial-do-galicia/"
+    },
+    {
+     "clube": "SSA FC",
+     "face": "apoiador",
+     "fonte": "https://www.instagram.com/stories/highlights/18655587538026088/?story_media_id=4059376227868502233"
+    },
+    {
+     "clube": "Juazeirense",
+     "face": "apoiador",
+     "fonte": "https://www.instagram.com/reel/DhVm8_BB6WC/"
+    }
+   ],
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF",
+    "https://galiciaec.com.br/meias-neres-parceiro-oficial-do-galicia/",
+    "https://www.instagram.com/p/DX4AhQTD_xO/",
+    "https://www.instagram.com/p/Dgr9MHrBDmh/",
+    "https://www.instagram.com/reel/DeNI1H7B1gW/",
+    "https://www.instagram.com/p/DUJkXSlAA8M/",
+    "https://www.instagram.com/stories/highlights/18655587538026088/?story_media_id=4059376227868502233",
+    "https://www.instagram.com/reel/DhVm8_BB6WC/"
+   ],
+   "totalClubes": 7,
+   "faces": {
+    "apoiador": 5,
+    "material": 2
+   },
+   "setor": "Meias e meioes esportivos personalizados para futebol",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "instagram": "@meias.neres"
+  },
+  "Açaí NoKilo": {
+   "nome": "Açaí NoKilo",
+   "logo": null,
+   "clubes": [
+    {
+     "clube": "Feira Forte Club",
+     "face": "apoiador"
+    },
+    {
+     "clube": "Feira Forte Club",
+     "face": "master",
+     "fonte": "https://www.instagram.com/reel/DggC3NkyRle/"
+    }
+   ],
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF",
+    "https://brasilnovasideias.com.br/franquia/conheca-a-acai-nokilo-uma-franquia-de-acai-que-e-sucesso-no-nordeste/",
+    "https://www.instagram.com/reel/DN8rGiNEd1e/",
+    "https://gastronominho.com.br/comidas/2025/07/acai-nokilo-em-clima-de-sao-joao/",
+    "https://www.instagram.com/reel/DggC3NkyRle/"
+   ],
+   "totalClubes": 1,
+   "faces": {
+    "apoiador": 1,
+    "master": 1
+   },
+   "setor": "Alimentacao: rede/franquia de acai e cremes self-service (fabricacao propria)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://www.acainokilo.com.br/",
+   "instagram": "@acainokilo_oficial"
+  },
+  "LOTESE – Loterias de Sergipe S.A.": {
+   "nome": "LOTESE – Loterias de Sergipe S.A.",
+   "logo": null,
+   "clubes": [],
+   "fontes": [
+    "https://www.lotese.com.br/",
+    "https://serigy.cge.se.gov.br/agrese/loteria/operadora",
+    "https://sergipe.se.gov.br/agencia/seel/noticia/convite_a_imprensa_lancamento_da_copa_lotese_governo_do_estado_acontece_nesta_quarta_feira_9-1"
+   ],
+   "totalClubes": 0,
+   "faces": {},
+   "setor": "Loteria estadual / jogos e apostas regulados (subsidiaria do Banese)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://www.lotese.com.br/"
+  },
+  "Soliduz Soluções Financeiras": {
+   "nome": "Soliduz Soluções Financeiras",
+   "logo": null,
+   "clubes": [
+    {
+     "clube": "Desportiva Ferroviária",
+     "face": "apoiador",
+     "fonte": "https://www.instagram.com/reel/DhViDrLJ-Z-/"
+    },
+    {
+     "clube": "Joinville",
+     "face": "master",
+     "fonte": "https://jec.com.br/jec-anuncia-a-soliduz-como-nova-patrocinadora-master-para-2026/"
+    }
+   ],
+   "fontes": [
+    "https://www.soliduz.com.br/",
+    "https://jec.com.br/jec-anuncia-a-soliduz-como-nova-patrocinadora-master-para-2026/",
+    "https://www.instagram.com/reel/DhViDrLJ-Z-/"
+   ],
+   "totalClubes": 2,
+   "faces": {
+    "apoiador": 1,
+    "master": 1
+   },
+   "setor": "Servicos financeiros B2B (recuperacao de credito empresarial, credito e cobranca)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://www.soliduz.com.br/"
+  },
+  "Vettor Sports": {
+   "nome": "Vettor Sports",
+   "logo": "https://www.vettorsports.com.br/img/logo.png?v=2",
+   "clubes": [],
+   "fontes": [],
+   "totalClubes": 0,
+   "faces": {},
+   "setor": "Uniformes esportivos personalizados",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://www.vettorsports.com.br/",
+   "instagram": "https://www.instagram.com/vettor_sports"
+  },
+  "Physicus Equipamentos Esportivos": {
+   "nome": "Physicus Equipamentos Esportivos",
+   "logo": "https://cdn.interago.com.br/img/png/w_0_q_8/454/mc/logoFavicon//logo-214-91",
+   "clubes": [],
+   "fontes": [],
+   "totalClubes": 0,
+   "faces": {},
+   "setor": "Equipamentos esportivos (academia, treinamento e materiais esportivos)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": "site oficial da empresa (rodada 2, 25/12/2026)",
+   "site": "https://www.physicus.com.br/",
+   "instagram": "https://www.instagram.com/physicus_oficial"
+  },
+  "CATÊ Uniformes": {
+   "nome": "CATÊ Uniformes",
+   "logo": null,
+   "clubes": [],
+   "fontes": [],
+   "totalClubes": 0,
+   "faces": {},
+   "setor": "Uniformes esportivos personalizados (RS)",
+   "setorFonte": "site oficial/pesquisa rodada 2",
+   "logoFonte": null,
+   "site": "https://catebr.com.br/",
+   "instagram": "https://www.instagram.com/oficial_cate"
   }
  }
 }
