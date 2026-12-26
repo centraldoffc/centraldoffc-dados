@@ -105,9 +105,9 @@
   },
   {
    "arquivo": "fichas-ogol.json",
-   "descricao": "Fichas ogol curadas (nome+clube+temporada): rodada 1 Baianão 265 fichas, Feira 2027 individual; sem fonte = null; atualização a cada 5 dias com detecção de transferência",
-   "registros": 289,
-   "bytes": 105055,
+   "descricao": "Fichas ogol curadas (nome+clube+temporada): 10.691 fichas em 357 clubes (Brasil A/B/C/D, estaduais, Baianão, exterior nível>=8 parcial) + transferências dez/2026 aplicadas; sem fonte = null; atualização a cada 5 dias com detecção de transferência",
+   "registros": 10691,
+   "bytes": 3196388,
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
