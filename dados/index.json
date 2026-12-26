@@ -17,6 +17,13 @@
    "url": "https://centraldoffc.vercel.app/dados/base-feira.json"
   },
   {
+   "arquivo": "clubes-negocios.json",
+   "descricao": "Sócios, camisas/ano, público médio, SAF real e grupo multi-clubes por clube (real com fonte; resto estimativa marcada) + grupos e potenciais compradores",
+   "registros": 2384,
+   "bytes": 462477,
+   "url": "https://centraldoffc.vercel.app/dados/clubes-negocios.json"
+  },
+  {
    "arquivo": "clubes-reconstruindo.json",
    "registros": 562,
    "bytes": 132628,
@@ -27,6 +34,13 @@
    "registros": 2384,
    "bytes": 619484,
    "url": "https://centraldoffc.vercel.app/dados/clubes.json"
+  },
+  {
+   "arquivo": "comissao-tecnicos.json",
+   "descricao": "Comissão técnica real (auxiliar, preparador físico, goleiros, analista) por técnico, com fonte",
+   "registros": 40,
+   "bytes": 10349,
+   "url": "https://centraldoffc.vercel.app/dados/comissao-tecnicos.json"
   },
   {
    "arquivo": "elencos-baianao-2027.json",
@@ -194,13 +208,6 @@
    "registros": 2,
    "bytes": 211816,
    "url": "https://centraldoffc.vercel.app/dados/transferencias.json"
-  },
-  {
-   "arquivo": "clubes-negocios.json",
-   "descricao": "Sócios, camisas/ano, público médio, SAF real e grupo multi-clubes por clube (real com fonte; resto estimativa marcada) + grupos e potenciais compradores",
-   "registros": 2384,
-   "bytes": 462477,
-   "url": "https://centraldoffc.vercel.app/dados/clubes-negocios.json"
   }
  ]
 }

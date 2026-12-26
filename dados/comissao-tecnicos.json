@@ -1,0 +1,263 @@
+{
+ "nome": "Comissão técnica real por técnico",
+ "atualizadoEm": "2026-12-25",
+ "aviso": "Auxiliar/preparador físico/preparador de goleiros/analista reais com fonte por técnico; cargo sem fonte omitido, nada inventado. Algumas comissões são de passagem histórica onde a fonte completa foi encontrada.",
+ "tecnicos": {
+  "Abel Braga": {
+   "auxiliar": "Leomir",
+   "preparadorFisico": "Flavio de Oliveira",
+   "preparadorGoleiros": "Marquinhos Lopes",
+   "analista": "Alex Sandro Martins",
+   "fonte": "https://www.netvasco.com.br/n/243748/"
+  },
+  "Abel Ferreira": {
+   "auxiliar": "Vitor Castanheira",
+   "preparadorFisico": "João Martins",
+   "analista": "Tiago Costa",
+   "fonte": "https://nossopalestra.com.br/noticias/abel-ferreira-assina-contrato-e-o-novo-treinador-do-palmeiras/"
+  },
+  "Antonio Conte": {
+   "auxiliar": "Cristian Stellini",
+   "preparadorFisico": "Costantino Coratti",
+   "preparadorGoleiros": "Alejandro Rosalén",
+   "analista": "Gianluca Conte",
+   "fonte": "https://salarysport.com/football/serie-a/napoli/staff/"
+  },
+  "Arne Slot": {
+   "auxiliar": "Sipke Hulshoff",
+   "preparadorFisico": "Conall Murtagh",
+   "preparadorGoleiros": "Xavi Valero",
+   "analista": "Timothy Waskett",
+   "fonte": "https://www.sportsdunia.com/football-teams/liverpool-manager"
+  },
+  "Carlo Ancelotti": {
+   "auxiliar": "Paul Clement",
+   "preparadorFisico": "Mino Fulco",
+   "preparadorGoleiros": "Claudio Taffarel",
+   "analista": "Simone Montanaro",
+   "fonte": "https://www.dazn.com/en-US/news/soccer/brazil-squad-list-fifa-world-cup-26-captain-jersey-numbers-carlo-ancelottis-coaching-staff/r0rhnvwyhurj1o2nossz5h4ck"
+  },
+  "Cuca": {
+   "auxiliar": "Cuquinha",
+   "preparadorFisico": "Omar Feitosa",
+   "fonte": "https://arenacorreio.com.br/santos-demite-vojvoda-e-anuncia-contratacao-de-cuca/"
+  },
+  "Diego Simeone": {
+   "auxiliar": "Gabi",
+   "preparadorFisico": "Luis Piñedo",
+   "preparadorGoleiros": "Pablo Vercellone",
+   "analista": "Jorge Romero",
+   "fonte": "https://transferslens.com/clubs/atletico-de-madrid-2d2b?filter=contested"
+  },
+  "Dorival Júnior": {
+   "auxiliar": "Lucas Silvestre",
+   "preparadorFisico": "Celso Rezende",
+   "preparadorGoleiros": "Taffarel",
+   "analista": "Thomas Koerich",
+   "fonte": "https://trivela.com.br/brasil/rodrigo-caetano-negociacoes-diretoria-selecao/"
+  },
+  "Enzo Maresca": {
+   "auxiliar": "Roberto Vitiello",
+   "preparadorFisico": "Marcos Alvarez",
+   "preparadorGoleiros": "Michele De Bernardin",
+   "analista": "Javier Molina",
+   "fonte": "https://www.mancitycore.com/who-is-man-city-manager-enzo-maresca/"
+  },
+  "Felipão": {
+   "auxiliar": "Flávio Murtosa",
+   "preparadorFisico": "Darlan Schneider",
+   "preparadorGoleiros": "Carlos Pracidelli",
+   "fonte": "https://www.futebolinterior.com.br/preparador-de-goleiros-vai-trabalhar-com-felipao-no-chelsea/"
+  },
+  "Fernando Diniz": {
+   "auxiliar": "Léo Porto",
+   "preparadorFisico": "Wagner Bertelli",
+   "analista": "Lucas Vergne",
+   "fonte": "https://www.meutimao.com.br/noticias-do-corinthians/530576/fernando-diniz-explica-escolhas-para-a-comissao-tecnica-que-trouxe-ao-corinthians"
+  },
+  "Filipe Luís": {
+   "auxiliar": "Ivan Palanco",
+   "preparadorFisico": "Diogo Linhares",
+   "analista": "Bruno Baquete",
+   "fonte": "https://torcidaflamengo.com.br/news.asp?nID=156876"
+  },
+  "Hansi Flick": {
+   "auxiliar": "Marcus Sorg",
+   "preparadorFisico": "Julio Tous",
+   "preparadorGoleiros": "José Ramon De la Fuente",
+   "fonte": "https://www.fcbarcelona.com/en/football/first-team/news/4057613/hansi-flicks-staff/amp"
+  },
+  "Hernán Crespo": {
+   "auxiliar": "Juan Branda",
+   "preparadorFisico": "Federico Martinetti",
+   "preparadorGoleiros": "Gustavo Nepote",
+   "fonte": "https://arenacorreio.com.br/sao-paulo-anuncia-a-saida-do-tecnico-hernan-crespo-mesmo-brigando-no-topo-do-brasileirao/"
+  },
+  "Jair Ventura": {
+   "auxiliar": "Emílio Faro",
+   "preparadorFisico": "Fábio Mahseredjian",
+   "analista": "Antônio Macedo",
+   "fonte": "https://scinter.com.br/noticias-do-internacional/inter-confirma-volta-de-preparador/"
+  },
+  "Joaquín Papa": {
+   "auxiliar": "Adrián Magallanes",
+   "preparadorFisico": "Ignacio Barboza",
+   "analista": "Juan Giuffra",
+   "fonte": "https://onefootball.com.br/pt-br/noticias/papa-anuncia-auxiliares-com-os-quais-vai-trabalhar-no-flamengo-43956948"
+  },
+  "Jorge Jesus": {
+   "auxiliar": "João de Deus",
+   "preparadorFisico": "Márcio Sampaio",
+   "preparadorGoleiros": "Ricardo Pereira",
+   "analista": "Gil Henriques",
+   "fonte": "https://rtiesporte.com.br/jorge-jesus-leva-comissao-do-flamengo-portugal/"
+  },
+  "José Mourinho": {
+   "auxiliar": "João Tralhão",
+   "preparadorFisico": "Antonio Dias",
+   "preparadorGoleiros": "Nuno Santos",
+   "analista": "Roberto Merella",
+   "fonte": "https://onefootball.com/en/news/sami-khedira-set-for-coaching-role-under-jose-mourinho-at-real-madrid-43009098"
+  },
+  "Juan Pablo Vojvoda": {
+   "auxiliar": "Nahuel Martínez",
+   "preparadorFisico": "Luís Azpiazu",
+   "preparadorGoleiros": "Santiago Piccinini",
+   "fonte": "https://fortaleza1918.com.br/juan-pablo-vojvoda-renova-com-o-fortaleza-ate-o-fim-de-2027/"
+  },
+  "Julian Nagelsmann": {
+   "auxiliar": "Benjamin Glück",
+   "preparadorFisico": "Nicklas Dietrich",
+   "preparadorGoleiros": "Andreas Kronenberg",
+   "fonte": "https://Www.flashscore.com/news/soccer-world-cup-julian-nagelsmann-brings-in-former-ajax-boss-alfred-schreuder-as-germany-assistant/nBqO6xUG/"
+  },
+  "Jürgen Klopp": {
+   "auxiliar": "Peter Krawietz",
+   "preparadorFisico": "Andreas Kornmayer",
+   "preparadorGoleiros": "John Achterberg",
+   "analista": "James French",
+   "fonte": "https://thekoptimes.com/liverpool-coaching-staff/"
+  },
+  "Leonardo Jardim": {
+   "auxiliar": "António Oliveira",
+   "preparadorFisico": "Arthur Peixoto",
+   "fonte": "https://Mengo.com.br/futebol/comissao-tecnica"
+  },
+  "Luis Enrique": {
+   "auxiliar": "Rafel Pol",
+   "preparadorFisico": "Pedro Gómez",
+   "preparadorGoleiros": "Borja Álvarez",
+   "analista": "Antoine Guillotin",
+   "fonte": "https://salarysport.com/football/ligue-1/paris-saint-germain/staff/"
+  },
+  "Luis Zubeldía": {
+   "auxiliar": "Maxi Cuberas",
+   "preparadorFisico": "Lucas Vivas",
+   "analista": "Carlos Burbano",
+   "fonte": "https://www.livesoccertv.com/news/523939/luis-zubeldia-nao-e-mais-tecnico-do-sao-paulo/"
+  },
+  "Mano Menezes": {
+   "auxiliar": "Sidnei Lobo",
+   "preparadorFisico": "Flávio de Oliveira",
+   "fonte": "https://gremio.net/noticias/detalhes/28752"
+  },
+  "Mikel Arteta": {
+   "auxiliar": "Albert Stuivenberg",
+   "preparadorFisico": "Eoin Clarkin",
+   "preparadorGoleiros": "Iñaki Caña",
+   "analista": "Ben Chadwick",
+   "fonte": "https://salarysport.com/en-us/football/manager/mikel-arteta/"
+  },
+  "Pep Guardiola": {
+   "auxiliar": "Pep Lijnders",
+   "preparadorFisico": "Lorenzo Buenaventura",
+   "preparadorGoleiros": "Xabier Mancisidor",
+   "analista": "Harry Dunn",
+   "fonte": "https://www.manchestercity.news/club/coaching-staff/"
+  },
+  "Rafael Guanaes": {
+   "auxiliar": "Marcelo Mendes",
+   "fonte": "https://onefootball.com.br/pt-br/noticias/custa-um-terco-do-preco-de-dorival-junior-conheca-a-comissao-tecnica-de-rafael-guanaes-43929837"
+  },
+  "Rafael Lacerda": {
+   "auxiliar": "João Antônio",
+   "preparadorFisico": "Juninho Nogueira",
+   "analista": "Matheus Bolívar",
+   "fonte": "https://leaodabarra.com.br/vitoria-lacerda-treino-aberto-folga-cancelada-agenda/"
+  },
+  "Renato Gaúcho": {
+   "auxiliar": "Alexandre Mendes",
+   "preparadorFisico": "Rogério Dias",
+   "preparadorGoleiros": "Mauri Lima",
+   "fonte": "https://onefootball.com/pt-br/noticias/quem-sao-os-nomes-da-comissao-de-renato-portaluppi-no-gremio-veja-43465839"
+  },
+  "Roger Machado": {
+   "auxiliar": "Roberto Ribas",
+   "preparadorFisico": "Paulo Paixão",
+   "analista": "Guilherme Nunes",
+   "fonte": "https://jogada10.com.br/sao-paulo-reduz-drasticamente-gastos-com-comissao-tecnica-apos-troca-no-comando/"
+  },
+  "Rogério Ceni": {
+   "auxiliar": "Charles Hembert",
+   "preparadorFisico": "José Mário Campeiz",
+   "preparadorGoleiros": "Eduardo Varjão",
+   "analista": "Rodrigo Nunes",
+   "fonte": "https://esporteclubebahia.com.br/elenco/masculino/comissao-tecnica/"
+  },
+  "Rúben Amorim": {
+   "auxiliar": "Carlos Fernandes",
+   "preparadorFisico": "Paulo Barreira",
+   "preparadorGoleiros": "Jorge Vital",
+   "analista": "Eduardo Rosalino",
+   "fonte": "https://trainingground.guru/six-staff-leave-man-utd-after-amorim-sacking/"
+  },
+  "Simone Inzaghi": {
+   "auxiliar": "Massimiliano Farris",
+   "preparadorFisico": "Fabio Ripert",
+   "preparadorGoleiros": "Gianluca Zappalà",
+   "analista": "Enrico Allavena",
+   "fonte": "https://salarysport.com/football/saudi-professional-league/al-hilal-saudi-football-club/staff/"
+  },
+  "Thomas Tuchel": {
+   "auxiliar": "Anthony Barry",
+   "preparadorFisico": "Nicolas Mayer",
+   "preparadorGoleiros": "Henrique Hilário",
+   "analista": "James Melbourne",
+   "fonte": "https://www.espn.ph/football/story/_/id/44021374/brentford-justin-cochrane-joins-thomas-tuchel-england-coaching-set-up"
+  },
+  "Tite": {
+   "auxiliar": "Matheus Bachi",
+   "preparadorFisico": "Fábio Mahseredjian",
+   "analista": "Lucas Oliveira",
+   "fonte": "https://trivela.com.br/brasil/flamengo-tite-comissao-tecnica/"
+  },
+  "Unai Emery": {
+   "auxiliar": "Pablo Villa",
+   "preparadorFisico": "Moisés Del Hoyo",
+   "preparadorGoleiros": "Javier García",
+   "analista": "Víctor Mañas",
+   "fonte": "https://salarysport.com/football/manager/unai-emery/"
+  },
+  "Vanderlei Luxemburgo": {
+   "auxiliar": "Maurício Copertino",
+   "preparadorFisico": "Antônio Mello",
+   "preparadorGoleiros": "Danilo Minutti",
+   "analista": "Fabrício Vasconcellos",
+   "fonte": "https://www.netvasco.com.br/n/239064/"
+  },
+  "Vincent Kompany": {
+   "auxiliar": "Aaron Danks",
+   "preparadorFisico": "Markus Murrer",
+   "preparadorGoleiros": "Michael Rechner",
+   "analista": "Michael Niemeyer",
+   "fonte": "https://salarysport.com/football/bundesliga/fc-bayern-m%C3%BCnchen/staff/"
+  },
+  "Xabi Alonso": {
+   "auxiliar": "Sebas Parrilla",
+   "preparadorFisico": "Ismael Camenforte",
+   "preparadorGoleiros": "Luis Llopis",
+   "analista": "Beñat Labaien",
+   "fonte": "https://www.purefootball.co/from-pintus-to-ismael-new-era-in-real-madrids-f/"
+  }
+ }
+}
