@@ -1,0 +1,904 @@
+{
+ "nome": "Empresas reais potenciais patrocinadoras — Central do FFC",
+ "atualizadoEm": "2026-12-25",
+ "aviso": "Empresas reais nomeadas por cidade/UF/país (escolas, supermercados, construtoras, farmácias, hospitais etc.) pesquisadas 25/12/2026 para propostas de patrocínio no Manager. Proposta nunca usa empresa genérica: sorteia da cidade do clube, depois UF, depois país, depois patrocinadores reais dos dados.",
+ "total": 130,
+ "empresas": [
+  {
+   "nome": "Colégio Padre Ovídio",
+   "setor": "escola particular",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.padreovidio.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Anísio Teixeira",
+   "setor": "escola particular",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://colegioanisio.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Acesso",
+   "setor": "escola particular",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "http://www.colegioacesso.com.br/contato.php",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Interagir",
+   "setor": "escola particular",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://souinteragir.com.br/agendamento",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Sistêmico",
+   "setor": "escola particular",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://linktr.ee/colegiosistemico",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Thaiane Pinheiro",
+   "setor": "escola particular",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "http://colegiothaianepinheiro.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Assaí Atacadista",
+   "setor": "supermercado",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.assai.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Atacadão",
+   "setor": "supermercado",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.atacadao.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Mix Mateus",
+   "setor": "supermercado",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.grupomateus.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Atakarejo",
+   "setor": "supermercado",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.atakarejo.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Supermercado Oliveira",
+   "setor": "supermercado",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.supermercadooliveira.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "RedeMix",
+   "setor": "supermercado",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "fonte": "https://redemix.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Hiperideal",
+   "setor": "supermercado",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "fonte": "https://www.hiperideal.com.br/institucional/nossas-lojas",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Clap Construtora",
+   "setor": "construtora",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "http://clapconstrutora.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Construtora Parceria",
+   "setor": "construtora",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "http://construtoraparceria.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "IQ Construtora",
+   "setor": "construtora",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.iqconstrutora.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Moura Dubeux",
+   "setor": "construtora",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "fonte": "https://www.mouradubeux.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Hospital Mater Dei Emec",
+   "setor": "hospital",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.materdei.com.br/unidades/materdeiemec",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Hospital São Matheus",
+   "setor": "hospital",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.hospitais.com/convenio/humana-saude/bahia/feira-de-santana/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Pague Menos",
+   "setor": "farmácia",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.paguemenos.com.br/nossas-lojas",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Drogasil",
+   "setor": "farmácia",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.drogasil.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Drogaria São Paulo",
+   "setor": "farmácia",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.drogariasaopaulo.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Extrafarma",
+   "setor": "farmácia",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.extrafarma.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Claro",
+   "setor": "telecomunicações",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.claro.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Vivo",
+   "setor": "telecomunicações",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.vivo.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Brisanet",
+   "setor": "provedor de internet",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://www.brisanet.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Portal Net Telecom",
+   "setor": "provedor de internet",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "http://portalnetfsa.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "L2K Telecom",
+   "setor": "provedor de internet",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://l2ktelecom.com.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Casa Parrilla Beef & Beer",
+   "setor": "restaurante",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://visite.feiradesantana.net.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Casa de Moá",
+   "setor": "restaurante",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "fonte": "https://visite.feiradesantana.net.br/",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Sonda Supermercados",
+   "setor": "supermercado",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "St. Marche",
+   "setor": "supermercado",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Santa Maria",
+   "setor": "escola particular",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Supermercados Guanabara",
+   "setor": "supermercado",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Zona Sul",
+   "setor": "supermercado",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Drogarias Pacheco",
+   "setor": "farmácia",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Alfa Cem Bilíngue",
+   "setor": "escola particular",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Supermercados BH",
+   "setor": "supermercado",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Verdemar",
+   "setor": "supermercado",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Drogaria Araujo",
+   "setor": "farmácia",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Santo Antônio",
+   "setor": "escola particular",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Zaffari",
+   "setor": "supermercado",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Panvel",
+   "setor": "farmácia",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Farmácias São João",
+   "setor": "farmácia",
+   "cidade": "Passo Fundo",
+   "uf": "RS",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Marista Champagnat",
+   "setor": "escola particular",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Muffato",
+   "setor": "supermercado",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Festval",
+   "setor": "supermercado",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Farmácias Nissei",
+   "setor": "farmácia",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Angeloni",
+   "setor": "supermercado",
+   "cidade": "Criciúma",
+   "uf": "SC",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Supermercados Imperatriz",
+   "setor": "supermercado",
+   "cidade": "Florianópolis",
+   "uf": "SC",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Hippo Supermercados",
+   "setor": "supermercado",
+   "cidade": "Florianópolis",
+   "uf": "SC",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Bretas",
+   "setor": "supermercado",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Opus Incorporadora",
+   "setor": "construtora",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Cometa Supermercados",
+   "setor": "supermercado",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Grupo Carmais",
+   "setor": "concessionária",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Ari de Sá",
+   "setor": "escola particular",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Arco-Mix",
+   "setor": "supermercado",
+   "cidade": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Bonanza Supermercados",
+   "setor": "supermercado",
+   "cidade": "Caruaru",
+   "uf": "PE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Real Hospital Português",
+   "setor": "hospital",
+   "cidade": "Recife",
+   "uf": "PE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Líder Supermercados",
+   "setor": "supermercado",
+   "cidade": "Belém",
+   "uf": "PA",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Equipe",
+   "setor": "escola particular",
+   "cidade": "Belém",
+   "uf": "PA",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Supermercados DB",
+   "setor": "supermercado",
+   "cidade": "Manaus",
+   "uf": "AM",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Bemol",
+   "setor": "varejo",
+   "cidade": "Manaus",
+   "uf": "AM",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Grupo Mateus",
+   "setor": "supermercado",
+   "cidade": "São Luís",
+   "uf": "MA",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Hospital São Domingos",
+   "setor": "hospital",
+   "cidade": "São Luís",
+   "uf": "MA",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "BemMais Supermercados",
+   "setor": "supermercado",
+   "cidade": "João Pessoa",
+   "uf": "PB",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Redepharma",
+   "setor": "farmácia",
+   "cidade": "Campina Grande",
+   "uf": "PB",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Supermercado Nordestão",
+   "setor": "supermercado",
+   "cidade": "Natal",
+   "uf": "RN",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Drogarias Globo",
+   "setor": "farmácia",
+   "cidade": "Natal",
+   "uf": "RN",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Palato",
+   "setor": "supermercado",
+   "cidade": "Maceió",
+   "uf": "AL",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Farmácia Permanente",
+   "setor": "farmácia",
+   "cidade": "Maceió",
+   "uf": "AL",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Construtora Buarque",
+   "setor": "construtora",
+   "cidade": "Maceió",
+   "uf": "AL",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "GBarbosa",
+   "setor": "supermercado",
+   "cidade": "Aracaju",
+   "uf": "SE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Intellectus",
+   "setor": "escola particular",
+   "cidade": "Aracaju",
+   "uf": "SE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Hospital Primavera",
+   "setor": "hospital",
+   "cidade": "Aracaju",
+   "uf": "SE",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Ferreira Supermercados",
+   "setor": "supermercado",
+   "cidade": "Teresina",
+   "uf": "PI",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Instituto Dom Barreto",
+   "setor": "escola particular",
+   "cidade": "Teresina",
+   "uf": "PI",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Comper",
+   "setor": "supermercado",
+   "cidade": "Cuiabá",
+   "uf": "MT",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Alpha",
+   "setor": "escola particular",
+   "cidade": "Cuiabá",
+   "uf": "MT",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Drogarias São Bento",
+   "setor": "farmácia",
+   "cidade": "Campo Grande",
+   "uf": "MS",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Extrabom Supermercados",
+   "setor": "supermercado",
+   "cidade": "Vitória",
+   "uf": "ES",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Centro Educacional Leonardo da Vinci",
+   "setor": "escola particular",
+   "cidade": "Vitória",
+   "uf": "ES",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Escola São Domingos",
+   "setor": "escola particular",
+   "cidade": "Vitória",
+   "uf": "ES",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Big Box Supermercados",
+   "setor": "supermercado",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Sigma",
+   "setor": "escola particular",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "Colégio Marista Brasília",
+   "setor": "escola particular",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "pais": "Brasil"
+  },
+  {
+   "nome": "YPF",
+   "setor": "petróleo",
+   "cidade": "Buenos Aires",
+   "pais": "Argentina"
+  },
+  {
+   "nome": "COTO",
+   "setor": "supermercado",
+   "cidade": "Buenos Aires",
+   "pais": "Argentina"
+  },
+  {
+   "nome": "Banco Galicia",
+   "setor": "banco",
+   "cidade": "Buenos Aires",
+   "pais": "Argentina"
+  },
+  {
+   "nome": "Claro Argentina",
+   "setor": "telecomunicações",
+   "cidade": "Buenos Aires",
+   "pais": "Argentina"
+  },
+  {
+   "nome": "ANCAP",
+   "setor": "petróleo",
+   "cidade": "Montevidéu",
+   "pais": "Uruguai"
+  },
+  {
+   "nome": "ANTEL",
+   "setor": "telecomunicações",
+   "cidade": "Montevidéu",
+   "pais": "Uruguai"
+  },
+  {
+   "nome": "Banco República",
+   "setor": "banco",
+   "cidade": "Montevidéu",
+   "pais": "Uruguai"
+  },
+  {
+   "nome": "Falabella",
+   "setor": "varejo",
+   "cidade": "Santiago",
+   "pais": "Chile"
+  },
+  {
+   "nome": "LATAM Airlines",
+   "setor": "transporte aéreo",
+   "cidade": "Santiago",
+   "pais": "Chile"
+  },
+  {
+   "nome": "Enel Chile",
+   "setor": "energia",
+   "cidade": "Santiago",
+   "pais": "Chile"
+  },
+  {
+   "nome": "Ecopetrol",
+   "setor": "petróleo",
+   "cidade": "Bogotá",
+   "pais": "Colômbia"
+  },
+  {
+   "nome": "Davivienda",
+   "setor": "banco",
+   "cidade": "Bogotá",
+   "pais": "Colômbia"
+  },
+  {
+   "nome": "Avianca",
+   "setor": "transporte aéreo",
+   "cidade": "Bogotá",
+   "pais": "Colômbia"
+  },
+  {
+   "nome": "Walmex",
+   "setor": "varejo",
+   "cidade": "Cidade do México",
+   "pais": "México"
+  },
+  {
+   "nome": "América Móvil",
+   "setor": "telecomunicações",
+   "cidade": "Cidade do México",
+   "pais": "México"
+  },
+  {
+   "nome": "Grupo Bimbo",
+   "setor": "alimentos",
+   "cidade": "Cidade do México",
+   "pais": "México"
+  },
+  {
+   "nome": "Jerónimo Martins",
+   "setor": "varejo",
+   "cidade": "Lisboa",
+   "pais": "Portugal"
+  },
+  {
+   "nome": "EDP",
+   "setor": "energia",
+   "cidade": "Lisboa",
+   "pais": "Portugal"
+  },
+  {
+   "nome": "TAP Air Portugal",
+   "setor": "transporte aéreo",
+   "cidade": "Lisboa",
+   "pais": "Portugal"
+  },
+  {
+   "nome": "Caixa Geral de Depósitos",
+   "setor": "banco",
+   "cidade": "Lisboa",
+   "pais": "Portugal"
+  },
+  {
+   "nome": "Galp",
+   "setor": "petróleo",
+   "cidade": "Lisboa",
+   "pais": "Portugal"
+  },
+  {
+   "nome": "Repsol",
+   "setor": "energia",
+   "cidade": "Madrid",
+   "pais": "Espanha"
+  },
+  {
+   "nome": "Telefónica",
+   "setor": "telecomunicações",
+   "cidade": "Madrid",
+   "pais": "Espanha"
+  },
+  {
+   "nome": "Endesa",
+   "setor": "energia",
+   "cidade": "Madrid",
+   "pais": "Espanha"
+  },
+  {
+   "nome": "HSBC",
+   "setor": "banco",
+   "cidade": "Londres",
+   "pais": "Inglaterra"
+  },
+  {
+   "nome": "Shell",
+   "setor": "energia",
+   "cidade": "Londres",
+   "pais": "Inglaterra"
+  },
+  {
+   "nome": "Unilever",
+   "setor": "bens de consumo",
+   "cidade": "Londres",
+   "pais": "Inglaterra"
+  },
+  {
+   "nome": "Barclays",
+   "setor": "banco",
+   "cidade": "Londres",
+   "pais": "Inglaterra"
+  },
+  {
+   "nome": "Volkswagen",
+   "setor": "automotivo",
+   "cidade": "Wolfsburg",
+   "pais": "Alemanha"
+  },
+  {
+   "nome": "BMW",
+   "setor": "automotivo",
+   "cidade": "Munique",
+   "pais": "Alemanha"
+  },
+  {
+   "nome": "Mercedes-Benz",
+   "setor": "automotivo",
+   "cidade": "Stuttgart",
+   "pais": "Alemanha"
+  },
+  {
+   "nome": "Deutsche Telekom",
+   "setor": "telecomunicações",
+   "cidade": "Bonn",
+   "pais": "Alemanha"
+  },
+  {
+   "nome": "DHL",
+   "setor": "logística",
+   "cidade": "Bonn",
+   "pais": "Alemanha"
+  },
+  {
+   "nome": "Enel",
+   "setor": "energia",
+   "cidade": "Roma",
+   "pais": "Itália"
+  },
+  {
+   "nome": "Eni",
+   "setor": "petróleo",
+   "cidade": "Roma",
+   "pais": "Itália"
+  },
+  {
+   "nome": "UniCredit",
+   "setor": "banco",
+   "cidade": "Milão",
+   "pais": "Itália"
+  },
+  {
+   "nome": "LVMH",
+   "setor": "luxo",
+   "cidade": "Paris",
+   "pais": "França"
+  },
+  {
+   "nome": "Sanofi",
+   "setor": "farmacêutico",
+   "cidade": "Paris",
+   "pais": "França"
+  },
+  {
+   "nome": "BNP Paribas",
+   "setor": "banco",
+   "cidade": "Paris",
+   "pais": "França"
+  },
+  {
+   "nome": "AXA",
+   "setor": "seguros",
+   "cidade": "Paris",
+   "pais": "França"
+  },
+  {
+   "nome": "Philips",
+   "setor": "equipamentos médicos",
+   "cidade": "Amsterdã",
+   "pais": "Holanda"
+  },
+  {
+   "nome": "ING",
+   "setor": "banco",
+   "cidade": "Amsterdã",
+   "pais": "Holanda"
+  },
+  {
+   "nome": "Heineken",
+   "setor": "cervejaria",
+   "cidade": "Amsterdã",
+   "pais": "Holanda"
+  },
+  {
+   "nome": "Booking.com",
+   "setor": "viagens",
+   "cidade": "Amsterdã",
+   "pais": "Holanda"
+  }
+ ]
+}

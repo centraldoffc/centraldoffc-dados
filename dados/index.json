@@ -215,6 +215,13 @@
    "registros": 2,
    "bytes": 211816,
    "url": "https://centraldoffc.vercel.app/dados/transferencias.json"
+  },
+  {
+   "arquivo": "empresas-potenciais.json",
+   "descricao": "Empresas reais nomeadas por cidade/UF/país potenciais patrocinadoras (propostas do Manager, nunca genérico)",
+   "registros": 130,
+   "bytes": 17976,
+   "url": "https://centraldoffc.vercel.app/dados/empresas-potenciais.json"
   }
  ]
 }
