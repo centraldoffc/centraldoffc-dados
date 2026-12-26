@@ -160,6 +160,13 @@
    "url": "https://centraldoffc.vercel.app/dados/midia-clubes.json"
   },
   {
+   "arquivo": "patrocinadores.json",
+   "descricao": "Perfil de todos os patrocinadores reais: logo (só com fonte), setor, clubes que patrocina com face e fontes",
+   "registros": 2745,
+   "bytes": 1476786,
+   "url": "https://centraldoffc.vercel.app/dados/patrocinadores.json"
+  },
+  {
    "arquivo": "patrocinios-clubes.json",
    "registros": 2384,
    "bytes": 415328,
