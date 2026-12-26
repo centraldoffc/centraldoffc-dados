@@ -966,7 +966,7 @@
    {
     "id": 976989,
     "nome": "Rhuan",
-    "numero": null,
+    "numero": 16,
     "posicao": "Lateral",
     "posicaoDetalhada": "Right-Back",
     "idade": 35,
@@ -1779,7 +1779,7 @@
    {
     "id": -15,
     "nome": "João Victor",
-    "numero": null,
+    "numero": 13,
     "posicao": "Goleiro",
     "posicaoDetalhada": null,
     "idade": null,

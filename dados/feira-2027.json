@@ -11,7 +11,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/guilherme-medina.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 12,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f2",
@@ -25,7 +27,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/janilson.png",
   "valorEUR": 0,
   "noClubeDesde": "2026",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 1,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f3",
@@ -37,7 +41,9 @@
   "idade": null,
   "overall": 65,
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/pedro-pereira.png",
-  "valorEUR": 0
+  "valorEUR": 0,
+  "numero": 28,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f4",
@@ -63,7 +69,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/lima.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 2,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f6",
@@ -91,7 +99,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/gui-bastos.png",
   "valorEUR": 0,
   "noClubeDesde": "2026",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 6,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f8",
@@ -105,7 +115,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/rhuan-barbosa.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 16,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f9",
@@ -143,7 +155,9 @@
   "idade": null,
   "overall": 63,
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/elivelton.png",
-  "valorEUR": 0
+  "valorEUR": 0,
+  "numero": 15,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f12",
@@ -157,7 +171,9 @@
   "foto": null,
   "valorEUR": 0,
   "noClubeDesde": "2025",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 3,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f13",
@@ -171,7 +187,9 @@
   "foto": null,
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 13,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f14",
@@ -186,7 +204,9 @@
   "valorEUR": 0,
   "noClubeDesde": "2026",
   "noClubeDesdeFonte": "estatisticas-jogadores",
-  "noClubeDesdeMinimo": true
+  "noClubeDesdeMinimo": true,
+  "numero": 17,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f15",
@@ -228,7 +248,9 @@
   "foto": null,
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 8,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f18",
@@ -242,7 +264,9 @@
   "foto": null,
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 5,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f19",
@@ -254,7 +278,9 @@
   "idade": null,
   "overall": 66,
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/gabriel.png",
-  "valorEUR": 0
+  "valorEUR": 0,
+  "numero": 26,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f20",
@@ -269,7 +295,9 @@
   "valorEUR": 0,
   "noClubeDesde": "2026",
   "noClubeDesdeFonte": "estatisticas-jogadores",
-  "noClubeDesdeMinimo": true
+  "noClubeDesdeMinimo": true,
+  "numero": 30,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f21",
@@ -283,7 +311,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/yuri-merlin.png",
   "valorEUR": 0,
   "noClubeDesde": "2026",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 7,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f22",
@@ -326,7 +356,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/wandinho.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 19,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f25",
@@ -352,7 +384,9 @@
   "idade": null,
   "overall": 65,
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/walisson.png",
-  "valorEUR": 0
+  "valorEUR": 0,
+  "numero": 29,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f27",
@@ -366,7 +400,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/victor-bruno.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 25,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f28",
@@ -378,7 +414,9 @@
   "idade": 33,
   "overall": 66,
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/junior-mandacaru.png",
-  "valorEUR": 0
+  "valorEUR": 0,
+  "numero": 21,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f29",
@@ -392,7 +430,9 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/bisneto.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 20,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  },
  {
   "id": "f30",
@@ -406,6 +446,8 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/giva.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "numero": 11,
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
  }
 ]
