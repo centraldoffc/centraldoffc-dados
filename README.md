@@ -157,3 +157,26 @@ Foto segue 73%: a fonte não publica foto de ~5,6 mil jogadores.
 - Categoria sem elenco/competição pública fica
   `estrutura_modelo_sem_elenco_publico`: estrutura do jogo por porte,
   sem inventar jogador, competição ou categoria confirmada.
+
+## Rodada ogol 2026-12-26 (fichas + detecção de carreira)
+
+- `fichas-ogol.json` — fichas conferidas no **ogol** (fonte principal de fichas;
+  coleta manual/curada, sem contornar o bloqueio a robôs; nome+clube+temporada,
+  nunca nome sozinho; sem ficha confiável, campo em branco). Primeira rodada:
+  **42 jogadores com ficha ogol** de 20.698 (Feira 2027: 5/30 localizados —
+  Jardel, Felipe Manoel, Lucaneta, Kaynan, Giva; principais de Bahia/Vitória
+  20/20; demais via notícias de transferência). Campos novos nos jogadores
+  conferidos: `ogolId`, `ogolUrl`, `nomeCompleto`, `dataNascimento`, `pesoKg`,
+  `posicaoOgol`, `ogolAtualizadoEm`; idade recalculada do nascimento ogol.
+- Detecção de mudanças de carreira (snapshot pré-rodada × ogol dez/2026):
+  **29 movimentações aplicadas** com `noClubeDesde: "2027"`, `noClubeDesdeFonte:
+  "ogol"` (saídas sem destino viram `clube: "Sem clube"` + `situacaoOgol`).
+  Ex.: Everton Ribeiro e Marinho sem clube; Bruno Rodrigues Cruzeiro→Grêmio;
+  barca do Coritiba (7 saídas, Renato Marques→Criciúma pela ficha);
+  Dudu Miraíma Vitória→São Bernardo (empréstimo, clube atual na ficha).
+- Rumores do ogol (7) ficam registrados em `fichas-ogol.json` e **não** alteram
+  clube. Movimentações de jogadores sem registro nome+clube no banco
+  (Alex Silva, Luiz Filipe, Santi Moreno, Breno Bora, Iago Santos,
+  Nathan Pescador, Thiago Galhardo, Osvaldo) também só registradas — sem
+  inventar ficha/overall. Samuel Xavier→Vitória não tinha notícia no ogol
+  até 26/12/2026 (só imprensa), por isso não aplicado.

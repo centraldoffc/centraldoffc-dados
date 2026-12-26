@@ -234,7 +234,14 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/jardel.png",
   "valorEUR": 0,
   "noClubeDesde": "2026",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "ogolId": 384649,
+  "ogolUrl": "https://www.ogol.com.br/jogador/jardel/384649",
+  "nomeCompleto": "Jardel Anderson Monteiro Viana",
+  "dataNascimento": "1996-09-10",
+  "posicaoOgol": "Meia",
+  "alturaCm": 184,
+  "pesoKg": 84
  },
  {
   "id": "f17",
@@ -266,7 +273,14 @@
   "noClubeDesde": "2027",
   "noClubeDesdeFonte": "estatisticas-jogadores",
   "numero": 5,
-  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)",
+  "ogolId": 64532,
+  "ogolUrl": "https://www.ogol.com.br/jogador/felipe-manoel/64532",
+  "nomeCompleto": "Felipe Manoel Gonçalves",
+  "dataNascimento": "1989-11-04",
+  "posicaoOgol": "Meia",
+  "alturaCm": 183,
+  "pesoKg": 83
  },
  {
   "id": "f19",
@@ -322,13 +336,20 @@
   "setor": "MEI",
   "clube": "Feira FC",
   "uf": "BA",
-  "idade": null,
+  "idade": 33,
   "overall": 70,
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/lucaneta.png",
   "valorEUR": 0,
   "noClubeDesde": "2026",
   "noClubeDesdeFonte": "estatisticas-jogadores",
-  "noClubeDesdeMinimo": true
+  "noClubeDesdeMinimo": true,
+  "ogolId": 890088,
+  "ogolUrl": "https://www.ogol.com.br/jogador/lucaneta/890088",
+  "nomeCompleto": "Luis Henrique Alencar Blanco",
+  "dataNascimento": "1993-09-05",
+  "posicaoOgol": "Defensor",
+  "alturaCm": 178,
+  "pesoKg": 78
  },
  {
   "id": "f23",
@@ -372,7 +393,16 @@
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/kaynan.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
-  "noClubeDesdeFonte": "estatisticas-jogadores"
+  "noClubeDesdeFonte": "estatisticas-jogadores",
+  "ogolId": 505459,
+  "ogolUrl": "https://www.ogol.com.br/jogador/kaynan/505459",
+  "nomeCompleto": "Kaynan Ribeiro Cruz",
+  "dataNascimento": "1997-07-16",
+  "nacionalidade": "Brasil",
+  "posicaoOgol": "Ponta Direita",
+  "pe": "direito",
+  "alturaCm": 168,
+  "pesoKg": 63
  },
  {
   "id": "f26",
@@ -441,13 +471,20 @@
   "setor": "ATA",
   "clube": "Feira FC",
   "uf": "BA",
-  "idade": null,
+  "idade": 33,
   "overall": 64,
   "foto": "https://yeegyogxrkucuvbarwag.supabase.co/storage/v1/object/public/images/jogadores/sem-fundo/giva.png",
   "valorEUR": 0,
   "noClubeDesde": "2027",
   "noClubeDesdeFonte": "estatisticas-jogadores",
   "numero": 11,
-  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)"
+  "numeroFonte": "numeração oficial informada pelo Luan (30/11-05/12)",
+  "ogolId": 309299,
+  "ogolUrl": "https://www.ogol.com.br/jogador/giva/309299",
+  "nomeCompleto": "Givanildo Pulgas da Silva",
+  "dataNascimento": "1993-01-03",
+  "posicaoOgol": "Atacante",
+  "alturaCm": 186,
+  "pesoKg": 74
  }
 ]

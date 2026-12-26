@@ -62,3 +62,15 @@ preenchem o que a FBF não publica; nunca inventar o que nenhuma fonte mostra.
   o gol de pênalti de Wellington (Camaçari 1–3 Leônico, 90+7') na página de
   gols contra, com total inconsistente (01, mas 1T 01 + 2T 01). O site
   mantém os dois gols creditados aos autores.
+
+## ogol — fonte principal de fichas (desde 2026-12-26)
+
+- Fichas de jogadores: **ogol.com.br** é a fonte principal (Transfermarkt
+  considerado desatualizado). Coleta manual/curada com fonte anotada
+  (`ogolId`/`ogolUrl` no registro), sem contornar bloqueio a robôs.
+- Identidade = nome + clube + temporada, nunca nome sozinho; homônimo sem
+  confirmar clube/temporada é descartado. Sem ficha confiável, campo em
+  branco/null — nunca inventar.
+- Transferência só muda o clube no banco quando o ogol confirma
+  (anúncio/oficial/ficha com temporada nova); rumor fica registrado em
+  `dados/fichas-ogol.json` sem alterar o clube.
