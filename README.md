@@ -5,7 +5,7 @@ fichas, transferências, estatísticas, jogos e tabelas coletados para o
 **Reconstruindo o Feira**, o **Carreira** e o **Scores** da Central do FFC.
 Sem HTML, sem lógica de jogo: só dados.
 
-Atualizado em 2026-12-23. Índice com contagens e URLs: `dados/index.json`.
+Atualizado em 2026-12-26. Índice com contagens e URLs: `dados/index.json`.
 
 ## Como consumir (API)
 
@@ -34,7 +34,7 @@ const jogadores = await (await fetch('https://centraldoffc.vercel.app/dados/joga
 | `jogadores-mercado.json` | Mercado do Reconstruindo: nome, posição, clube, idade, valor (EUR), foto | 20.646 |
 | `feira-2027.json` | Elenco oficial do Feira Forte Club 2027 | 30 |
 | `base-feira.json` | Sub-20 do Feira (Calangos do Sertão) | 22 |
-| `base-clubes.json` | Calendário/elencos de base: Copinha 2027, Baiano/Brasileirão Sub-20 e Sub-17, elencos pesquisados e jovens do banco por clube | 2.580 jovens |
+| `base-clubes.json` | Base dos 2.384 clubes (grande/médio/pequeno): categorias por porte, competições confirmadas, elencos pesquisados com fonte e jovens reais do banco; sem elenco público = estrutura modelo, sem nome inventado | 2.384 clubes |
 | `feira-supabase-jogadores.json` | Export da tabela `jogadores` do Supabase (Scores/Gerenciar) | 30 |
 | `clubes.json` | Clubes do Carreira enriquecidos com dados do Reconstruindo (técnico, caixa, orçamento) | 2.384 |
 | `clubes-reconstruindo.json` | Clubes do Reconstruindo (escudo, divisão, técnico, orçamento/caixa) | 562 |
@@ -142,3 +142,18 @@ Foto segue 73%: a fonte não publica foto de ~5,6 mil jogadores.
   foto); @ de jogador não é coletado em massa. Lacunas conhecidas: @ oficial
   do Porto não confirmado; fan accounts do exterior sem @ confirmado;
   foto do @nunnofranca não é retornada pelo Instagram.
+
+## Expansão 2026-12-26 (base de todos os clubes)
+
+- `base-clubes.json` ganhou `clubesBase` com os **2.384 clubes** do banco:
+  porte grande (262), médio (1.288) e pequeno (834) pelo nível interno de
+  `clubes.json`; categorias Sub-20/Sub-17/Sub-15/Sub-13 conforme o porte.
+- Nome real só onde há fonte: **651 clubes** com jovem real nos dados
+  (2.812 nomes nas categorias), **64** com competição de base confirmada nas
+  listas pesquisadas e **7** com elenco Sub-20 pesquisado com fonte
+  (Bahia, Vitória, Fluminense de Feira, Feira Forte, Flamengo, Vasco e
+  São Paulo). Jovem do banco é atleta real cadastrado no clube com idade
+  até 20 anos, agrupado pela idade — não é lista oficial de inscritos.
+- Categoria sem elenco/competição pública fica
+  `estrutura_modelo_sem_elenco_publico`: estrutura do jogo por porte,
+  sem inventar jogador, competição ou categoria confirmada.

@@ -1,13 +1,13 @@
 {
  "nome": "Central do FFC — Banco de Dados",
- "atualizadoEm": "2026-12-25",
+ "atualizadoEm": "2026-12-26",
  "descricao": "Dados puros (JSON) de jogadores, clubes, técnicos, ligas, elencos, fichas, transferências, estatísticas, jogos, tabelas, patrocínios, regulamentos e finanças usados no Reconstruindo, no Copero BR, no Scores e no Manager Central.",
  "arquivos": [
   {
    "arquivo": "base-clubes.json",
-   "descricao": "Calendário e elencos de base: Copinha 2027, Baiano/Brasileirão Sub-20 e Sub-17, elencos pesquisados e jovens do banco por clube",
-   "registros": 2580,
-   "bytes": 304997,
+   "descricao": "Base dos 2.384 clubes (grande/médio/pequeno): categorias, competições confirmadas, elencos pesquisados com fonte e jovens reais do banco; sem elenco público = estrutura modelo, sem nome inventado",
+   "registros": 2384,
+   "bytes": 2935551,
    "url": "https://centraldoffc.vercel.app/dados/base-clubes.json"
   },
   {
