@@ -55,6 +55,13 @@
    "url": "https://centraldoffc.vercel.app/dados/emojis-clubes.json"
   },
   {
+   "arquivo": "empresas-potenciais.json",
+   "descricao": "Empresas reais nomeadas por cidade/UF/país potenciais patrocinadoras (propostas do Manager, nunca genérico)",
+   "registros": 130,
+   "bytes": 17976,
+   "url": "https://centraldoffc.vercel.app/dados/empresas-potenciais.json"
+  },
+  {
    "arquivo": "estatisticas-2025.json",
    "registros": 2,
    "bytes": 361,
@@ -95,6 +102,13 @@
    "registros": 2,
    "bytes": 5307,
    "url": "https://centraldoffc.vercel.app/dados/fichas-feira.json"
+  },
+  {
+   "arquivo": "fichas-ogol.json",
+   "descricao": "Fichas ogol curadas (nome+clube+temporada): rodada 1 Baianão 265 fichas, Feira 2027 individual; sem fonte = null; atualização a cada 5 dias com detecção de transferência",
+   "registros": 265,
+   "bytes": 77083,
+   "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
    "arquivo": "financas.json",
@@ -215,13 +229,6 @@
    "registros": 2,
    "bytes": 211816,
    "url": "https://centraldoffc.vercel.app/dados/transferencias.json"
-  },
-  {
-   "arquivo": "empresas-potenciais.json",
-   "descricao": "Empresas reais nomeadas por cidade/UF/país potenciais patrocinadoras (propostas do Manager, nunca genérico)",
-   "registros": 130,
-   "bytes": 17976,
-   "url": "https://centraldoffc.vercel.app/dados/empresas-potenciais.json"
   }
  ]
 }
