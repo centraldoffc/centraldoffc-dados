@@ -1381,42 +1381,18 @@
    "semMaster": true
   },
   "Feira Forte Club": {
-   "master": "Açaí NoKilo",
+   "master": "Superbet",
    "material": "Niory Sport",
-   "masterMensalMi": 0.0205,
-   "materialMensalMi": 0.006,
-   "tipo": "real parcial",
-   "masterLogo": null,
+   "masterMensalMi": 0.0121,
+   "materialMensalMi": 0.0032,
+   "tipo": "real",
+   "masterLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Superbet_Logo.svg",
    "materialLogo": null,
-   "fonte": "https://pt.wikipedia.org/wiki/Feira_Forte_Club_SAF",
+   "fonte": "https://feirinhadesantana.com.br/feira-fc-niory-sport-parceria-oficial-2026/",
    "verificadoEm": "2026-12-25",
-   "faces": {
-    "apoiador_0": {
-     "nome": "SIM Veículos",
-     "logo": null,
-     "face": "apoiador"
-    },
-    "apoiador_1": {
-     "nome": "Grupo Jogador Caro",
-     "logo": null,
-     "face": "apoiador"
-    },
-    "apoiador_2": {
-     "nome": "Açaí NoKilo",
-     "logo": null,
-     "face": "apoiador"
-    },
-    "apoiador_3": {
-     "nome": "Meias Neres",
-     "logo": null,
-     "face": "apoiador"
-    }
-   },
+   "semMaster": true,
    "fontesPatrocinio": [
-    "https://feirinhadesantana.com.br/feira-fc-niory-sport-parceria-oficial-2026/",
-    "http://centraldofeira.vercel.app/noticia/manto-de-treino-do-feira-fc-para-a-temporada-2027-dgtgufagqaw",
-    "https://www.instagram.com/reel/DggC3NkyRle/",
-    "https://www.instagram.com/p/DXz1lc8EdWV/"
+    "https://mantosdofutebol.com.br/2023/12/camisa-titular-barcelona-ilheus-2024/"
    ]
   },
   "Floresta": {
@@ -41926,32 +41902,6 @@
    "material": "Niory Sport",
    "masterMensalMi": 0.0076,
    "materialMensalMi": 0.002,
-   "tipo": "real",
-   "masterLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Superbet_Logo.svg",
-   "materialLogo": null,
-   "fonte": "https://feirinhadesantana.com.br/feira-fc-niory-sport-parceria-oficial-2026/",
-   "verificadoEm": "2026-12-25"
-  },
-  "Barcelona de Ilhéus": {
-   "master": "Sem patrocinador master",
-   "material": "Niory Sport",
-   "masterMensalMi": 0.007,
-   "materialMensalMi": 0.0023,
-   "tipo": "real parcial",
-   "masterLogo": null,
-   "materialLogo": null,
-   "fonte": "https://www.instagram.com/p/DYZ_LZZx5GJ/",
-   "verificadoEm": "2026-12-25",
-   "semMaster": true,
-   "fontesPatrocinio": [
-    "https://mantosdofutebol.com.br/2023/12/camisa-titular-barcelona-ilheus-2024/"
-   ]
-  },
-  "Feira FC": {
-   "master": "Superbet",
-   "material": "Niory Sport",
-   "masterMensalMi": 0.0121,
-   "materialMensalMi": 0.0032,
    "tipo": "real",
    "masterLogo": "https://commons.wikimedia.org/wiki/Special:FilePath/Superbet_Logo.svg",
    "materialLogo": null,
