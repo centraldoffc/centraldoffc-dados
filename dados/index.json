@@ -5,9 +5,9 @@
  "arquivos": [
   {
    "arquivo": "base-clubes.json",
-   "descricao": "Base dos 2.384 clubes (grande/médio/pequeno): categorias, competições confirmadas, elencos pesquisados com fonte e jovens reais do banco; sem elenco público = estrutura modelo, sem nome inventado",
-   "registros": 2384,
-   "bytes": 2935551,
+   "descricao": "Base dos 2.382 clubes (grande/médio/pequeno): categorias, competições confirmadas, elencos pesquisados com fonte e jovens reais do banco; sem elenco público = estrutura modelo, sem nome inventado",
+   "registros": 2382,
+   "bytes": 2933982,
    "url": "https://centraldoffc.vercel.app/dados/base-clubes.json"
   },
   {
@@ -26,21 +26,22 @@
   {
    "arquivo": "clubes-negocios.json",
    "descricao": "Sócios, camisas/ano, público médio, SAF real e grupo multi-clubes por clube (real com fonte; resto estimativa marcada) + grupos e potenciais compradores",
-   "registros": 2384,
-   "bytes": 462477,
+   "registros": 2382,
+   "bytes": 580561,
    "url": "https://centraldoffc.vercel.app/dados/clubes-negocios.json"
   },
   {
    "arquivo": "clubes-reconstruindo.json",
    "registros": 562,
-   "bytes": 132628,
+   "bytes": 154497,
    "url": "https://centraldoffc.vercel.app/dados/clubes-reconstruindo.json"
   },
   {
    "arquivo": "clubes.json",
-   "registros": 2384,
-   "bytes": 619484,
-   "url": "https://centraldoffc.vercel.app/dados/clubes.json"
+   "registros": 2382,
+   "bytes": 730519,
+   "url": "https://centraldoffc.vercel.app/dados/clubes.json",
+   "descricao": ""
   },
   {
    "arquivo": "comissao-tecnicos.json",
@@ -58,7 +59,7 @@
   {
    "arquivo": "emojis-clubes.json",
    "registros": 2384,
-   "bytes": 321988,
+   "bytes": 321625,
    "url": "https://centraldoffc.vercel.app/dados/emojis-clubes.json"
   },
   {
@@ -89,7 +90,7 @@
   {
    "arquivo": "estatisticas-jogadores.json",
    "registros": 2,
-   "bytes": 560781,
+   "bytes": 561086,
    "url": "https://centraldoffc.vercel.app/dados/estatisticas-jogadores.json"
   },
   {
@@ -177,20 +178,20 @@
    "arquivo": "midia-clubes.json",
    "descricao": "Mídia/torcida/páginas/rivais/veículos/presidente por clube (2.384; completo/parcial coletado, base genérico rotulado)",
    "registros": 2384,
-   "bytes": 1206587,
+   "bytes": 1574172,
    "url": "https://centraldoffc.vercel.app/dados/midia-clubes.json"
   },
   {
    "arquivo": "patrocinadores.json",
    "descricao": "Perfil de todos os patrocinadores reais: logo (só com fonte), setor, clubes que patrocina com face e fontes",
    "registros": 2745,
-   "bytes": 1488892,
+   "bytes": 1488817,
    "url": "https://centraldoffc.vercel.app/dados/patrocinadores.json"
   },
   {
    "arquivo": "patrocinios-clubes.json",
    "registros": 2384,
-   "bytes": 1136106,
+   "bytes": 1134723,
    "url": "https://centraldoffc.vercel.app/dados/patrocinios-clubes.json"
   },
   {
@@ -205,6 +206,13 @@
    "registros": 18,
    "bytes": 44899,
    "url": "https://centraldoffc.vercel.app/dados/rede-social.json"
+  },
+  {
+   "arquivo": "regras-mercado.json",
+   "descricao": "Regras de mercado reais com fonte: janelas CBF, estrangeiros por súmula com redução 9→5 (2026–2030), empréstimos FIFA 6/6, menores art.19, formação/solidariedade, fair play CBF/UEFA",
+   "registros": 51,
+   "bytes": 42704,
+   "url": "https://centraldoffc.vercel.app/dados/regras-mercado.json"
   },
   {
    "arquivo": "regulamentos.json",
@@ -228,13 +236,13 @@
   {
    "arquivo": "tecnicos.json",
    "registros": 982,
-   "bytes": 183318,
+   "bytes": 218751,
    "url": "https://centraldoffc.vercel.app/dados/tecnicos.json"
   },
   {
    "arquivo": "transferencias.json",
    "registros": 2,
-   "bytes": 211816,
+   "bytes": 211897,
    "url": "https://centraldoffc.vercel.app/dados/transferencias.json"
   }
  ]

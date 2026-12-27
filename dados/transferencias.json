@@ -3419,7 +3419,7 @@
    {
     "tipo": "Transferência",
     "data": "2025-11-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -5021,7 +5021,7 @@
    {
     "tipo": "Transferência",
     "data": "2026-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -5033,7 +5033,7 @@
    {
     "tipo": "Transferência",
     "data": "2025-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -5549,7 +5549,7 @@
    {
     "tipo": "Transferência",
     "data": "2026-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -5659,7 +5659,7 @@
    {
     "tipo": "Transferência",
     "data": "2022-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -5853,7 +5853,7 @@
    {
     "tipo": "Transferência",
     "data": "2020-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -6179,7 +6179,7 @@
    {
     "tipo": "Transferência",
     "data": "2021-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -6513,7 +6513,7 @@
    {
     "tipo": "Transferência",
     "data": "2025-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -7031,7 +7031,7 @@
    {
     "tipo": "Transferência",
     "data": "2024-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -9711,7 +9711,7 @@
    {
     "tipo": "Empréstimo",
     "data": "2025-03-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -9795,7 +9795,7 @@
    {
     "tipo": "Transferência",
     "data": "2023-12-26",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -9907,7 +9907,7 @@
    {
     "tipo": "Transferência",
     "data": "2023-11-10",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -10491,7 +10491,7 @@
    {
     "tipo": "Transferência",
     "data": "2025-01-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -10523,7 +10523,7 @@
    {
     "tipo": "Transferência",
     "data": "2025-03-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -10927,7 +10927,7 @@
    {
     "tipo": "Transferência",
     "data": "2025-12-01",
-    "clube": "Barcelona de Ilhéus",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -11013,7 +11013,7 @@
    {
     "tipo": "Transferência",
     "data": "2026-04-09",
-    "clube": "Feira FC",
+    "clube": "Feira Forte Club",
     "escudo": null
    },
    {
@@ -11339,5 +11339,6 @@
     "escudo": null
    }
   ]
- }
+ },
+ "notaAliasClubes": "Barcelona de Ilhéus/Feira FC = Feira Forte Club (mesmo clube); registros históricos fundidos no nome atual."
 }

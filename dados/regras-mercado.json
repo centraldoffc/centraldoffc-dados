@@ -1,0 +1,522 @@
+{
+ "nome": "Regras de mercado — Central do FFC (Manager Central)",
+ "atualizadoEm": "2026-12-26",
+ "descricao": "Janelas, limite de estrangeiros (com a redução gradual aprovada pela CBF), empréstimos FIFA, menores, formação/solidariedade e fair play financeiro. Cada regra com fonte e vigência; campo sem fonte não entra como fato.",
+ "resumoEstrangeiros": "SIM, existe redução nova e oficial - o usuário está certo. Não é teto fixo nem aumento: depois de subir 3 (2013) -> 5 (2014-2022) -> 7 (2023) -> 9 (2024-2026), CBF+clubes das Séries A/B+federações aprovaram em 21/09/2026 reduzir o limite de estrangeiros RELACIONADOS POR PARTIDA (súmula, não elenco contratado) para 8 em 2027, 7 em 2028, 6 em 2029 e 5 em 2030, confirmado no Conselho Técnico da Série A 2027 em 18/12/2026. Em 2026 continua 9. Clube pode ter mais estrangeiros contratados que o limite; só não pode relacionar todos no mesmo jogo. Refugiados não contam (2026). Alcance expresso confirmado: Séries A/B; aplicação a C/D/Copa do Brasil 2027 precisa confirmar no REC de cada competição. Junto vem lista de 50 inscritos dividida A/B com cota Sub-23 crescente até 25/25 em 2030.",
+ "estrangeirosSumulaBrasil": {
+  "2026": 9,
+  "2027": 8,
+  "2028": 7,
+  "2029": 6,
+  "2030": 5,
+  "nota": "Limite de estrangeiros RELACIONADOS por partida (súmula), não de contratados. Redução aprovada por CBF+clubes A/B em 21/09/2026. Depois de 2030 mantém 5 até nova regra."
+ },
+ "janelasBrasil": {
+  "padraoAnual": [
+   {
+    "nome": "1ª janela",
+    "inicio": "01-04",
+    "fim": "03-03"
+   },
+   {
+    "nome": "janela doméstica pós-estadual",
+    "inicio": "03-04",
+    "fim": "03-27",
+    "obs": "só movimentações nacionais de quem disputou estadual (exceção 2026; padrão do jogo)"
+   },
+   {
+    "nome": "2ª janela",
+    "inicio": "07-19",
+    "fim": "09-10"
+   }
+  ],
+  "referencia2027": "1ª 04/01/2027–02/03/2027; 2ª 19/07/2027–10/09/2027 (CBF)",
+  "foraDaJanela": "sem clube (vínculo encerrado antes do fim da última janela) pode registrar; pré-contrato nos últimos 6 meses de contrato"
+ },
+ "emprestimosFIFA": {
+  "maxFora": 6,
+  "maxDentro": 6,
+  "maxMesmosDoisClubes": 3,
+  "excecao": "sub-21 formado no clube (36 meses entre 15–21) não conta no teto geral; conta no teto de 3 entre os mesmos clubes",
+  "duracaoMaxAnos": 1
+ },
+ "menoresFIFA": {
+  "idadeMinimaInternacional": 18,
+  "excecoes": "pais mudam por motivo não-futebolístico; 16–18 na UE/EEE; fronteira 50km; refugiado/humanitária; intercâmbio estudantil (amador, máx. 1 ano)"
+ },
+ "regrasBrasil": [
+  {
+   "tema": "janelas",
+   "regra": "2025: 1ª janela 03/01/2025 a 28/02/2025; janela excepcional pré-Mundial de Clubes 02/06/2025 a 10/06/2025 (todos os clubes, não só os do Mundial); 2ª janela 10/07/2025 a 02/09/2025. Duas janelas anuais de 8 semanas cada.",
+   "vigencia": "2025",
+   "ondeVale": "Registro nacional e internacional, Séries A/B/C (masculino) e A1 feminino conforme fonte",
+   "fonteUrl": "https://onefootball.com/en/news/cbf-oficializa-datas-para-janelas-de-transferencias-em-2025-com-novidades-por-conta-de-mundial-40274509",
+   "fonteNome": "OneFootball repercutindo oficialização CBF",
+   "confianca": "media-alta (datas corroboradas por várias fontes; página CBF do RNRTAF 2025 confirma 2 janelas de 8 semanas mas não lista as datas no texto aberto)"
+  },
+  {
+   "tema": "janelas",
+   "regra": "2025 janela doméstica/estadual: 10/03/2025 a 11/04/2025, só atletas que disputaram Campeonato Estadual e com vínculo encerrado nesse período, para clubes das Séries A/B/C se reforçarem antes do nacional. CBF oficial: atletas envolvidos nos estaduais podiam se transferir para Séries A/B/C até 11/04/2025.",
+   "vigencia": "2025",
+   "ondeVale": "Transferências domésticas pós-estadual",
+   "fonteUrl": "https://www.90min.com/pt-br/como-funciona-janela-domestica-transferencias-brasil-datas-e-mais",
+   "fonteNome": "90min (detalhe) + CBF RNRTAF 2025 (confirma até 11/04)",
+   "confianca": "media-alta"
+  },
+  {
+   "tema": "janelas",
+   "regra": "2026: 1ª janela 05/01/2026 a 03/03/2026; exceção doméstica 04/03/2026 a 27/03/2026 exclusivamente movimentações nacionais de atletas que comprovem participação no Estadual; 2ª janela 20/07/2026 a 11/09/2026.",
+   "vigencia": "2026",
+   "ondeVale": "Competições CBF; exceção doméstica só nacional/estadual",
+   "fonteUrl": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-a/cbf-realiza-conselho-tecnico-da-serie-c-de-2026",
+   "fonteNome": "CBF - Conselho Técnico Série C 2026 (04/03/2026)",
+   "confianca": "alta (fonte oficial CBF)"
+  },
+  {
+   "tema": "janelas",
+   "regra": "2026 janela extraordinária doméstica 09/07/2026 a 17/07/2026 só entre clubes brasileiros, criada porque jogos da 19ª rodada da Série A foram antecipados para 16-17/07 antes da abertura internacional de 20/07 (pós-Copa do Mundo). Internacionais seguiram travadas até 20/07.",
+   "vigencia": "2026 (excepcional, não é regra permanente)",
+   "ondeVale": "Série A / transferências domésticas",
+   "fonteUrl": "https://onefootball.com/pt-br/noticias/cbf-abre-janela-extraordinaria-e-antecipa-inscricoes-para-reforcos-nacionais-no-brasileirao-43067748",
+   "fonteNome": "OneFootball repercutindo comunicado CBF aos clubes",
+   "confianca": "media-alta"
+  },
+  {
+   "tema": "janelas",
+   "regra": "2027: 1ª janela de transferência internacional 04/01/2027 a 02/03/2027; 2ª janela 19/07/2027 a 10/09/2027.",
+   "vigencia": "2027",
+   "ondeVale": "Futebol profissional masculino CBF",
+   "fonteUrl": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-oficializa-calendario-do-futebol-profissional-masculino-de-2027",
+   "fonteNome": "CBF - calendário oficial 2027 (09/10/2026)",
+   "confianca": "alta (oficial)"
+  },
+  {
+   "tema": "janelas",
+   "regra": "Fora da janela: jogador sem contrato cujo vínculo terminou antes do fim da última janela pode ser registrado fora dela (regra FIFA); negociar/assinar pode fora, o que trava é registro/inscrição para jogar. Renovações não dependem de janela.",
+   "vigencia": "Regra geral vigente",
+   "ondeVale": "Brasil/FIFA",
+   "fonteUrl": "https://arquibancadafutebol.com.br/janela-de-transferencias-2027-datas-regras-e-como-funciona-no-brasil/",
+   "fonteNome": "Arquibancada Futebol (guia 2027)",
+   "confianca": "media"
+  },
+  {
+   "tema": "janelas/pre-contrato",
+   "regra": "Pré-contrato: nos últimos 6 meses de contrato o atleta pode assinar contrato/pré-contrato com outro clube, com notificação escrita prévia ao clube atual; efeito só após o fim do vínculo atual. Regra do RNRTAF CBF art.25 / FIFA RSTP art.18.",
+   "vigencia": "Regra geral vigente",
+   "ondeVale": "Brasil e internacional",
+   "fonteUrl": "https://www.lexology.com/library/detail.aspx?g=8fa152bf-7351-45d2-abc2-d007412090c9",
+   "fonteNome": "Lexology Q&A (citando RSTP art.18 e RNRTAF art.25; texto de 2020, regra corroborada em fontes 2025/2026)",
+   "confianca": "media"
+  },
+  {
+   "tema": "estrangeiros",
+   "regra": "Histórico do limite em súmula nas competições nacionais: 2013=3; 2014-2022=5; 2023=7; 2024-2026=9 (patamar mantido em 2026).",
+   "vigencia": "2013-2026",
+   "ondeVale": "Competições nacionais CBF",
+   "fonteUrl": "https://www.cbf.com.br/a-cbf/noticias/por-dentro-cbf-noticias/a/cbf-e-clubes-aprovam-reducao-do-numero-de-jogadores-estrangeiros-e-novos-horarios-de-transmissao-no-futebol-brasileiro",
+   "fonteNome": "CBF oficial 21/09/2026",
+   "confianca": "alta (oficial)"
+  },
+  {
+   "tema": "estrangeiros",
+   "regra": "Limite atual 2026: até 9 estrangeiros relacionados por partida na súmula (titulares+reservas), todos podendo atuar ao mesmo tempo; NÃO há limite de estrangeiros contratados no elenco/BID. Refugiados registrados não entram na conta (Manual de Competições 2026 item 2.4.3, repetindo 2025).",
+   "vigencia": "2024-2026",
+   "ondeVale": "Brasileirão A/B/C/D, Copa do Brasil e Supercopa (segundo guia secundário); CBF oficial fala em competições nacionais/Séries A e B",
+   "fonteUrl": "https://valorfinal.com.br/guia/limite-de-estrangeiros-brasileirao",
+   "fonteNome": "Valor Final citando Manual CBF 2026 item 2.4.3",
+   "confianca": "media-alta para 9/refugiados; media para extensão expressa a C/D/Copa"
+  },
+  {
+   "tema": "estrangeiros",
+   "regra": "REDUÇÃO APROVADA: CBF, clubes das Séries A e B e federações aprovaram em 21/09/2026 (apenas 2 votos contrários) redução gradual do limite em súmula: 8 em 2027, 7 em 2028, 6 em 2029, 5 em 2030, voltando ao patamar de 2022. Confirmado no Conselho Técnico da Série A 2027 em 18/12/2026. Motivo oficial: dar espaço a brasileiros Sub-23 (minutagem Sub-23 BR caiu de 28,3% em 2020 para 11,5% em 2026; estrangeiros 23+ subiram de 7,8% para 25% dos minutos).",
+   "vigencia": "Aprovado 21/09/2026; vigência a partir de 2027 até 2030",
+   "ondeVale": "Aprovado por Séries A/B e federações; confirmado para Brasileirão Série A 2027. Aplicação expressa a Série C/D e Copa do Brasil 2027 NÃO confirmada nas fontes oficiais abertas - tratar como a confirmar no REC de cada competição",
+   "fonteUrl": "https://www.cbf.com.br/a-cbf/noticias/por-dentro-cbf-noticias/a/cbf-e-clubes-aprovam-reducao-do-numero-de-jogadores-estrangeiros-e-novos-horarios-de-transmissao-no-futebol-brasileiro",
+   "fonteNome": "CBF oficial 21/09/2026",
+   "confianca": "alta para aprovação e cronograma A/B; media para alcance total"
+  },
+  {
+   "tema": "inscricao-elenco",
+   "regra": "Lista de inscritos: teto total mantido em 50 atletas por clube, dividido gradualmente: 2027 Lista A 30 + Lista B 20 Sub-23; 2028 29/21; 2029 27/23; 2030 25/25. Lista B Sub-23 sem exigência de formação no próprio clube. Correção posterior: em 2027 Lista A é sem restrição de idade (não só acima de 23) e Lista B obrigatoriamente Sub-23 nascidos a partir de 2004; até 8 substituições na Lista A, ilimitadas na B; inscrições até véspera da 30ª rodada (07/10/2027).",
+   "vigencia": "Aprovado 21/09/2026; 2027-2030",
+   "ondeVale": "Séries A/B (aprovação); detalhe 2027 confirmado para Série A",
+   "fonteUrl": "https://www.cbf.com.br/a-cbf/noticias/por-dentro-cbf-noticias/a/cbf-e-clubes-aprovam-reducao-do-numero-de-jogadores-estrangeiros-e-novos-horarios-de-transmissao-no-futebol-brasileiro",
+   "fonteNome": "CBF oficial 21/09/2026 + imprensa do Conselho Técnico 18/12/2026",
+   "confianca": "alta para 50 e divisão; media-alta para detalhes 2027"
+  },
+  {
+   "tema": "inscricao-elenco",
+   "regra": "Série C 2026: máximo 50 inscritos até 04/09/2026, até 8 substituições até 25/09/2026. Trava: só inscrever por outro clube da C após início se atuou no máximo 12 partidas pelo clube de origem; no máximo mais um clube na edição; cada clube até 5 atletas vindos de outros da C, máx. 3 do mesmo clube.",
+   "vigencia": "2026",
+   "ondeVale": "Brasileirão Série C",
+   "fonteUrl": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-a/cbf-realiza-conselho-tecnico-da-serie-c-de-2026",
+   "fonteNome": "CBF oficial Conselho Técnico Série C 2026",
+   "confianca": "alta"
+  },
+  {
+   "tema": "inscricao-elenco",
+   "regra": "Série D 2026: até 50 inscritos até 07/08/2026, até 8 substituídos até 25/09/2026 (segundo resumo do REC).",
+   "vigencia": "2026",
+   "ondeVale": "Brasileirão Série D",
+   "fonteUrl": "https://www.edgepedia.org/2026-campeonato-brasileiro-serie-d",
+   "fonteNome": "Edgepedia citando REC Série D 2026 CBF",
+   "confianca": "media-baixa (fonte secundária)"
+  },
+  {
+   "tema": "inscricao-elenco",
+   "regra": "Trava de jogos entre clubes da mesma divisão: 2026 subiu de 6 para 12 jogos na Série A (calendário Copa); clubes votaram extinguir o limite para Séries A e B já em 2027.",
+   "vigencia": "2026=12; fim a partir de 2027 A/B",
+   "ondeVale": "Séries A e B",
+   "fonteUrl": "https://www.cbf.com.br/a-cbf/noticias/por-dentro-cbf-noticias/a/cbf-preve-deducao-de-pontos-para-clubes-que-atrasarem-salarios-a-partir-de-2028",
+   "fonteNome": "CBF oficial (reunião 17/11/2026) + CBF Conselho Técnico A 2026",
+   "confianca": "alta"
+  },
+  {
+   "tema": "fair-play-financeiro",
+   "regra": "Sistema de Sustentabilidade Financeira (SSF), fair play financeiro CBF: apresentado 26/11/2025, em vigor desde 01/01/2026, fiscalizado pela ANRESF (7 diretores, mandato 4 anos). Quatro pilares: dívidas em atraso/solvência, equilíbrio operacional, controle de custos de elenco, endividamento de curto prazo. Sanções: advertência pública, multa, retenção de receitas, transfer ban, dedução de pontos, rebaixamento, não concessão/cassação de licença.",
+   "vigencia": "Desde 01/01/2026, implantação gradual",
+   "ondeVale": "Séries A e B (pleno); Série C com monitoramento simplificado segundo apresentação; um escritório cita regulamento válido para A/B/C - alcance exato da C a confirmar no regulamento",
+   "fonteUrl": "https://www.cbf.com.br/a-cbf/noticias/diretoria/a/cbf-instala-agencia-de-regulacao-e-da-inicio-a-implementacao-do-fair-play-financeiro-no-brasil",
+   "fonteNome": "CBF oficial instalação ANRESF",
+   "confianca": "alta para existência/vigência/sanções; media para alcance Série C"
+  },
+  {
+   "tema": "fair-play-financeiro",
+   "regra": "Solvência: autodeclarações em 31/03, 31/07 e 30/11; demonstrações auditadas até 30/04; orçamento até 15/12. Dívidas pré-2026 só advertência até 30/11/2026; obrigações novas desde 01/01/2026 em eficácia plena. A partir de 2028, atraso de salários = perda de pontos (clubes devem comprovar adimplência 20 dias antes do Brasileirão). Em 2027, atraso >60 dias em parcela a credores do futebol = perda de 6 pontos (Conselho Técnico A 2027).",
+   "vigencia": "2026-2028",
+   "ondeVale": "Séries A/B",
+   "fonteUrl": "https://www.cbf.com.br/a-cbf/noticias/diretoria/a/cbf-instala-agencia-de-regulacao-e-da-inicio-a-implementacao-do-fair-play-financeiro-no-brasil",
+   "fonteNome": "CBF oficial + CBF 17/11/2026 + imprensa Conselho 18/12/2026",
+   "confianca": "alta/media-alta"
+  },
+  {
+   "tema": "fair-play-financeiro",
+   "regra": "Equilíbrio operacional: superávit ou déficit coberto por aportes de capital sem limite; em monitoramento trienal, déficit máximo maior entre R$30 milhões ou 2,5% das receitas (Série A) e R$10 milhões ou 2,5% (Série B). Vigência plena 2028 (referência 2027), 2026/2027 transição/advertência. Fora da conta: base, feminino, infraestrutura, projetos sociais, esportes olímpicos.",
+   "vigencia": "Pleno 2028",
+   "ondeVale": "Séries A e B",
+   "fonteUrl": "https://onefootball.com/en/news/cbf-apresenta-sistema-de-sustentabilidade-financeira-do-futebol-brasileiro-42008779",
+   "fonteNome": "OneFootball repercutindo apresentação CBF 26/11/2025",
+   "confianca": "media-alta"
+  },
+  {
+   "tema": "fair-play-financeiro",
+   "regra": "Custo de elenco (salários, encargos, imagem, amortizações, agentes/registro conforme regulamento) limitado a % de receitas+resultado líquido de transferências+aportes. ATENÇÃO divergência de calendário: apresentação nov/2025 dizia 80% em 2028 A/B e 70% A / 80% B em 2029; análise do Regulamento/Guia dez/2025 diz 90% em 2026, 80% em 2027 e a partir de 2028 70% A / 80% B. Usar o segundo como mais recente, mas confirmar no regulamento oficial antes de codar como definitivo.",
+   "vigencia": "Transição 2026-2029",
+   "ondeVale": "Séries A e B",
+   "fonteUrl": "https://www.bicharaemotta.com.br/cbf-institui-sistema-de-fair-play-financeiro-para-o-futebol-brasileiro/",
+   "fonteNome": "Bichara e Motta sobre Regulamento SSF publicado",
+   "confianca": "media (divergência entre apresentação e regulamento)"
+  },
+  {
+   "tema": "fair-play-financeiro",
+   "regra": "Endividamento curto prazo: dívida líquida de curto prazo <=45% das receitas relevantes no limite final. Calendários divergem: apresentação dizia 60% 2028, 50% 2029, 45% de 2030; regulamento/guia dez/2025 citado por escritório diz 70% 2026, 60% 2027, 50% 2028, 45% final em 2029.",
+   "vigencia": "Transição até 2029/2030",
+   "ondeVale": "Séries A e B",
+   "fonteUrl": "https://www.bicharaemotta.com.br/cbf-institui-sistema-de-fair-play-financeiro-para-o-futebol-brasileiro/",
+   "fonteNome": "Bichara e Motta / Esportelândia",
+   "confianca": "media (divergência)"
+  },
+  {
+   "tema": "formacao",
+   "regra": "Contrato de formação/bolsa aprendizagem: atleta não profissional em formação maior de 14 e menor de 20 anos pode receber bolsa aprendizagem por contrato formal, sem vínculo empregatício (LGE art.99 §3º). Menor de 14 pode se desligar a qualquer tempo sem multa/indenização (art.99 §16).",
+   "vigencia": "Lei 14.597/2023, desde 14/06/2023",
+   "ondeVale": "Brasil",
+   "fonteUrl": "https://www.andd.com.br/artigos-academicos/transferencia-de-atletas-menores-de-idade-em-ambito-nacional-e-internacional-no-futebol",
+   "fonteNome": "ANDD citando LGE art.99",
+   "confianca": "media-alta"
+  },
+  {
+   "tema": "formacao",
+   "regra": "Primeiro contrato profissional: clube formador tem direito de assinar a partir dos 16 anos, prazo máximo 3 anos no futebol (5 em outros esportes) - LGE art.99 caput.",
+   "vigencia": "Desde 2023",
+   "ondeVale": "Brasil",
+   "fonteUrl": "https://www.leijuris.com.br/lei/lei-geral-do-esporte-lei-no-14-597-2023/lei14597-art-99-caput",
+   "fonteNome": "LeiJuris texto art.99 conferido com fonte oficial",
+   "confianca": "media-alta"
+  },
+  {
+   "tema": "formacao",
+   "regra": "Indenização de formação nacional: se atleta em formação se recusa a assinar 1º profissional com formador certificado (CCF) ou formador não exerce preferência na renovação do 1º contrato, indenização limitada a 200x os gastos comprovados de formação especificados no contrato, paga por outra organização em até 15 dias da nova vinculação, sob pena de não registro. CCF é exigido para indenização, não para solidariedade.",
+   "vigencia": "Desde 2023 (LGE art.99 §5º)",
+   "ondeVale": "Transferências/vínculos nacionais",
+   "fonteUrl": "https://leiemcampo.com.br/mecanismo-de-solidariedade-e-indenizacao-por-formacao/",
+   "fonteNome": "Lei em Campo",
+   "confianca": "media-alta"
+  },
+  {
+   "tema": "formacao/solidariedade",
+   "regra": "Mecanismo de solidariedade NACIONAL: até 6% do valor pago em transferência nacional definitiva ou temporária de profissional, distribuído aos formadores: 0,5%/ano dos 12 aos 13; 1%/ano dos 14 aos 17 inclusive; 0,5%/ano dos 18 aos 19 inclusive (máx. 6%). Comprador retém 6% do valor devido ao cedente e distribui; se saída unilateral pagando cláusula indenizatória, quem recebeu a cláusula distribui 6% dela. LGE art.102 (antes Lei Pelé era 5%).",
+   "vigencia": "Desde 2023",
+   "ondeVale": "Transferências nacionais",
+   "fonteUrl": "https://leiemcampo.com.br/aspectos-do-mecanismo-de-solidariedade-pela-otica-da-fifa-e-da-lei-geral-do-esporte/",
+   "fonteNome": "Lei em Campo citando LGE art.102",
+   "confianca": "alta quanto ao texto legal citado"
+  },
+  {
+   "tema": "formacao/solidariedade",
+   "regra": "Mecanismo FIFA internacional: 5% da compensação de transferência com pagamento (definitiva ou empréstimo) retidos e divididos entre formadores dos anos civis 12-23: 0,25% da transferência/ano aos 12-15 e 0,5%/ano aos 16-23. Training compensation FIFA: devida no 1º registro profissional e em transferências internacionais até fim do ano dos 23, cobre formação 12-21, cálculo = custo anual da categoria do NOVO clube x tempo (12-15 sempre categoria IV); CONMEBOL 2026: Cat I US$50k, II US$30k, III US$10k, IV US$2k/ano.",
+   "vigencia": "RSTP FIFA vigente",
+   "ondeVale": "Transferências internacionais",
+   "fonteUrl": "https://ath.bio/pt/blog/mecanismo-de-solidariedade-fifa",
+   "fonteNome": "ath.bio baseado no FIFA Regulatory Help Centre/RSTP arts.20-21",
+   "confianca": "media-alta"
+  },
+  {
+   "tema": "contrato/multa",
+   "regra": "Contrato especial de trabalho esportivo: escrito, 3 meses a 5 anos (LGE art.86). Cláusula indenizatória esportiva (a 'multa' paga ao clube se atleta sai durante contrato ou volta a jogar por outro em até 30 meses): livremente pactuada, teto nacional de 2.000x salário médio contratual; internacional sem limite legal. Atleta e novo clube solidários.",
+   "vigencia": "Desde 2023",
+   "ondeVale": "Brasil; teto só nacional",
+   "fonteUrl": "https://www.ffmadvogados.com.br/clausula-compensatoria-desportiva/",
+   "fonteNome": "FFM Advogados citando LGE art.86",
+   "confianca": "media-alta"
+  },
+  {
+   "tema": "contrato/multa",
+   "regra": "Cláusula compensatória esportiva (clube paga ao atleta em dispensa imotivada, atraso salarial/imagem ou rescisão indireta): pactuada entre mínimo = total de salários até fim do contrato e máximo = 400x salário mensal na rescisão (LGE art.86 §3º). Atraso salarial/imagem >=2 meses permite rescisão indireta e atleta livre (art.90 §1º).",
+   "vigencia": "Desde 2023",
+   "ondeVale": "Brasil",
+   "fonteUrl": "https://www.rafaelperon.adv.br/publicacoes/contrato-de-atleta-profissional",
+   "fonteNome": "R.C. Peron citando LGE arts.86/90",
+   "confianca": "media-alta"
+  }
+ ],
+ "regrasInternacionais": [
+  {
+   "confianca": "alta",
+   "fonteNome": "FIFA Regulatory Help Centre (FIFA TMS) - Loans: scope",
+   "fonteUrl": "https://support.fifatms.com/en/support/solutions/articles/7000026928-loans-scope",
+   "ondeVale": "Mundial (empréstimos internacionais; disposições vinculantes em nível nacional via associações-membro, RSTP art. 10)",
+   "regra": "Máximo de 6 profissionais emprestados PARA FORA e 6 emprestados PARA DENTRO ao mesmo tempo durante a temporada (contagem separada masculino/feminino: 6+6). Transição: 8/8 de 1 jul 2022 a 30 jun 2023; 7/7 de 1 jul 2023 a 30 jun 2024; 6/6 a partir de 1 jul 2024 (número final vigente).",
+   "tema": "emprestimos-fifa-limite-geral",
+   "vigencia": "desde 2022-07-01; limite final 6/6 desde 2024-07-01"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "FIFA Regulatory Help Centre (FIFA TMS) - Loans: scope",
+   "fonteUrl": "https://support.fifatms.com/en/support/solutions/articles/7000026928-loans-scope",
+   "ondeVale": "Mundial (RSTP art. 10)",
+   "regra": "Entre os mesmos dois clubes: máximo de 3 profissionais emprestados em cada direção ao mesmo tempo (clube A empresta até 3 ao B e recebe até 3 do B), sem exceção por idade/formação.",
+   "tema": "emprestimos-fifa-mesmos-dois-clubes",
+   "vigencia": "desde 2022-07-01"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "FIFA Regulatory Help Centre (FIFA TMS) - Loans: scope",
+   "fonteUrl": "https://support.fifatms.com/en/support/solutions/articles/7000026928-loans-scope",
+   "ondeVale": "Mundial (RSTP art. 10 e definição 31)",
+   "regra": "Não conta para o teto geral de 6 o empréstimo que cumpre AS DUAS condições: (1) ocorre antes do fim da temporada em que o jogador completa 21 anos E (2) o jogador é 'club-trained' do clube de origem (registrado no clube por 3 temporadas inteiras ou 36 meses, contínuos ou não, entre 15 e 21 anos). A exceção NÃO vale para o teto de 3 entre os mesmos dois clubes.",
+   "tema": "emprestimos-fifa-excecao-sub21-formado-no-clube",
+   "vigencia": "desde 2022-07-01"
+  },
+  {
+   "confianca": "media",
+   "fonteNome": "HermesStats (citando RSTP FIFA edição julho/2025, art. 10) - fonte secundária",
+   "fonteUrl": "https://hermesstats.com/en/guides/football-loan-rules-option-to-buy/",
+   "ondeVale": "Mundial",
+   "regra": "Empréstimo dura no mínimo o intervalo entre dois períodos de inscrição e no máximo 1 ano; proibido subemprestar a um terceiro clube.",
+   "tema": "emprestimos-fifa-duracao",
+   "vigencia": "vigente (RSTP art. 10, edição jul/2025 citada)"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "FIFA Regulatory Help Centre (FIFA TMS) - Minors: scope (arts. 19/19bis RSTP)",
+   "fonteUrl": "https://support.fifatms.com/en/support/solutions/articles/7000031025-minors-scope",
+   "ondeVale": "Mundial",
+   "regra": "Transferência internacional só é permitida se o jogador tiver mais de 18 anos. Aplica-se também à primeira inscrição de menor estrangeiro que não seja nacional do país e não tenha vivido continuamente os últimos 5 anos nele. A partir dos 10 anos, transferência internacional/primeira inscrição de menor exige aprovação da Players' Status Chamber do Football Tribunal da FIFA.",
+   "tema": "menores-fifa-art19-regra-geral",
+   "vigencia": "vigente (RSTP art. 19); sem mudança de idade mínima encontrada"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "FIFA Regulatory Help Centre (FIFA TMS) - Minors: scope",
+   "fonteUrl": "https://support.fifatms.com/en/support/solutions/articles/7000031025-minors-scope",
+   "ondeVale": "Mundial",
+   "regra": "Cinco exceções ao limite de 18 anos: (a) pais mudam para o país do novo clube por motivo não ligado ao futebol (ou mudança humanitária acompanhado dos pais); (b) jogador entre 16 e 18 anos e transferência dentro da UE/EEE ou entre duas associações do mesmo país, com obrigações mínimas do novo clube (formação futebolística, educação acadêmica/escolar, moradia/cuidado); (c) fronteira: jogador mora a no máximo 50 km da fronteira e o clube do país vizinho também está a no máximo 50 km dela (distância casa-clube máx. 100 km, continua morando em casa, consentimento das associações); (d) humanitária/refugiado: jogador fugiu do país sem os pais e é reconhecido/temporariamente autorizado a residir e protegido no país de chegada; (e) intercâmbio estudantil temporário por motivo acadêmico, inscrição máx. 1 ano/até 18 anos, clube puramente amador.",
+   "tema": "menores-fifa-art19-excecoes",
+   "vigencia": "vigente (RSTP art. 19 par. 2)"
+  },
+  {
+   "confianca": "media",
+   "fonteNome": "Aras Partners - FIFA's New Transfer Rules 2027 (fonte secundária jurídica)",
+   "fonteUrl": "https://www.aras-partners.com/post/fifa-new-transfer-rules-1-january-2027",
+   "ondeVale": "Mundial",
+   "regra": "Nova edição do RSTP aprovada em 10 jun 2026 entra em vigor em 1 jan 2027 (pós-caso Diarra). NÃO muda a idade mínima internacional nem as exceções do art. 19 (redação igual). Mudança ligada a menores: contrato profissional de menor continua com teto geral de 3 anos, mas passa a permitir até 5 anos em condições restritas (ex.: já registrado no clube por 20 meses ou 2 períodos de competição, com aumentos salariais obrigatórios nos anos 4-5).",
+   "tema": "menores-fifa-mudanca-recente-rstp2027",
+   "vigencia": "RSTP nova edição desde 2027-01-01"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "Premier League (oficial) - Transfer Deadline Day 2025",
+   "fonteUrl": "https://www.premierleague.com/en/news/4395463/transfer-deadline-day-everything-you-need-to-know",
+   "ondeVale": "Premier League, LaLiga, Bundesliga, Serie A, Ligue 1",
+   "regra": "Padrão das 5 grandes ligas europeias (Inglaterra, Espanha, Alemanha, Itália, França): janela de verão abre em julho (Inglaterra pode abrir em meados de junho; demais 1 jul) e fecha no fim de agosto/início de setembro (ex. 2025: fecha 1 set nas cinco, horário harmonizado 19h UK, LaLiga 22h59 UK); janela de inverno em janeiro, fechando no fim de jan/início de fev (ex. 2026: 1 ou 2 jan a 2 fev). Em 2025 houve janela excepcional 1-10 jun por causa do Mundial de Clubes - não é o padrão.",
+   "tema": "janelas-europa-top5",
+   "vigencia": "padrão anual; exemplo 2025/26"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "Sindicato dos Jogadores (citando Comunicados Oficiais Liga Portugal e FPF 2026/2027)",
+   "fonteUrl": "https://sjogadores.pt/?pt=noticias_assjurid&op=OP_SHOW_DETAIL&id=14832",
+   "ondeVale": "Liga Portugal",
+   "regra": "Portugal fecha o verão mais tarde que o top-5: 1º período de 1 jul a início/meados de setembro (2026/27: 1 jul a 8 set 2026, últimos dias restritos a empréstimos de formados no clube cedente; em 2025 fechou 15 set); 2º período (inverno) do início de janeiro a 1 fev (2026/27: 4 jan a 1 fev 2027).",
+   "tema": "janelas-portugal",
+   "vigencia": "2026/27 (Comunicado Oficial nº 1 Liga Portugal/FPF)"
+  },
+  {
+   "confianca": "media",
+   "fonteNome": "FutbolHorarios - Mercado de pases del fútbol argentino (fonte secundária)",
+   "fonteUrl": "https://futbolhorarios.com/articulos/mercado-pases-futbol-argentino/",
+   "ondeVale": "Liga Profesional Argentina",
+   "regra": "Calendário invertido vs Europa: janela principal no verão argentino (dezembro/janeiro, antes do Torneo Apertura que começa fim de janeiro; fechamento do livro de pases em janeiro, com prorrogações/exceções por venda ao exterior até março) e segunda janela no meio do ano (junho/julho, antes do Clausura; ex. Clausura 2026 fechou 31 jul, com reposição por transferência ao exterior até 2 set). Datas exatas de 2027 ainda não oficiais na data da pesquisa.",
+   "tema": "janelas-argentina",
+   "vigencia": "padrão anual; exemplo 2026"
+  },
+  {
+   "confianca": "media",
+   "fonteNome": "Sports Illustrated (citando Regulamento de Competencia Liga MX 2026-2027)",
+   "fonteUrl": "https://www.si.com/es-us/cuando-comienza-el-mercado-de-fichajes-de-la-liga-mx-rumbo-al-clausura-2027",
+   "ondeVale": "Liga MX",
+   "regra": "Liga MX tem dois registros por ano alinhados aos torneios semestrais: Apertura - abre no início de julho e fecha em setembro já com o torneio em andamento (2026: 2 jul a 11 set, ampliado pelo Mundial 2026); Clausura - abre 1 jan e fecha no início de fevereiro (2027: 1 jan a 9 fev 2027, art. 11 Apêndice I do Regulamento 2026-2027).",
+   "tema": "janelas-mexico",
+   "vigencia": "2026/27"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "MLS (oficial) - 2025 Roster Rules / Transfer Windows",
+   "fonteUrl": "https://www.mlssoccer.com/news/mls-announces-2025-roster-rules-changes-to-increase-roster-construction-flexibility",
+   "ondeVale": "MLS (EUA/Canadá)",
+   "regra": "MLS (temporada fev-out/nov): Primary Transfer Window do fim de janeiro a abril (2025: 31 jan a 23 abr) e Secondary Transfer Window no verão do hemisfério norte (2025: 24 jul a 21 ago, deslocada para alinhar com o mercado global).",
+   "tema": "janelas-mls",
+   "vigencia": "2025 (datas oficiais anunciadas 14 jan 2025)"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "Wikipedia - Homegrown Player Rule (England) (fonte secundária; regra homegrown é da Premier League/FA)",
+   "fonteUrl": "https://en.wikipedia.org/wiki/Homegrown_Player_Rule_(England)",
+   "ondeVale": "Premier League (Inglaterra)",
+   "regra": "Sem teto direto de estrangeiros/não-UE. Elenco de 25 com no máximo 17 'non-homegrown' (logo pelo menos 8 homegrown se o elenco estiver cheio); homegrown = registrado em clube da FA/FAW por 3 temporadas ou 36 meses antes dos 21 anos, qualquer nacionalidade; sub-21 não precisa ser registrado (ilimitados). Pós-Brexit, todo estrangeiro precisa de Governing Body Endorsement (GBE) por pontos (15 pontos para aprovação automática: seleção, força da liga/clube de origem, minutos, competições continentais); desde o verão de 2023, clubes Premier/Championship podem contratar até 4 jogadores por temporada que não atingem o GBE (vagas ESC). Estrangeiro só pode ser contratado a partir dos 18 anos.",
+   "tema": "estrangeiros-inglaterra",
+   "vigencia": "vigente; ESC desde 2023/24"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "Cholismo Lab (citando art. 22 das normas RFEF 2026/27) - fonte secundária",
+   "fonteUrl": "https://cholismo-lab.com/es/columns/laliga-non-eu-player-rules",
+   "ondeVale": "LaLiga (Espanha)",
+   "regra": "LaLiga Primera: máximo de 3 extracomunitários (estrangeiros não-UE/não-equiparados) inscritos no elenco de 25, e os 3 podem jogar juntos; Segunda División: máximo de 2. Cidadãos UE/EEE/Suíça e jogadores com tratamento equiparado por acordos (ex.: países ACP pelo Acordo de Samoa/Cotonou) não ocupam vaga; britânicos contam como extracomunitários pós-Brexit. Sem mínimo obrigatório de espanhóis.",
+   "tema": "estrangeiros-espanha",
+   "vigencia": "2026/27 (art. 22 Normas RFEF)"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "LiveScore/GOAL (citando FIGC Comunicado Oficial 240/A 2026) - fonte secundária",
+   "fonteUrl": "https://www.livescore.com/en/news/football/serie-a/serie-a-and-the-january-transfer-window-how-many-non-eu-slots-does-each-club-have-goal/",
+   "ondeVale": "Serie A (Itália)",
+   "regra": "Serie A não limita o total de estrangeiros no elenco, limita REGISTROS NOVOS de não-UE vindos de fora da Itália por temporada: em geral 2 por temporada (3 se o clube começar a temporada sem nenhum não-UE); com mais de 2 não-UE já no elenco, um dos dois novos precisa ter convocações recentes pela seleção (2 jogos oficiais nos últimos 12 meses ou 5 na carreira). Não-UE já em clube italiano não consome vaga nova. Desde 2024/25 não é mais exigido que um dos dois seja reposição de um não-UE que saiu. Suíços equiparados a UE; 1 britânico e 1 albanês por clube podem ser registrados fora do teto não-UE.",
+   "tema": "estrangeiros-italia",
+   "vigencia": "desde 2024/25 (comunicado FIGC anual; ex. 240/A de 27 mai 2026 para 2026/27)"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "Cholismo Lab - Foreign Player Rules in Europe's Big Five Leagues Compared (regras checadas jul/2026)",
+   "fonteUrl": "https://cholismo-lab.com/en/columns/laliga-non-eu-quota",
+   "ondeVale": "Bundesliga e 2. Bundesliga (Alemanha)",
+   "regra": "Bundesliga: SEM teto direto de não-UE. Em vez disso, cotas positivas: pelo menos 12 jogadores com cidadania alemã sob contrato/na lista de elegíveis e pelo menos 8 formados localmente (3 temporadas/36 meses entre 15-21 em clubes da federação alemã, qualquer nacionalidade), sendo pelo menos 4 formados no próprio clube. Não-UE depende de permissão de trabalho (piso salarial + confirmação DFB).",
+   "tema": "estrangeiros-alemanha",
+   "vigencia": "vigente (regras de licenciamento DFL)"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "Cholismo Lab - Foreign Player Rules in Europe's Big Five Leagues Compared (regras checadas jul/2026)",
+   "fonteUrl": "https://cholismo-lab.com/en/columns/laliga-non-eu-quota",
+   "ondeVale": "Ligue 1 (França)",
+   "regra": "Ligue 1: em princípio máximo de 4 jogadores sem nacionalidade UE/EEE ou de país com acordo de não-discriminação (ex.: países ACP/Cotonou ficam fora da conta se cumpridas as condições). Jogadores UE/EEE ilimitados (Bosman).",
+   "tema": "estrangeiros-franca",
+   "vigencia": "vigente"
+  },
+  {
+   "confianca": "media",
+   "fonteNome": "Pannavia (leitura do Regulamento Liga Portugal 2026/27) - fonte secundária",
+   "fonteUrl": "https://pannavia.com/en/pathways/work-permits-germany-netherlands-portugal-belgium/",
+   "ondeVale": "Liga Portugal",
+   "regra": "Liga Portugal: SEM limite de não-UE (nem inscrição, nem súmula). Exige formados localmente: mínimo de 10 se o clube tem equipa B, 8 se não tem (3 temporadas/36 meses registrados em clubes da FPF entre 15-21, qualquer nacionalidade). Barreira restante para não-UE é imigração comum.",
+   "tema": "estrangeiros-portugal",
+   "vigencia": "2026/27 (Regulamento das Competições Liga Portugal)"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "VAVEL Argentina (citando regulamento AFA/FAA) - fonte secundária",
+   "fonteUrl": "https://www.vavel.com/ar/futbol-argentino/2026/11/28/1279861-cupo-de-extranjeros-futbol-argentino-cuantos-firman-planilla-cancha.html",
+   "ondeVale": "Liga Profesional Argentina (competições domésticas)",
+   "regra": "Argentina Primera: máximo de 6 estrangeiros com contrato profissional registrados no plantel, mas só 5 podem assinar a súmula de cada jogo oficial (os 5 podem jogar juntos). Se tiver 6, pelo menos 2 devem ter 10+ jogos pela seleção principal do seu país. Estrangeiro formado nas inferiores do mesmo clube por 30+ meses ininterruptos é assimilado a local (não ocupa vaga naquele clube); naturalizados não ocupam vaga. Em competições CONMEBOL não há limite de nacionalidade.",
+   "tema": "estrangeiros-argentina",
+   "vigencia": "vigente (reforma dez/2017; CCT AFA-FAA art. 31)"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "FutbolHorarios (citando Regulamento de Competencia Liga MX) - fonte secundária",
+   "fonteUrl": "https://futbolhorarios.com/articulos/cupo-extranjeros-liga-mx-nfm/",
+   "ondeVale": "Liga MX",
+   "regra": "Liga MX conta por formação, não passaporte: máximo de 9 jogadores Não Formados no México (NFM) registrados no plantel de Primera e máximo de 7 NFM em campo ao mesmo tempo (sempre pelo menos 4 Formados no México no onze). Mais 2 NFM na filial Sub-21 sem Carnet Único. Esquema 9/7 mantido desde 2024-25 (liga decidiu não cortar para 8/6).",
+   "tema": "estrangeiros-mexico",
+   "vigencia": "2026/27 (Regulamento de Competencia, Apêndice I art. 8; art. 47)"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "MLS (oficial) - Roster Rules and Regulations 2025",
+   "fonteUrl": "https://www.mlssoccer.com/league-reports/roster-rules/",
+   "ondeVale": "MLS",
+   "regra": "MLS: 241 vagas internacionais (International Roster Slots) divididas entre 30 clubes em 2025, ou seja base de 8 por clube; vagas são negociáveis entre clubes (um clube pode ter mais ou menos de 8, sem teto por clube após trocas). Cidadãos/residentes permanentes (green card)/refugiados contam como domésticos. Designated Players: até 3 por clube conforme modelo de elenco (3 DP + 3 U22, ou 2 DP + 4 U22 + GAM extra), salário acima do teto pago pelo clube.",
+   "tema": "estrangeiros-mls",
+   "vigencia": "2025 (Roster Rules oficiais)"
+  },
+  {
+   "confianca": "media-alta",
+   "fonteNome": "Insider Sport (decisão SAFF, dez/2026) - fonte secundária",
+   "fonteUrl": "https://insidersport.com/2026/12/09/saudi-pro-league-16-foreign-players/",
+   "ondeVale": "Saudi Pro League",
+   "regra": "Saudi Pro League: máximo de 10 estrangeiros registrados (8 sem restrição de idade + 2 sub-21), máximo de 8 estrangeiros na súmula de jogo da liga, mais 1 profissional nascido na Arábia Saudita fora da conta. AUMENTO aprovado: a partir de 2028/29 o limite sobe para 16 estrangeiros registrados (decisão SAFF anunciada dez/2026; 2027/28 mantém 10). Ou seja, na Arábia a tendência é de AUMENTO, não redução.",
+   "tema": "estrangeiros-arabia-saudita",
+   "vigencia": "10 desde 2024/25; 16 a partir de 2028/29"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "CBF (oficial) - CBF e clubes aprovam redução do número de jogadores estrangeiros",
+   "fonteUrl": "https://www.cbf.com.br/a-cbf/noticias/por-dentro-cbf-noticias/a/cbf-e-clubes-aprovam-reducao-do-numero-de-jogadores-estrangeiros-e-novos-horarios-de-transmissao-no-futebol-brasileiro",
+   "ondeVale": "Brasileirão Séries A e B (competições nacionais CBF)",
+   "regra": "A redução gradual de estrangeiros que o usuário mencionou existe e é do BRASIL (não de liga europeia): CBF e clubes das Séries A e B aprovaram em 21 set 2026 reduzir o limite de estrangeiros RELACIONADOS POR PARTIDA (súmula, não tamanho do elenco) de 9 em 2026 para 8 em 2027, 7 em 2028, 6 em 2029 e 5 em 2030, voltando ao patamar de 2014-2022. Histórico: 3 em 2013, 5 em 2014-2022, 7 em 2023, 9 em 2024-2026. Junto, lista de 50 inscritos dividida em Lista A/B (sub-23) gradualmente até 25/25 em 2030.",
+   "tema": "estrangeiros-reducao-brasil",
+   "vigencia": "aprovado 2026-09-21; vigência 2027-2030"
+  },
+  {
+   "confianca": "media",
+   "fonteNome": "Asean Observer/BERNAMA - MFL Malaysia (exemplo de redução fora das grandes ligas)",
+   "fonteUrl": "https://aseanobserver.com/only-six-foreigners-allowed-in-matchday-line-up-under-new-mfl-rule-2/",
+   "ondeVale": "Ligas pesquisadas",
+   "regra": "Nas grandes ligas internacionais pesquisadas (Inglaterra, Espanha, Itália, Alemanha, França, Portugal, Argentina, México, MLS, Arábia Saudita) NÃO foi encontrada regra nova reduzindo estrangeiros: Espanha mantém 3, Itália flexibilizou (fim da exigência de reposição em 2024/25), Inglaterra flexibilizou via vagas ESC em 2023, México manteve 9/7, Arábia vai AUMENTAR para 16 em 2028/29. Reduções recentes fora do eixo principal: Malásia cortou estrangeiros em campo de 7 para 6 em 2025/26 (registro continua 15). Peru citado em rede social apertando de 7 para 6/5 a partir de 2027 - NÃO confirmado em fonte oficial nesta pesquisa, não usar sem verificar.",
+   "tema": "estrangeiros-reducao-outras-ligas",
+   "vigencia": "checagem em 2026-12-26"
+  },
+  {
+   "confianca": "alta",
+   "fonteNome": "UEFA.com (oficial) - Explainer: UEFA's new Financial Sustainability regulations",
+   "fonteUrl": "https://www.uefa.com/news-media/news/0274-14da0ce4535d-fa5b130ae9b6-1000/",
+   "ondeVale": "Clubes em competições UEFA (Champions/Europa/Conference)",
+   "regra": "CONFIRMADO: UEFA Club Licensing and Financial Sustainability Regulations (substituíram o FFP em jun/2022) têm regra de custo de elenco (squad cost rule): salários de jogadores e treinador principal + amortização de transferências + taxas de agentes limitados a 70% da receita do clube. Transição: 90% em 2023/24, 80% em 2024/25, 70% a partir de 2025/26. Três pilares: sem dívidas vencidas (solvência), football earnings rule (estabilidade) e squad cost rule (controle de custo). Sanções progressivas conforme gravidade/reincidência em 4 anos.",
+   "tema": "fair-play-uefa-custo-elenco-70",
+   "vigencia": "regulamento desde jun/2022; 70% pleno desde 2025/26"
+  }
+ ],
+ "lacunas": [
+  "REC 2027 de Série B/C/D e Copa do Brasil não abertos: confirmar se redução de estrangeiros e listas A/B valem igual fora da Série A.",
+  "Regulamento SSF completo não aberto: calendários de custo de elenco/endividamento divergem entre apresentação nov/2025 e guia/regulamento dez/2025.",
+  "Texto Planalto da LGE não retornou direto na busca; artigos citados via fontes jurídicas que reproduzem o texto.",
+  "Janela doméstica 2027 (pós-estadual) não confirmada nas fontes abertas - só as duas janelas internacionais oficiais.",
+  "Inscrição Copa do Brasil (teto de inscritos) não confirmada; só limite de 9 estrangeiros em súmula via fonte secundária."
+ ],
+ "aliasClubes": {
+  "Barcelona de Ilhéus": "Feira Forte Club",
+  "Feira FC": "Feira Forte Club",
+  "nota": "Barcelona de Ilhéus e Feira FC/Feira Forte Club são o mesmo clube (união/SAF, mesmo CNPJ; vaga do Baianão 2027 veio do Barcelona de Ilhéus; base disputou 2026 como Barcelona de Ilhéus). Nome antigo só como histórico/alias."
+ }
+}
