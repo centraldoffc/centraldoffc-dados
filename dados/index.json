@@ -11,6 +11,13 @@
    "url": "https://centraldoffc.vercel.app/dados/base-clubes.json"
   },
   {
+   "arquivo": "base-competicoes.json",
+   "descricao": "Competições de base reais (Brasil nacional/estadual 27 UFs + exterior) com regulamento completo/parcial e fonte por competição; participantes confirmados onde pesquisados",
+   "registros": 185,
+   "bytes": 298766,
+   "url": "https://centraldoffc.vercel.app/dados/base-competicoes.json"
+  },
+  {
    "arquivo": "base-feira.json",
    "registros": 22,
    "bytes": 3852,
