@@ -1952,10 +1952,6 @@
      "face": "material"
     },
     {
-     "clube": "Bragantino",
-     "face": "ombro"
-    },
-    {
      "clube": "Bristol Rovers",
      "face": "material"
     },
@@ -6597,10 +6593,6 @@
    "clubes": [
     {
      "clube": "Bragantino",
-     "face": "costas"
-    },
-    {
-     "clube": "Bragantino",
      "face": "master"
     },
     {
@@ -6622,10 +6614,6 @@
     {
      "clube": "Red Bull New York",
      "face": "master"
-    },
-    {
-     "clube": "Red Bull Salzburg",
-     "face": "costas"
     },
     {
      "clube": "Red Bull Salzburg",
@@ -7155,10 +7143,6 @@
     {
      "clube": "Club Atlético Belgrano",
      "face": "master"
-    },
-    {
-     "clube": "Club Atlético Tigre",
-     "face": "costas"
     },
     {
      "clube": "Club Atlético Tigre",
@@ -7857,10 +7841,6 @@
     {
      "clube": "FC Nordsjælland",
      "face": "costas"
-    },
-    {
-     "clube": "FC Nordsjælland",
-     "face": "manga"
     },
     {
      "clube": "Vejle Boldklub",
@@ -8624,10 +8604,6 @@
      "face": "master"
     },
     {
-     "clube": "FC Copenhagen",
-     "face": "shorts"
-    },
-    {
      "clube": "Middlesbrough FC",
      "face": "master"
     },
@@ -8897,15 +8873,7 @@
     },
     {
      "clube": "Grêmio",
-     "face": "costas"
-    },
-    {
-     "clube": "Grêmio",
      "face": "master"
-    },
-    {
-     "clube": "Internacional",
-     "face": "costas"
     },
     {
      "clube": "Internacional",
@@ -9911,11 +9879,6 @@
      "clube": "Náutico",
      "face": "apoiador",
      "fonte": "https://www.instagram.com/p/DhD2oJAoJ4G/"
-    },
-    {
-     "clube": "Chapecoense",
-     "face": "apoiador",
-     "fonte": "https://www.sicoob.com.br/web/sicoob/noticias/-/asset_publisher/xAioIawpOI5S/content/id/322906091"
     }
    ],
    "fontes": [
@@ -10048,20 +10011,12 @@
      "face": "manga"
     },
     {
-     "clube": "América-MG",
-     "face": "treino"
-    },
-    {
      "clube": "Cruzeiro",
      "face": "costas_inferior"
     },
     {
      "clube": "Vitória",
      "face": "costas_inferior"
-    },
-    {
-     "clube": "Vitória",
-     "face": "shorts"
     }
    ],
    "fontes": [
@@ -10850,11 +10805,6 @@
      "clube": "Sergipe",
      "face": "master",
      "fonte": "https://www.instagram.com/p/DTVaxiCDYl3/"
-    },
-    {
-     "clube": "Confiança",
-     "face": "apoiador",
-     "fonte": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Confian%C3%A7a"
     }
    ],
    "fontes": [
@@ -12425,10 +12375,6 @@
     {
      "clube": "Grêmio",
      "face": "manga"
-    },
-    {
-     "clube": "Grêmio",
-     "face": "ombro"
     },
     {
      "clube": "Brusque",
@@ -19544,11 +19490,6 @@
     {
      "clube": "Chapecoense",
      "face": "master"
-    },
-    {
-     "clube": "Chapecoense",
-     "face": "apoiador",
-     "fonte": "https://chapecoense.com/2026/02/03/chapecoense-e-aurora-renovam-parceria-em-solenidade-na-arena-conda/"
     }
    ],
    "fontes": [
@@ -23983,10 +23924,6 @@
     {
      "clube": "FC Copenhagen",
      "face": "costas"
-    },
-    {
-     "clube": "FC Copenhagen",
-     "face": "manga"
     }
    ],
    "fontes": [
@@ -24755,10 +24692,6 @@
    "nome": "CESC",
    "logo": null,
    "clubes": [
-    {
-     "clube": "Mohun Bagan Super Giant",
-     "face": "manga"
-    },
     {
      "clube": "Mohun Bagan Super Giant",
      "face": "master"
@@ -28154,10 +28087,6 @@
     {
      "clube": "Caykur Rizespor",
      "face": "manga"
-    },
-    {
-     "clube": "Caykur Rizespor",
-     "face": "shorts"
     }
    ],
    "fontes": [
@@ -32353,10 +32282,6 @@
     {
      "clube": "Flamengo",
      "face": "shorts"
-    },
-    {
-     "clube": "Flamengo",
-     "face": "treino"
     }
    ],
    "fontes": [
@@ -34245,11 +34170,6 @@
     {
      "clube": "Mirassol",
      "face": "master"
-    },
-    {
-     "clube": "Mirassol",
-     "face": "apoiador",
-     "fonte": "https://maquinadoesporte.com.br/futebol/lfu-garante-maioria-no-brasileirao-2025-com-acessos-de-sport-mirassol-e-ceara/"
     }
    ],
    "fontes": [
@@ -35362,11 +35282,6 @@
     {
      "clube": "Criciúma",
      "face": "master"
-    },
-    {
-     "clube": "Criciúma",
-     "face": "apoiador",
-     "fonte": "https://www.hipperfreios.com.br/pt-br/noticia/hipper-freios-e-nova-patrocinadora-master-criciuma-esporte-clube-457"
     }
    ],
    "fontes": [
@@ -35755,10 +35670,6 @@
     {
      "clube": "Cruzeiro",
      "face": "numero"
-    },
-    {
-     "clube": "Cruzeiro",
-     "face": "treino"
     }
    ],
    "fontes": [
@@ -44985,11 +44896,6 @@
     {
      "clube": "Sport",
      "face": "master"
-    },
-    {
-     "clube": "Sport",
-     "face": "apoiador",
-     "fonte": "https://sportrecife.com.br/o-clube/sport-amplia-parceria-com-a-moura-dubeux-que-assume-o-patrocinio-master/"
     }
    ],
    "fontes": [
@@ -49555,10 +49461,6 @@
     {
      "clube": "Palmeiras",
      "face": "master"
-    },
-    {
-     "clube": "Palmeiras",
-     "face": "treino"
     }
    ],
    "fontes": [
@@ -55418,10 +55320,6 @@
     {
      "clube": "Sporting Gijón",
      "face": "master"
-    },
-    {
-     "clube": "Sporting Gijón",
-     "face": "material"
     }
    ],
    "fontes": [
@@ -56385,15 +56283,7 @@
    "clubes": [
     {
      "clube": "Club Deportivo Riestra",
-     "face": "costas"
-    },
-    {
-     "clube": "Club Deportivo Riestra",
      "face": "master"
-    },
-    {
-     "clube": "Club Deportivo Riestra",
-     "face": "shorts"
     }
    ],
    "fontes": [
@@ -61558,11 +61448,6 @@
     {
      "clube": "AD Bahia de Feira",
      "face": "master"
-    },
-    {
-     "clube": "AD Bahia de Feira",
-     "face": "apoiador",
-     "fonte": "https://www.uniaomedica.com.br/noticia/uniao-medica-parabeniza-bahia-de-feira-pela-conquista-da-serie-b-do-campeonato-baiano/"
     }
    ],
    "fontes": [
@@ -62281,10 +62166,6 @@
     {
      "clube": "Blackburn Rovers",
      "face": "manga"
-    },
-    {
-     "clube": "Blackburn Rovers",
-     "face": "shorts"
     }
    ],
    "fontes": [
@@ -66134,10 +66015,6 @@
    "nome": "Açaí NoKilo",
    "logo": null,
    "clubes": [
-    {
-     "clube": "Feira Forte Club",
-     "face": "apoiador"
-    },
     {
      "clube": "Feira Forte Club",
      "face": "master",
