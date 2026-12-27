@@ -210,7 +210,7 @@
     "Redenção",
     "Fluminense de Feira",
     "Estrela de Março",
-    "Barcelona de Ilhéus",
+    "Feira Forte Club",
     "Catuense",
     "Conquista",
     "Grapiúna",
@@ -248,7 +248,7 @@
     "Leônico",
     "Galícia",
     "Bahia",
-    "Barcelona de Ilhéus",
+    "Feira Forte Club",
     "Grapiúna",
     "Jequié"
    ],
@@ -23287,7 +23287,9 @@
      "categoria": "Sub-20",
      "idadeMaxima": 20,
      "status": "elenco_pesquisado",
-     "competicoesConfirmadas": [],
+     "competicoesConfirmadas": [
+      "Campeonato Baiano Sub-20 2026"
+     ],
      "totalJogadoresReais": 22,
      "jogadores": [
       {
@@ -23408,7 +23410,9 @@
      "categoria": "Sub-17",
      "idadeMaxima": 17,
      "status": "estrutura_modelo_sem_elenco_publico",
-     "competicoesConfirmadas": [],
+     "competicoesConfirmadas": [
+      "Campeonato Baiano Sub-17 2026"
+     ],
      "totalJogadoresReais": 0,
      "jogadores": []
     }
@@ -123289,70 +123293,6 @@
    "cidade": "Feira de Santana",
    "divisao": "Estadual",
    "nivel": 2,
-   "porte": "pequeno",
-   "porteFonte": "nivel interno de clubes.json (estimativa do jogo); EXT sem nivel = grande",
-   "categorias": [
-    {
-     "categoria": "Sub-20",
-     "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
-     "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
-    },
-    {
-     "categoria": "Sub-17",
-     "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
-     "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
-    }
-   ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
-  },
-  {
-   "clube": "Barcelona de Ilhéus",
-   "pais": "Brasil",
-   "uf": "BA",
-   "cidade": "Ilhéus",
-   "divisao": null,
-   "nivel": null,
-   "porte": "pequeno",
-   "porteFonte": "nivel interno de clubes.json (estimativa do jogo); EXT sem nivel = grande",
-   "categorias": [
-    {
-     "categoria": "Sub-20",
-     "idadeMaxima": 20,
-     "status": "competicao_confirmada_sem_elenco_publico",
-     "competicoesConfirmadas": [
-      "Campeonato Baiano Sub-20 2026"
-     ],
-     "totalJogadoresReais": 0,
-     "jogadores": []
-    },
-    {
-     "categoria": "Sub-17",
-     "idadeMaxima": 17,
-     "status": "competicao_confirmada_sem_elenco_publico",
-     "competicoesConfirmadas": [
-      "Campeonato Baiano Sub-17 2026"
-     ],
-     "totalJogadoresReais": 0,
-     "jogadores": []
-    }
-   ],
-   "totalJovensReais": 0,
-   "statusDados": "competicao_confirmada_sem_elenco_publico"
-  },
-  {
-   "clube": "Feira FC",
-   "pais": "Brasil",
-   "uf": "BA",
-   "cidade": "Feira de Santana",
-   "divisao": null,
-   "nivel": null,
    "porte": "pequeno",
    "porteFonte": "nivel interno de clubes.json (estimativa do jogo); EXT sem nivel = grande",
    "categorias": [
