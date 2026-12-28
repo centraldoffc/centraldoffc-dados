@@ -10162,5 +10162,35 @@
   "idade": null,
   "fonteTecnico": "lista pública de técnicos da Championship (template Wikipedia, crawl 2026-12-24)",
   "conferidoEm": "2026-12-27"
+ },
+ {
+  "id": "t1004",
+  "nome": "Ronnie Gabriel",
+  "clube": "Richards Bay FC",
+  "pais": "África do Sul",
+  "ov": 60,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-28",
+  "situacaoOgol": "Richards Bay FC — conferido no ogol em 2026-12-28"
+ },
+ {
+  "id": "t1005",
+  "nome": "Fadlu Davids",
+  "clube": "Yanga",
+  "pais": "Tanzânia",
+  "ov": 60,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-28",
+  "situacaoOgol": "Yanga — conferido no ogol em 2026-12-28"
+ },
+ {
+  "id": "t1006",
+  "nome": "Steve Barker",
+  "clube": "Simba",
+  "pais": "Tanzânia",
+  "ov": 60,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-28",
+  "situacaoOgol": "Simba — conferido no ogol em 2026-12-28"
  }
 ]
