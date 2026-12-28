@@ -4,15 +4,23 @@
  "partes": [
   {
    "arquivo": "jogadores-1.json",
-   "registros": 6999
+   "registros": 4189
   },
   {
    "arquivo": "jogadores-2.json",
-   "registros": 7000
+   "registros": 4189
   },
   {
    "arquivo": "jogadores-3.json",
-   "registros": 6943
+   "registros": 4189
+  },
+  {
+   "arquivo": "jogadores-4.json",
+   "registros": 4189
+  },
+  {
+   "arquivo": "jogadores-5.json",
+   "registros": 4186
   }
  ],
  "atualizadoEm": "2026-12-28"

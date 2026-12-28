@@ -132,24 +132,6 @@
    "url": "https://centraldoffc.vercel.app/dados/fotos-2026.json"
   },
   {
-   "arquivo": "jogadores-1.json",
-   "registros": 6999,
-   "bytes": 4233066,
-   "url": "https://centraldoffc.vercel.app/dados/jogadores-1.json"
-  },
-  {
-   "arquivo": "jogadores-2.json",
-   "registros": 7000,
-   "bytes": 4046485,
-   "url": "https://centraldoffc.vercel.app/dados/jogadores-2.json"
-  },
-  {
-   "arquivo": "jogadores-3.json",
-   "registros": 6943,
-   "bytes": 4707902,
-   "url": "https://centraldoffc.vercel.app/dados/jogadores-3.json"
-  },
-  {
    "arquivo": "jogadores-mercado.json",
    "registros": 3,
    "bytes": 297,
@@ -158,7 +140,7 @@
   {
    "arquivo": "jogadores.json",
    "registros": 20942,
-   "bytes": 1136,
+   "bytes": 1264,
    "url": "https://centraldoffc.vercel.app/dados/jogadores.json"
   },
   {
@@ -288,6 +270,36 @@
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol-7.json",
    "bytes": 299997,
    "registros": 1408
+  },
+  {
+   "arquivo": "jogadores-1.json",
+   "registros": 4189,
+   "bytes": 2044593,
+   "descricao": "Parte dos jogadores (ver manifesto jogadores.json); concatenar os arrays das partes."
+  },
+  {
+   "arquivo": "jogadores-2.json",
+   "registros": 4189,
+   "bytes": 2743264,
+   "descricao": "Parte dos jogadores (ver manifesto jogadores.json); concatenar os arrays das partes."
+  },
+  {
+   "arquivo": "jogadores-3.json",
+   "registros": 4189,
+   "bytes": 2227280,
+   "descricao": "Parte dos jogadores (ver manifesto jogadores.json); concatenar os arrays das partes."
+  },
+  {
+   "arquivo": "jogadores-4.json",
+   "registros": 4189,
+   "bytes": 2643451,
+   "descricao": "Parte dos jogadores (ver manifesto jogadores.json); concatenar os arrays das partes."
+  },
+  {
+   "arquivo": "jogadores-5.json",
+   "registros": 4186,
+   "bytes": 2594203,
+   "descricao": "Parte dos jogadores (ver manifesto jogadores.json); concatenar os arrays das partes."
   }
  ]
 }
