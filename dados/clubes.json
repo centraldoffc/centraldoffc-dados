@@ -15867,7 +15867,7 @@
   "nivel": 9,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/677.png?lm=1789459206",
   "orc": 762.8,
-  "tecnico": "Gary O'Neil",
+  "tecnico": "Sone Aluko",
   "estadio": "Portman Road",
   "capacidade": 30294,
   "caixa": 114.42,
@@ -15943,7 +15943,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/641.png?lm=1789459205",
   "orc": 392.9,
   "caixa": 58.93,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Kim Hellberg"
  },
  {
   "nome": "West Ham",
@@ -15955,7 +15956,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/379.png",
   "orc": 510.2,
   "caixa": 26.2,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Scott Parker"
  },
  {
   "nome": "Wolverhampton",
@@ -15980,7 +15982,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/337.png?lm=1789459184",
   "orc": 241.5,
   "caixa": 36.23,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Chris Davies"
  },
  {
   "nome": "Bristol City",
@@ -16052,7 +16055,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/1039.png?lm=1789459228",
   "orc": 158.9,
   "caixa": 23.84,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Julien Stéphan"
  },
  {
   "nome": "Sheffield United",
@@ -16064,7 +16068,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/350.png?lm=1789459184",
   "orc": 241.0,
   "caixa": 36.15,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Chris Wilder"
  },
  {
   "nome": "Southampton FC",
@@ -16076,7 +16081,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/180.png?lm=1789459176",
   "orc": 314.8,
   "caixa": 47.22,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Tonda Eckert"
  },
  {
   "nome": "Stoke City",
@@ -16088,7 +16094,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/512.png?lm=1789459197",
   "orc": 255.2,
   "caixa": 38.28,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Mark Robins"
  },
  {
   "nome": "Watford FC",
@@ -16112,7 +16119,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/984.png?lm=1789459227",
   "orc": 195.0,
   "caixa": 29.25,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "James Morrison"
  },
  {
   "nome": "Blackburn Rovers",
@@ -16136,7 +16144,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/355.png?lm=1789459189",
   "orc": 79.5,
   "caixa": 11.92,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Steven Schumacher"
  },
  {
   "nome": "Charlton Athletic",
@@ -16148,7 +16157,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/358.png?lm=1789459189",
   "orc": 93.5,
   "caixa": 14.03,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Nathan Jones"
  },
  {
   "nome": "Leicester City",
@@ -16184,7 +16194,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/1020.png?lm=1789459228",
   "orc": 96.7,
   "caixa": 14.5,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "John Mousinho"
  },
  {
   "nome": "Preston North End",
@@ -16196,7 +16207,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/466.png?lm=1789459191",
   "orc": 109.0,
   "caixa": 16.35,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Graham Alexander"
  },
  {
   "nome": "Huddersfield Town",
@@ -22840,7 +22852,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/1112.png?lm=1789459235",
   "orc": 202.9,
   "caixa": 30.43,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Phil Parkinson"
  },
  {
   "nome": "Cardiff City",
@@ -22852,7 +22865,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/603.png?lm=1789459204",
   "orc": 89.2,
   "caixa": 13.38,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Brian Barry-Murphy"
  },
  {
   "nome": "The New Saints",

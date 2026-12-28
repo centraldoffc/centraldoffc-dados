@@ -5,9 +5,9 @@
  "arquivos": [
   {
    "arquivo": "base-clubes.json",
-   "descricao": "Base dos 2.382 clubes (grande/médio/pequeno): categorias, competições confirmadas, elencos pesquisados com fonte e jovens reais do banco; sem elenco público = estrutura modelo, sem nome inventado",
+   "descricao": "Base dos 2382 clubes: categorias, competições confirmadas, elencos pesquisados com fonte e jovens reais do banco/ogol; sem elenco público = estrutura modelo, sem nome inventado",
    "registros": 2382,
-   "bytes": 2933974,
+   "bytes": 2958755,
    "url": "https://centraldoffc.vercel.app/dados/base-clubes.json"
   },
   {
@@ -39,7 +39,7 @@
   {
    "arquivo": "clubes.json",
    "registros": 2382,
-   "bytes": 730579,
+   "bytes": 731007,
    "url": "https://centraldoffc.vercel.app/dados/clubes.json",
    "descricao": ""
   },
@@ -113,9 +113,9 @@
   },
   {
    "arquivo": "fichas-ogol.json",
-   "descricao": "Fichas ogol curadas (nome+clube+temporada): 10.691 fichas em 357 clubes (Brasil A/B/C/D, estaduais, Baianão, exterior nível>=8 parcial) + transferências dez/2026 aplicadas; sem fonte = null; atualização a cada 5 dias com detecção de transferência",
-   "registros": 10691,
-   "bytes": 3199261,
+   "descricao": "Fichas ogol curadas (nome+clube+temporada): 11842 fichas; camada Europa Top 5 2026-12-27 completou 1ª divisão Inglaterra/Itália/Espanha/Alemanha e 8 elencos da Championship; França 1ª 10/18; campo sem fonte = null",
+   "registros": 11842,
+   "bytes": 3554399,
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
@@ -145,8 +145,8 @@
   },
   {
    "arquivo": "jogadores-3.json",
-   "registros": 6699,
-   "bytes": 4183275,
+   "registros": 6939,
+   "bytes": 3977411,
    "url": "https://centraldoffc.vercel.app/dados/jogadores-3.json"
   },
   {
@@ -158,7 +158,7 @@
   {
    "arquivo": "jogadores.json",
    "registros": 4,
-   "bytes": 767,
+   "bytes": 1017,
    "url": "https://centraldoffc.vercel.app/dados/jogadores.json"
   },
   {
@@ -235,9 +235,10 @@
   },
   {
    "arquivo": "tecnicos.json",
-   "registros": 971,
-   "bytes": 229807,
-   "url": "https://centraldoffc.vercel.app/dados/tecnicos.json"
+   "registros": 986,
+   "bytes": 234340,
+   "url": "https://centraldoffc.vercel.app/dados/tecnicos.json",
+   "descricao": "Técnicos (986); camada Europa Top 5 2026-12-27: técnicos da Championship/Ipswich conferidos e registrados com fonte (ogol só onde marcado ogolAtualizadoEm)"
   },
   {
    "arquivo": "transferencias.json",
