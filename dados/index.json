@@ -1,13 +1,13 @@
 {
  "nome": "Central do FFC — Banco de Dados",
- "atualizadoEm": "2026-12-26",
+ "atualizadoEm": "2026-12-27",
  "descricao": "Dados puros (JSON) de jogadores, clubes, técnicos, ligas, elencos, fichas, transferências, estatísticas, jogos, tabelas, patrocínios, regulamentos e finanças usados no Reconstruindo, no Copero BR, no Scores e no Manager Central.",
  "arquivos": [
   {
    "arquivo": "base-clubes.json",
    "descricao": "Base dos 2.382 clubes (grande/médio/pequeno): categorias, competições confirmadas, elencos pesquisados com fonte e jovens reais do banco; sem elenco público = estrutura modelo, sem nome inventado",
    "registros": 2382,
-   "bytes": 2933982,
+   "bytes": 2933974,
    "url": "https://centraldoffc.vercel.app/dados/base-clubes.json"
   },
   {
@@ -39,7 +39,7 @@
   {
    "arquivo": "clubes.json",
    "registros": 2382,
-   "bytes": 730519,
+   "bytes": 730579,
    "url": "https://centraldoffc.vercel.app/dados/clubes.json",
    "descricao": ""
   },
@@ -115,7 +115,7 @@
    "arquivo": "fichas-ogol.json",
    "descricao": "Fichas ogol curadas (nome+clube+temporada): 10.691 fichas em 357 clubes (Brasil A/B/C/D, estaduais, Baianão, exterior nível>=8 parcial) + transferências dez/2026 aplicadas; sem fonte = null; atualização a cada 5 dias com detecção de transferência",
    "registros": 10691,
-   "bytes": 3196388,
+   "bytes": 3199261,
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
@@ -134,7 +134,7 @@
   {
    "arquivo": "jogadores-1.json",
    "registros": 6999,
-   "bytes": 3875867,
+   "bytes": 4233066,
    "url": "https://centraldoffc.vercel.app/dados/jogadores-1.json"
   },
   {
@@ -185,7 +185,7 @@
    "arquivo": "patrocinadores.json",
    "descricao": "Perfil de todos os patrocinadores reais: logo (só com fonte), setor, clubes que patrocina com face e fontes",
    "registros": 2745,
-   "bytes": 1488817,
+   "bytes": 1486032,
    "url": "https://centraldoffc.vercel.app/dados/patrocinadores.json"
   },
   {
@@ -235,8 +235,8 @@
   },
   {
    "arquivo": "tecnicos.json",
-   "registros": 982,
-   "bytes": 218751,
+   "registros": 971,
+   "bytes": 229807,
    "url": "https://centraldoffc.vercel.app/dados/tecnicos.json"
   },
   {

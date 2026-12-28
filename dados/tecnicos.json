@@ -8,7 +8,9 @@
   "ov": 66,
   "valorEUR": 0,
   "idade": 60,
-  "notaClube": "ex-Barcelona de Ilhéus (mesmo clube)"
+  "notaClube": "ex-Barcelona de Ilhéus (mesmo clube)",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Feira Forte Club — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t1",
@@ -18,7 +20,9 @@
   "idade": 53,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/50290-1499162635.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Bahia — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t2",
@@ -28,7 +32,11 @@
   "idade": 42,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/83174-1705675705.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Rafael dos Santos Lacerda",
+  "dataNascimento": "1984-06-12",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Vitória — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t3",
@@ -38,7 +46,9 @@
   "idade": 45,
   "foto": "https://www.ogol.com.br/img/treinadores/321/1540321_med__20260825101939_edu_silva.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Fluminense de Feira — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t4",
@@ -47,7 +57,9 @@
   "pais": "Brasil",
   "foto": "https://futebolbaiano.com.br/wp-content/uploads/2026/02/Edson-Fabiano.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Galícia — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t5",
@@ -56,7 +68,9 @@
   "pais": "Brasil",
   "foto": "https://www.ogol.com.br/img/treinadores/562/1450562_med__20260304115225_rodrigo_ribeiro.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Jacuipense — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t6",
@@ -66,7 +80,9 @@
   "idade": 54,
   "foto": "https://images.futebolinterior.com.br/2025/10/WhatsApp-Image-2025-10-31-at-09.59.51-1024x683.webp",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Jequié — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t7",
@@ -76,7 +92,9 @@
   "idade": 58,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/16828-1698090447.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Juazeirense — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t8",
@@ -86,7 +104,9 @@
   "idade": 45,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/s_20387_15064_2010_1.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Porto — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t9",
@@ -95,7 +115,9 @@
   "pais": "Brasil",
   "foto": null,
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "SSA FC — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t10",
@@ -115,57 +137,57 @@
   "foto": null,
   "ov": 70,
   "valorEUR": 0,
-  "notaClube": "ex-Barcelona de Ilhéus (mesmo clube)"
+  "notaClube": "ex-Barcelona de Ilhéus (mesmo clube)",
+  "notaFuncao": "papel no Feira Forte não confirmado no ogol (técnico principal é Betinho); mantido sem afirmar função"
  },
  {
   "id": "t12",
   "nome": "Fernando Diniz",
-  "clube": "Corinthians",
+  "clube": "",
   "pais": "Brasil",
   "idade": 52,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/41120-1766511795.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t13",
   "nome": "Paulo Autuori",
-  "clube": "Fortaleza",
+  "clube": "",
   "pais": "Brasil",
   "idade": 70,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/2699-1770128097.png",
   "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t14",
-  "nome": "Jair Ventura",
-  "clube": "Vitória",
-  "pais": "Brasil",
-  "idade": 47,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/22198-1662690190.jpeg",
-  "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t15",
   "nome": "Fernando Seabra",
-  "clube": "Coritiba",
+  "clube": "",
   "pais": "Brasil",
   "idade": 49,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/110764-1752878249.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolUrl": "https://www.ogol.com.br/treinador/fernando-seabra/44150",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t16",
   "nome": "André Jardine",
-  "clube": "Shabab Al-Ahli",
+  "clube": "Orlando City SC",
   "pais": "Brasil",
   "idade": 47,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/48597-1576577024.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Orlando City SC — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t17",
@@ -180,62 +202,64 @@
  {
   "id": "t18",
   "nome": "Léo Condé",
-  "clube": "Remo",
+  "clube": "",
   "pais": "Brasil",
   "idade": 48,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/14262-1748651646.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t19",
   "nome": "Dorival Júnior",
-  "clube": "São Paulo",
+  "clube": "",
   "pais": "Brasil",
   "idade": 64,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/4724-1725987510.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Dorival Silvestre Júnior",
+  "dataNascimento": "1962-04-25",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t20",
   "nome": "Tite",
-  "clube": "Botafogo",
+  "clube": "",
   "pais": "Brasil",
   "idade": 65,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/6623-1448023024.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t21",
   "nome": "Rafael Guanaes",
-  "clube": "Mirassol",
+  "clube": "São Paulo",
   "pais": "Brasil",
   "idade": 45,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/65455-1674928354.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "São Paulo — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t22",
   "nome": "Thiago Carpini",
-  "clube": "Remo",
+  "clube": "",
   "pais": "Brasil",
   "idade": 42,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/72121-1760492660.jpg",
   "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t23",
-  "nome": "Eduardo Baptista",
-  "clube": "Internacional",
-  "pais": "Brasil",
-  "idade": 56,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/34959-1493989448.jpg",
-  "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t24",
@@ -245,7 +269,9 @@
   "idade": 55,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/8226-1544195185.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Novorizontino — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t25",
@@ -255,7 +281,9 @@
   "idade": 64,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/4728-1731016916.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Grêmio — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t26",
@@ -265,7 +293,11 @@
   "idade": 63,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/4732-1756394612.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Alexi Stival",
+  "dataNascimento": "1963-06-07",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Santos — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t27",
@@ -275,7 +307,11 @@
   "idade": 60,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/5667-1499239587.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Vagner Carmo Mancini",
+  "dataNascimento": "1966-10-24",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Red Bull Bragantino — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t28",
@@ -285,17 +321,27 @@
   "idade": 51,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/32869-1733187722.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Roger Machado Marques",
+  "dataNascimento": "1975-04-25",
+  "ogolUrl": "https://www.ogol.com.br/treinador/roger-machado/3223",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t29",
   "nome": "Mano Menezes",
-  "clube": "",
+  "clube": "Seleção do Peru",
   "pais": "Brasil",
   "idade": 64,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/4734-1727291095.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Luiz Antônio Venker Menezes",
+  "dataNascimento": "1962-06-11",
+  "ogolUrl": "https://www.ogol.com.br/treinador/mano-menezes/1242",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Seleção do Peru — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t30",
@@ -335,27 +381,12 @@
   "idade": 73,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/7592-1711592818.jpg",
   "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t34",
-  "nome": "Mozart",
-  "clube": "",
-  "pais": "Brasil",
-  "idade": 47,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/82979-1717543703.jpg",
-  "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t35",
-  "nome": "Guto Ferreira",
-  "clube": "",
-  "pais": "Brasil",
-  "idade": 61,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/19584-1680876392.jpeg",
-  "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Levir Culpi",
+  "dataNascimento": "1953-02-28",
+  "ogolUrl": "https://www.ogol.com.br/treinador/levir-culpi/1390",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t36",
@@ -365,7 +396,11 @@
   "idade": 54,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/37824-1658351255.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Luiz Carlos Cirne Lima de Lorenzi",
+  "dataNascimento": "1972-08-11",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t37",
@@ -378,44 +413,19 @@
   "valorEUR": 0
  },
  {
-  "id": "t38",
-  "nome": "Argel Fuchs",
-  "clube": "",
-  "pais": "Brasil",
-  "idade": 52,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/10334-1713923312.jpg",
-  "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t39",
-  "nome": "Gilson Kleina",
-  "clube": "",
-  "pais": "Brasil",
-  "idade": 58,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/t_4981_1023_2012_1.jpg",
-  "ov": 70,
-  "valorEUR": 0
- },
- {
   "id": "t40",
   "nome": "Marcelo Chamusca",
-  "clube": "",
+  "clube": "Anapolina",
   "pais": "Brasil",
   "idade": 60,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/38345-1703209564.png",
   "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t41",
-  "nome": "Umberto Louzer",
-  "clube": "",
-  "pais": "Brasil",
-  "idade": 46,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/57012-1645546587.jpg",
-  "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Marcelo Augusto Oliveira Chamusca",
+  "dataNascimento": "1966-09-07",
+  "ogolUrl": "https://www.ogol.com.br/treinador/marcelo-chamusca/11241",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Anapolina — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t42",
@@ -425,7 +435,12 @@
   "idade": 57,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/30162-1725066476.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Claudinei dos Santos Oliveira",
+  "dataNascimento": "1969-09-29",
+  "ogolUrl": "https://www.ogol.com.br/treinador/claudinei-oliveira/10473",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t43",
@@ -435,17 +450,12 @@
   "idade": 47,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/76096-1686620984.jpg",
   "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t44",
-  "nome": "Bruno Pivetti",
-  "clube": "",
-  "pais": "Brasil",
-  "idade": 42,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/61015-1669480662.jpg",
-  "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Allan Rodrigo Aal",
+  "dataNascimento": "1979-03-17",
+  "ogolUrl": "https://www.ogol.com.br/treinador/allan-aal/22491",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t45",
@@ -455,7 +465,12 @@
   "idade": 44,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/41321-1752878158.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Daniel Pollo Barion",
+  "dataNascimento": "1982-05-05",
+  "ogolUrl": "https://www.ogol.com.br/treinador/daniel-paulista/20493",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t46",
@@ -465,7 +480,11 @@
   "idade": 67,
   "foto": "https://upload.wikimedia.org/wikipedia/commons/1/12/Crist%C3%B3v%C3%A3o_Borges_em_treino_com_o_Fluminense_em_2014_%28cropped%29.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Cristóvão Borges dos Santos",
+  "dataNascimento": "1959-06-09",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t47",
@@ -475,7 +494,12 @@
   "idade": 76,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/7573-1524467288.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Oswaldo de Oliveira Filho",
+  "dataNascimento": "1950-12-05",
+  "ogolUrl": "https://www.ogol.com.br/treinador/oswaldo-de-oliveira/288",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t48",
@@ -495,16 +519,12 @@
   "idade": 52,
   "foto": "https://upload.wikimedia.org/wikipedia/commons/3/38/Paulo_Baier.png",
   "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t50",
-  "nome": "Itamar Schülle",
-  "clube": "",
-  "pais": "Brasil",
-  "foto": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Santa_Cruz_1X0_Sport_-_Pernambucano_BetNacional_2025_-_54302494750.jpg",
-  "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Paulo César Baier",
+  "dataNascimento": "1974-10-25",
+  "ogolUrl": "https://www.ogol.com.br/treinador/paulo-baier/26434",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t51",
@@ -517,31 +537,11 @@
   "valorEUR": 0
  },
  {
-  "id": "t52",
-  "nome": "Waguinho Dias",
-  "clube": "",
-  "pais": "Brasil",
-  "idade": 63,
-  "foto": "https://upload.wikimedia.org/wikipedia/commons/3/37/Waguinho_Dias_2026.png",
-  "ov": 70,
-  "valorEUR": 0
- },
- {
   "id": "t53",
   "nome": "Rogério Zimmermann",
   "clube": "",
   "pais": "Brasil",
   "foto": "https://img.sofascore.com/api/v1/manager/791696/image",
-  "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t54",
-  "nome": "Luizinho Vieira",
-  "clube": "",
-  "pais": "Brasil",
-  "idade": 54,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/37681-1718991048.jpg",
   "ov": 70,
   "valorEUR": 0
  },
@@ -563,7 +563,9 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/41640-1593786299.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 49
+  "idade": 49,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Athletico-PR — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t57",
@@ -573,7 +575,9 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/124852-1769213634.png",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 42
+  "idade": 42,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Coritiba — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t58",
@@ -583,7 +587,12 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/82173-1754005937.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 46
+  "idade": 46,
+  "nomeCompleto": "Vinicius Bergantin",
+  "dataNascimento": "1980-07-31",
+  "ogolUrl": "https://www.ogol.com.br/treinador/vinicius-bergantin/27669",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Chapecoense — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t59",
@@ -593,7 +602,11 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/58565-1625876800.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 45
+  "idade": 45,
+  "nomeCompleto": "Mauricio Nogueira Barbieri",
+  "dataNascimento": "1981-03-14",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Juventude — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t60",
@@ -603,7 +616,9 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/110664-1685723320.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 40
+  "idade": 40,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Avaí — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t61",
@@ -613,7 +628,9 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/35052-1649644119.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 51
+  "idade": 51,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Operário-PR — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t62",
@@ -623,7 +640,12 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/93569-1698680461.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 44
+  "idade": 44,
+  "nomeCompleto": "Higo Magalhães Batista",
+  "dataNascimento": "1982-04-06",
+  "ogolUrl": "https://www.ogol.com.br/treinador/higo-magalhaes/35858",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Londrina — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t63",
@@ -633,7 +655,11 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/92548-1713923163.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 41
+  "idade": 41,
+  "nomeCompleto": "Roger Rodrigues da Silva",
+  "dataNascimento": "1985-01-07",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Goiás — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t64",
@@ -643,7 +669,9 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/56779-1769421022.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 44
+  "idade": 44,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Atlético-GO — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t65",
@@ -653,7 +681,11 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/68225-1600242869.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 41
+  "idade": 41,
+  "nomeCompleto": "Eduardo Maciel de Barros",
+  "dataNascimento": "1985-03-08",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Cuiabá — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t66",
@@ -663,16 +695,12 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/91642-1674927748.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 42
- },
- {
-  "id": "t67",
-  "nome": "Gabardo Junior",
-  "clube": "Ypiranga",
-  "pais": "Brasil",
-  "foto": null,
-  "ov": 68,
-  "valorEUR": 0
+  "idade": 42,
+  "nomeCompleto": "Thiago Gomes Pacheco",
+  "dataNascimento": "1984-05-12",
+  "ogolUrl": "https://www.ogol.com.br/treinador/thiago-gomes/23924",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Caxias — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t68",
@@ -682,7 +710,9 @@
   "foto": "https://img.sofascore.com/api/v1/manager/786428/image",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 45
+  "idade": 45,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Brusque — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t69",
@@ -692,7 +722,9 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/3365-1414137490.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 47
+  "idade": 47,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Figueirense — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t70",
@@ -702,7 +734,12 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/85602-1669220586.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 54
+  "idade": 54,
+  "nomeCompleto": "Evaristo de Toledo Piza",
+  "dataNascimento": "1972-07-27",
+  "ogolUrl": "https://www.ogol.com.br/treinador/evaristo-piza/16898",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Barra-SC — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t71",
@@ -894,23 +931,18 @@
   "idade": 46
  },
  {
-  "id": "t90",
-  "nome": "Diego Souza",
-  "clube": "Operário-MS",
-  "pais": "Brasil",
-  "foto": null,
-  "ov": 68,
-  "valorEUR": 0
- },
- {
   "id": "t91",
   "nome": "Fábio Matias",
-  "clube": "CRB",
+  "clube": "Sport",
   "pais": "Brasil",
   "foto": "https://img.a.transfermarkt.technology/portrait/big/100616-1713629207.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 47
+  "idade": 47,
+  "nomeCompleto": "Fábio Henrique Matias",
+  "dataNascimento": "1979-09-25",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Sport — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t92",
@@ -919,7 +951,12 @@
   "pais": "Brasil",
   "foto": "https://upload.wikimedia.org/wikipedia/commons/0/02/Alex_de_Souza_2025.png",
   "ov": 68,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "idade": 49,
+  "nomeCompleto": "Alexsandro de Souza",
+  "dataNascimento": "1977-09-14",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Ceará — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t93",
@@ -938,7 +975,12 @@
   "foto": "https://img.a.transfermarkt.technology/portrait/big/46981-1697289251.jpg",
   "ov": 68,
   "valorEUR": 0,
-  "idade": 55
+  "idade": 55,
+  "nomeCompleto": "José Ricardo Mannarino",
+  "dataNascimento": "1971-06-05",
+  "ogolUrl": "https://www.ogol.com.br/treinador/ze-ricardo/24153",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Santa Cruz — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t95",
@@ -948,17 +990,9 @@
   "idade": 48,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/42453-1739830365.jpg",
   "ov": 78,
-  "valorEUR": 0
- },
- {
-  "id": "t96",
-  "nome": "Vagner Mancini",
-  "clube": "Bragantino",
-  "pais": "Brasil",
-  "idade": 60,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/5667-1499239587.jpg",
-  "ov": 75,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Atlético-MG — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t97",
@@ -968,7 +1002,9 @@
   "idade": 50,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/32998-1794052815.jpg",
   "ov": 78,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Corinthians — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t98",
@@ -978,17 +1014,23 @@
   "idade": 54,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/24055-1762261521.jpg",
   "ov": 74,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Artur Jorge Torres Gomes Araújo Amorim",
+  "dataNascimento": "1972-01-01",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Cruzeiro — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t99",
   "nome": "Joaquín Papa",
   "clube": "Flamengo",
-  "pais": "Brasil",
+  "pais": "Uruguai",
   "idade": 40,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/112209-1785978058.jpg",
   "ov": 75,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Flamengo — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t100",
@@ -998,7 +1040,9 @@
   "idade": 54,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/38610-1610006043.jpg",
   "ov": 75,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Fluminense — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t101",
@@ -1008,7 +1052,9 @@
   "idade": 47,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/22198-1662690190.jpeg",
   "ov": 75,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Internacional — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t102",
@@ -1018,7 +1064,11 @@
   "idade": 47,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/82979-1717543703.jpg",
   "ov": 77,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Mozart Santos Batista Júnior",
+  "dataNascimento": "1979-11-08",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Mirassol — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t103",
@@ -1028,7 +1078,11 @@
   "idade": 47,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/23009-1765225207.jpg",
   "ov": 76,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Abel Fernando Moreira Ferreira",
+  "dataNascimento": "1978-12-22",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Palmeiras — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t104",
@@ -1038,7 +1092,9 @@
   "idade": 56,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/34959-1493989448.jpg",
   "ov": 78,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Remo — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t105",
@@ -1048,7 +1104,9 @@
   "idade": 51,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/14217-1489051114.jpg",
   "ov": 78,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Vasco — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t106",
@@ -1058,7 +1116,11 @@
   "idade": 59,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/37124-1634635563.jpg",
   "ov": 73,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Moacir Vieira de Araújo Júnior",
+  "dataNascimento": "1967-02-15",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "América-MG — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t107",
@@ -1068,17 +1130,11 @@
   "idade": 53,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/38445-1663428748.jpg",
   "ov": 72,
-  "valorEUR": 0
- },
- {
-  "id": "t108",
-  "nome": "Alex",
-  "clube": "Ceará",
-  "pais": "Brasil",
-  "idade": 49,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/91297-1726689384.jpg",
-  "ov": 73,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Cláudio Aparecido Tencati",
+  "dataNascimento": "1972-12-09",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Botafogo-SP — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t109",
@@ -1088,7 +1144,9 @@
   "idade": 46,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/57012-1645546587.jpg",
   "ov": 72,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Criciúma — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t110",
@@ -1098,7 +1156,11 @@
   "idade": 51,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/45679-1756950351.jpg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Juan Pablo Vojvoda Rizzo",
+  "dataNascimento": "1975-05-13",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Fortaleza — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t111",
@@ -1108,7 +1170,11 @@
   "idade": 42,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/61015-1669480662.jpg",
   "ov": 71,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Bruno Marques Fernandes Pivetti",
+  "dataNascimento": "1984-02-19",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Náutico — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t112",
@@ -1118,7 +1184,10 @@
   "idade": 58,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/t_4981_1023_2012_1.jpg",
   "ov": 72,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "dataNascimento": "1968-03-30",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Ponte Preta — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t113",
@@ -1128,7 +1197,9 @@
   "idade": 37,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/93281-1662689235.jpg",
   "ov": 73,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "São Bernardo — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t114",
@@ -1138,17 +1209,21 @@
   "idade": 61,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/19584-1680876392.jpeg",
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Vila Nova — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t115",
   "nome": "Bebeto Sauthier",
-  "clube": "Amazonas",
+  "clube": "",
   "pais": "Brasil",
   "idade": 38,
   "foto": null,
   "ov": 70,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t116",
@@ -1167,7 +1242,9 @@
   "idade": 38,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/153905-1516097344.jpg",
   "ov": 69,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Botafogo-PB — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t118",
@@ -1207,7 +1284,9 @@
   "idade": 47,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/25809-1716602671.jpg",
   "ov": 66,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Guarani — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t122",
@@ -1256,7 +1335,9 @@
   "idade": 44,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/69206-1669561817.jpg",
   "ov": 68,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Volta Redonda — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t127",
@@ -1286,7 +1367,9 @@
   "idade": 43,
   "foto": null,
   "ov": 65,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "ABECAT — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t130",
@@ -1296,7 +1379,9 @@
   "idade": 60,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/56068-1669474279.jpg",
   "ov": 65,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "ASA — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t131",
@@ -1353,15 +1438,6 @@
   "pais": "Brasil",
   "foto": "https://img.sofascore.com/api/v1/manager/791476/image",
   "ov": 66,
-  "valorEUR": 0
- },
- {
-  "id": "t137",
-  "nome": "Luiz Carlos Winck",
-  "clube": "CRAC",
-  "pais": "Brasil",
-  "foto": "https://upload.wikimedia.org/wikipedia/commons/5/53/Luiz_Carlos_Winck_2024.png",
-  "ov": 64,
   "valorEUR": 0
  },
  {
@@ -1710,16 +1786,6 @@
   "valorEUR": 0
  },
  {
-  "id": "t173",
-  "nome": "Rodrigo Fonseca",
-  "clube": "Porto Velho",
-  "pais": "Brasil",
-  "idade": 54,
-  "foto": "https://images.futebolinterior.com.br/2025/10/WhatsApp-Image-2025-10-31-at-09.59.51-1024x683.webp",
-  "ov": 64,
-  "valorEUR": 0
- },
- {
   "id": "t174",
   "nome": "Márcio Zanardi",
   "clube": "Portuguesa",
@@ -1727,7 +1793,9 @@
   "idade": 48,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/100609-1680118185.jpg",
   "ov": 66,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Portuguesa — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t175",
@@ -1817,7 +1885,9 @@
   "idade": 63,
   "foto": "https://upload.wikimedia.org/wikipedia/commons/3/37/Waguinho_Dias_2026.png",
   "ov": 64,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Serra Branca — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t184",
@@ -1846,7 +1916,9 @@
   "idade": 52,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/10334-1713923312.jpg",
   "ov": 64,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "São José-RS — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t187",
@@ -1885,7 +1957,9 @@
   "idade": 41,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/33315-1454586915.jpg",
   "ov": 67,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Tombense — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t191",
@@ -1974,7 +2048,9 @@
   "idade": 63,
   "foto": "https://upload.wikimedia.org/wikipedia/commons/5/53/Luiz_Carlos_Winck_2024.png",
   "ov": 64,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Águia de Marabá — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t200",
@@ -4613,16 +4689,6 @@
   "idade": 51,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/48312-1741019187.png",
   "ov": 70,
-  "valorEUR": 0
- },
- {
-  "id": "t464",
-  "nome": "Joaquín Papa",
-  "clube": "Independiente del Valle",
-  "pais": "Uruguai",
-  "idade": 40,
-  "foto": "https://img.a.transfermarkt.technology/portrait/big/112209-1785978058.jpg",
-  "ov": 73,
   "valorEUR": 0
  },
  {
@@ -9361,7 +9427,11 @@
   "idade": 55,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/5672-1701335303.jpg",
   "ov": 90,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Josep Guardiola i Sala",
+  "dataNascimento": "1971-01-18",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t939",
@@ -9466,12 +9536,17 @@
  {
   "id": "t949",
   "nome": "Marcelo Gallardo",
-  "clube": "",
+  "clube": "Seleção do Equador",
   "pais": "Argentina",
   "idade": 50,
   "foto": "https://upload.wikimedia.org/wikipedia/commons/7/72/Palestino_-_River_Plate_20190424_32.jpg",
   "ov": 82,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "nomeCompleto": "Marcelo Daniel Gallardo",
+  "dataNascimento": "1976-01-18",
+  "ogolUrl": "https://www.ogol.com.br/treinador/marcelo-gallardo/4591",
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Seleção do Equador — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t950",
@@ -9521,7 +9596,9 @@
   "idade": 61,
   "foto": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Persepolis_F.C._v_Al_Nassr_FC%2C_17_February_2025%2C_Stefano_Pioli.jpg",
   "ov": 79,
-  "valorEUR": 0
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t955",
@@ -9606,13 +9683,15 @@
  {
   "id": "t963",
   "nome": "Mariano Soso",
-  "clube": "Sport",
+  "clube": "",
   "pais": "Argentina",
   "idade": 45,
   "foto": "https://img.a.transfermarkt.technology/portrait/big/38746-1770654738.jpg",
   "ov": 70,
   "valorEUR": 0,
-  "tmId": 38746
+  "tmId": 38746,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube — conferido no ogol em 2026-12-27"
  },
  {
   "id": "t964",
@@ -9811,5 +9890,94 @@
   "ov": 72,
   "valorEUR": 0,
   "tmId": 434
+ },
+ {
+  "id": "t982",
+  "nome": "Paulo Pezzolano",
+  "clube": "Botafogo",
+  "pais": "Uruguai",
+  "foto": null,
+  "ov": 72,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "anunciado no Botafogo para 2027 em 2026-12-23 (ogol)"
+ },
+ {
+  "id": "t983",
+  "nome": "Leonardo Jardim",
+  "clube": "",
+  "pais": "Portugal",
+  "foto": null,
+  "ov": 76,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "deixou o Flamengo; sem clube no ogol em dez/2026",
+  "idade": 52
+ },
+ {
+  "id": "t984",
+  "nome": "Tiago Nunes",
+  "clube": "Tigres UANL",
+  "pais": "Brasil",
+  "foto": null,
+  "ov": 72,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "assinou com o Tigres/MEX em 2026-12-21 (ogol)",
+  "idade": 46,
+  "dataNascimento": "1980-02-15",
+  "nomeCompleto": "Tiago Retzlaff Nunes"
+ },
+ {
+  "id": "t985",
+  "nome": "Ramón Díaz",
+  "clube": "",
+  "pais": "Argentina",
+  "foto": null,
+  "ov": 72,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "sem clube, ex-Internacional (dez/2026)"
+ },
+ {
+  "id": "t986",
+  "nome": "Aderbal Lana",
+  "clube": "Amazonas",
+  "pais": "Brasil",
+  "foto": null,
+  "ov": 60,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "técnico do Amazonas para 2027 (ogol)"
+ },
+ {
+  "id": "t987",
+  "nome": "Cristian Souza",
+  "clube": "",
+  "pais": "Brasil",
+  "foto": null,
+  "ov": 64,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "saiu do Santa Cruz, não segue em 2027 (ogol 2026-10-19)",
+  "idade": 49,
+  "dataNascimento": "1977-10-06",
+  "nomeCompleto": "Cristian Ziani de Souza",
+  "ogolUrl": "https://www.ogol.com.br/treinador/cristian-souza/23735"
+ },
+ {
+  "id": "t988",
+  "nome": "Luís Castro",
+  "clube": "",
+  "pais": "Portugal",
+  "foto": null,
+  "ov": 74,
+  "valorEUR": 0,
+  "ogolAtualizadoEm": "2026-12-27",
+  "situacaoOgol": "Luís Manuel Ribeiro de Castro; demitido do Grêmio em 2026-09; homônimo do Levante é outra pessoa",
+  "idade": 65,
+  "dataNascimento": "1961-09-03",
+  "nomeCompleto": "Luís Manuel Ribeiro de Castro",
+  "ogolUrl": "https://www.ogol.com.br/treinador/luis-castro/318"
  }
 ]

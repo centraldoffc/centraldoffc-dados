@@ -98,7 +98,7 @@
   "nivel": 9,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/199.png?lm=1789459176",
   "orc": 780,
-  "tecnico": "Fernando Diniz",
+  "tecnico": "Clarence Seedorf",
   "caixa": 45,
   "orcTipo": "estimativa",
   "estadio": "Neo Química Arena",
@@ -173,7 +173,7 @@
   "nivel": 9,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/585.png?lm=1789459199",
   "orc": 900,
-  "tecnico": "Dorival Júnior",
+  "tecnico": "Rafael Guanaes",
   "caixa": 90,
   "orcTipo": "estimativa",
   "estadio": "MorumBIS",
@@ -203,7 +203,7 @@
   "nivel": 8,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/537.png?lm=1789459198",
   "orc": 420,
-  "tecnico": "Tite",
+  "tecnico": "Paulo Pezzolano",
   "caixa": 50,
   "orcTipo": "estimativa",
   "estadio": "Estádio Olímpico Nilton Santos",
@@ -218,7 +218,7 @@
   "nivel": 8,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/776.png?lm=1789459213",
   "orc": 270,
-  "tecnico": "Fernando Seabra",
+  "tecnico": "Guila Bossle",
   "caixa": 27,
   "orcTipo": "estimativa",
   "estadio": "Estádio Major Antônio Couto Pereira",
@@ -233,7 +233,7 @@
   "nivel": 8,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/6600.png?lm=1789459503",
   "orc": 340,
-  "tecnico": "Eduardo Baptista",
+  "tecnico": "Jair Ventura",
   "caixa": 35,
   "orcTipo": "estimativa",
   "estadio": "Estádio Beira-Rio",
@@ -248,7 +248,7 @@
   "nivel": 8,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/3876.png?lm=1789459367",
   "orc": 220,
-  "tecnico": "Rafael Guanaes",
+  "tecnico": "Mozart",
   "caixa": 22,
   "orcTipo": "estimativa",
   "estadio": "Estádio Municipal José María de Campos Maia",
@@ -308,7 +308,7 @@
   "nivel": 7,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/10870.png?lm=1789459739",
   "orc": 210,
-  "tecnico": "Paulo Autuori",
+  "tecnico": "Juan Pablo Vojvoda",
   "caixa": 21,
   "orcTipo": "proposta 2027",
   "estadio": "Estádio Governador Plácido Castelo",
@@ -353,7 +353,7 @@
   "nivel": 7,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/10997.png?lm=1789459741",
   "orc": 100,
-  "tecnico": "Léo Condé",
+  "tecnico": "Eduardo Baptista",
   "caixa": 8,
   "orcTipo": "estimativa",
   "estadio": "Estádio Evandro Almeida",
@@ -477,7 +477,7 @@
   "orcTipo": "estimativa",
   "estadio": "Estádio Adelmar da Costa Carvalho",
   "capacidade": 35000,
-  "tecnico": "Mariano Soso"
+  "tecnico": "Fábio Matias"
  },
  {
   "nome": "América-MG",
@@ -506,7 +506,8 @@
   "caixa": 3.5,
   "orcTipo": "estimativa",
   "estadio": "Estádio Joaquim Portugal",
-  "capacidade": 4655
+  "capacidade": 4655,
+  "tecnico": null
  },
  {
   "nome": "Avaí",
@@ -532,7 +533,7 @@
   "nivel": 5,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/11449.png?lm=1789459769",
   "orc": 42,
-  "tecnico": "Fábio Matias",
+  "tecnico": null,
   "caixa": 2.5,
   "orcTipo": "estimativa",
   "estadio": "Estádio Rei Pelé",
@@ -637,7 +638,7 @@
   "nivel": 4,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/87727.png?lm=1789465048",
   "orc": 12,
-  "tecnico": "Bebeto Sauthier",
+  "tecnico": "Aderbal Lana",
   "caixa": 1.2,
   "orcTipo": "estimativa",
   "estadio": "Estádio Carlos Zamith",
@@ -830,7 +831,7 @@
   "nivel": 4,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/16869.png?lm=1789459986",
   "orc": 8.5,
-  "tecnico": "Gabardo Junior",
+  "tecnico": "Glauber Ramos",
   "caixa": 0.7,
   "orcTipo": "estimativa",
   "estadio": "Estádio Olímpico Colosso da Lagoa",
@@ -11057,7 +11058,7 @@
   "nivel": 6,
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/19309.png?lm=1789167192",
   "orc": 77.2,
-  "tecnico": "Joaquín Papa",
+  "tecnico": null,
   "caixa": 11.58,
   "orcTipo": "estimativa"
  },
@@ -12694,7 +12695,8 @@
   "estadio": "Inter.co Stadium",
   "capacidade": 25500,
   "caixa": 18.79,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "André Jardine"
  },
  {
   "nome": "Real Salt Lake City",
@@ -21436,7 +21438,8 @@
   "estadio": "Estadio Universitario",
   "capacidade": 41886,
   "caixa": 24.22,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Tiago Nunes"
  },
  {
   "nome": "UNAM Pumas",
