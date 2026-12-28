@@ -1,1 +1,19 @@
-{"total": 20939, "descricao": "Jogadores em partes (limite de tamanho do GitHub). Baixe todas as partes e concatene. Mercado = origem mercado; feira-2027/base-feira dentro das partes. noClubeDesde/noClubeDesdeFonte = chegada real ao clube atual quando ha ficha confiavel (transfermarkt/estatisticas-jogadores/transferencias); ausente = sem registro confiavel, nao inventar tempo de clube/carinho. numero/numeroFonte = numeração real da camisa no clube atual (transfermarkt; Feira em feira-2027.json, fonte Luan); ausente = sem numeração confirmada, não inventar. Jogadores da Championship adicionados via ogol em 2026-12-27 (origem ogol; overall é estimativa interna por nível do clube e valor, não dado oficial; valorEUR 0 = sem valor publicado na página ogol).", "partes": [{"arquivo": "jogadores-1.json", "registros": 6999}, {"arquivo": "jogadores-2.json", "registros": 7000}, {"arquivo": "jogadores-3.json", "registros": 6940}], "atualizadoEm": "2026-12-28"}
+{
+ "total": 20942,
+ "descricao": "Jogadores em partes (limite de tamanho do GitHub). Baixe todas as partes e concatene. Mercado = origem mercado; feira-2027/base-feira dentro das partes. noClubeDesde/noClubeDesdeFonte = chegada real ao clube atual quando ha ficha confiavel (transfermarkt/estatisticas-jogadores/transferencias); ausente = sem registro confiavel, nao inventar tempo de clube/carinho. numero/numeroFonte = numeração real da camisa no clube atual (transfermarkt; Feira em feira-2027.json, fonte Luan); ausente = sem numeração confirmada, não inventar. Jogadores da Championship adicionados via ogol em 2026-12-27 (origem ogol; overall é estimativa interna por nível do clube e valor, não dado oficial; valorEUR 0 = sem valor publicado na página ogol). Livres do mundo adicionados via ogol em 2026-12-28: Benzema/Icardi/Sergio Ramos sem clube (overall estimativa interna).",
+ "partes": [
+  {
+   "arquivo": "jogadores-1.json",
+   "registros": 6999
+  },
+  {
+   "arquivo": "jogadores-2.json",
+   "registros": 7000
+  },
+  {
+   "arquivo": "jogadores-3.json",
+   "registros": 6943
+  }
+ ],
+ "atualizadoEm": "2026-12-28"
+}

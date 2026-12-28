@@ -32,14 +32,14 @@
   },
   {
    "arquivo": "clubes-reconstruindo.json",
-   "registros": 562,
+   "registros": 560,
    "bytes": 154497,
    "url": "https://centraldoffc.vercel.app/dados/clubes-reconstruindo.json"
   },
   {
    "arquivo": "clubes.json",
    "registros": 2558,
-   "bytes": 775402,
+   "bytes": 775502,
    "url": "https://centraldoffc.vercel.app/dados/clubes.json",
    "descricao": ""
   },
@@ -113,9 +113,9 @@
   },
   {
    "arquivo": "fichas-ogol.json",
-   "descricao": "Manifesto das fichas ogol em partes (fichas-ogol-N.json, concatenar arrays). Fichas ogol curadas (nome+clube+temporada): 41649 fichas; camada 4 Asia/Oceania/Africa 2026-12-28 em andamento; campo sem fonte = ausente/null, nada inventado",
-   "registros": 41649,
-   "bytes": 28111,
+   "descricao": "Manifesto das fichas ogol em partes (fichas-ogol-N.json, concatenar arrays). Fichas ogol curadas (nome+clube+temporada): 49408 fichas; camada final 2026-12-28: Tchequia/Suecia/Noruega 1a divisao, 2as divisoes europeias grandes (Championship/2.Bundesliga/Serie B/Segunda/Ligue 2/Portugal/Holanda), Primera Nacional argentina 36/36 e Expansion mexicana 16/16 via ogol; campo sem fonte = ausente/null, nada inventado",
+   "registros": 49408,
+   "bytes": 30310,
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
@@ -145,8 +145,8 @@
   },
   {
    "arquivo": "jogadores-3.json",
-   "registros": 6940,
-   "bytes": 3977957,
+   "registros": 6943,
+   "bytes": 4707902,
    "url": "https://centraldoffc.vercel.app/dados/jogadores-3.json"
   },
   {
@@ -157,8 +157,8 @@
   },
   {
    "arquivo": "jogadores.json",
-   "registros": 20939,
-   "bytes": 971,
+   "registros": 20942,
+   "bytes": 1136,
    "url": "https://centraldoffc.vercel.app/dados/jogadores.json"
   },
   {
@@ -235,10 +235,10 @@
   },
   {
    "arquivo": "tecnicos.json",
-   "registros": 989,
-   "bytes": 235026,
+   "registros": 1005,
+   "bytes": 239149,
    "url": "https://centraldoffc.vercel.app/dados/tecnicos.json",
-   "descricao": "Técnicos (986); camada Europa Top 5 2026-12-27: técnicos da Championship/Ipswich conferidos e registrados com fonte (ogol só onde marcado ogolAtualizadoEm)"
+   "descricao": "Tecnicos (1005); camada final 2026-12-28: +16 (13 nomeados em clubes.json que faltavam em tecnicos.json + Colegiales/Alebrijes/Tapatio conferidos no ogol); AIK sem tecnico confirmado em 2026-12-28 ficou em branco"
   },
   {
    "arquivo": "transferencias.json",
@@ -249,32 +249,45 @@
   {
    "arquivo": "fichas-ogol-1.json",
    "bytes": 1548693,
-   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
+   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes.",
+   "registros": 8000
   },
   {
    "arquivo": "fichas-ogol-2.json",
    "bytes": 1774750,
-   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
+   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes.",
+   "registros": 8000
   },
   {
    "arquivo": "fichas-ogol-3.json",
    "bytes": 1668904,
-   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
+   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes.",
+   "registros": 8000
   },
   {
    "arquivo": "fichas-ogol-4.json",
    "bytes": 1622682,
-   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
+   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes.",
+   "registros": 8000
   },
   {
    "arquivo": "fichas-ogol-5.json",
    "bytes": 1627225,
-   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
+   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes.",
+   "registros": 8000
   },
   {
    "arquivo": "fichas-ogol-6.json",
-   "bytes": 333496,
-   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
+   "bytes": 1622658,
+   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes.",
+   "registros": 8000
+  },
+  {
+   "arquivo": "fichas-ogol-7.json",
+   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes.",
+   "url": "https://centraldoffc.vercel.app/dados/fichas-ogol-7.json",
+   "bytes": 299997,
+   "registros": 1408
   }
  ]
 }

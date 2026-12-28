@@ -5926,7 +5926,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/13339.png?lm=1789459840",
   "orc": 4.3,
   "caixa": 0.64,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Leonardo Fernández"
  },
  {
   "nome": "CA Defensores de Belgrano",
@@ -21689,7 +21690,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/13362.png?lm=1789459840",
   "orc": 17.3,
   "caixa": 2.6,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "José Meléndez"
  },
  {
   "nome": "Club Atlético Morelia",
@@ -21797,7 +21799,8 @@
   "escudo": "https://img.a.transfermarkt.technology/wappen/big/30111.png?lm=1789460845",
   "orc": 6.9,
   "caixa": 1.03,
-  "orcTipo": "estimativa"
+  "orcTipo": "estimativa",
+  "tecnico": "Román Bolaños"
  },
  {
   "nome": "Tepatitlán FC",

@@ -10192,5 +10192,165 @@
   "valorEUR": 0,
   "ogolAtualizadoEm": "2026-12-28",
   "situacaoOgol": "Simba — conferido no ogol em 2026-12-28"
+ },
+ {
+  "id": "t1007",
+  "nome": "Mohamed Dahmane",
+  "clube": "Al-Faisaly FC",
+  "pais": "Arábia Saudita",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1008",
+  "nome": "Young-min Lee",
+  "clube": "Bucheon FC 1995",
+  "pais": "Coreia do Sul",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1009",
+  "nome": "Seung-jin Joo",
+  "clube": "Gimcheon Sangmu",
+  "pais": "Coreia do Sul",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1010",
+  "nome": "Jong-hwan Yoon",
+  "clube": "Incheon United",
+  "pais": "Coreia do Sul",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1011",
+  "nome": "Seong-jae Kim",
+  "clube": "Pohang Steelers",
+  "pais": "Coreia do Sul",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1012",
+  "nome": "Hiroshi Jofuku",
+  "clube": "Avispa Fukuoka",
+  "pais": "Japão",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1013",
+  "nome": "Takashi Kiyama",
+  "clube": "Fagiano Okayama",
+  "pais": "Japão",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1014",
+  "nome": "Naoki Mori",
+  "clube": "Mito HollyHock",
+  "pais": "Japão",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1015",
+  "nome": "Michael Petrovic",
+  "clube": "Nagoya Grampus",
+  "pais": "Japão",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1016",
+  "nome": "Takayuki Yoshida",
+  "clube": "Shimizu S-Pulse",
+  "pais": "Japão",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1017",
+  "nome": "Naoki Soma",
+  "clube": "Tokyo Verdy",
+  "pais": "Japão",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1018",
+  "nome": "Toshihide Saito",
+  "clube": "V-Varen Nagasaki",
+  "pais": "Japão",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1019",
+  "nome": "Steve Corica",
+  "clube": "Yokohama F. Marinos",
+  "pais": "Japão",
+  "ov": 71,
+  "valorEUR": 0,
+  "fonteTecnico": "campo tecnico em clubes.json (banco Central), conferido cruzamento 2026-12-28",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1020",
+  "nome": "Leonardo Fernández",
+  "clube": "CA Colegiales",
+  "pais": "Argentina",
+  "ov": 68,
+  "valorEUR": 0,
+  "fonteTecnico": "https://www.ogol.com.br/equipe/colegiales-de-munro/43438?epoca_id=155",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1021",
+  "nome": "Román Bolaños",
+  "clube": "Alebrijes de Oaxaca",
+  "pais": "México",
+  "ov": 68,
+  "valorEUR": 0,
+  "fonteTecnico": "https://www.ogol.com.br/equipe/alebrijes/84099",
+  "conferidoEm": "2026-12-28"
+ },
+ {
+  "id": "t1022",
+  "nome": "José Meléndez",
+  "clube": "CD Tapatío",
+  "pais": "México",
+  "ov": 68,
+  "valorEUR": 0,
+  "fonteTecnico": "https://www.ogol.com.br/equipe/tapatio/16683",
+  "conferidoEm": "2026-12-28"
  }
 ]
