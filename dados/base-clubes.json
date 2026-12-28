@@ -1,6 +1,6 @@
 {
  "nome": "Central do FFC — Base (calendário e elencos)",
- "atualizadoEm": "2026-12-26",
+ "atualizadoEm": "2026-12-27",
  "descricao": "Base de todos os 2.384 clubes do banco (grande/médio/pequeno): categorias por porte, competições confirmadas nas listas pesquisadas, elencos Sub-20 pesquisados com fonte e jovens reais de até 20 anos já cadastrados no banco, agrupados por categoria etária. Categoria sem elenco/competição pública fica como estrutura_modelo_sem_elenco_publico — estrutura do jogo, sem nome inventado.",
  "calendarioModelo": [
   {
@@ -1419,8 +1419,8 @@
  },
  "jovensDoBancoPorClube": {
   "descricao": "Jogadores de até 20 anos já cadastrados no banco Central, agrupados por clube — derivado do banco, não é lista oficial de inscritos da base",
-  "clubes": 649,
-  "jogadores": 2580,
+  "clubes": 657,
+  "jogadores": 2625,
   "elencos": {
    "1.FC Köln": [
     {
@@ -18199,6 +18199,292 @@
      "pos": "VOL",
      "idade": 20
     }
+   ],
+   "Middlesbrough FC": [
+    {
+     "id": "ogd4a8a0d661",
+     "nome": "Law McCabe",
+     "pos": "MEI",
+     "idade": 20
+    },
+    {
+     "id": "og8becfe412f",
+     "nome": "Isaac Greenup",
+     "pos": "MEI",
+     "idade": 18
+    },
+    {
+     "id": "ogf8ae8deb3e",
+     "nome": "Josh Dede",
+     "pos": "ATA",
+     "idade": 20
+    }
+   ],
+   "West Ham": [
+    {
+     "id": "oga6799edc75",
+     "nome": "Finlay Herrick",
+     "pos": "GOL",
+     "idade": 20
+    },
+    {
+     "id": "og87dff69c86",
+     "nome": "Airidas Golambeckis",
+     "pos": "DEF",
+     "idade": 19
+    },
+    {
+     "id": "og88e2cae68a",
+     "nome": "Ezra Mayers",
+     "pos": "DEF",
+     "idade": 19
+    },
+    {
+     "id": "ogef7f9a4dd2",
+     "nome": "Divine Mukasa",
+     "pos": "MEI",
+     "idade": 19
+    },
+    {
+     "id": "ogb1565d6234",
+     "nome": "Lewis Orford",
+     "pos": "MEI",
+     "idade": 20
+    },
+    {
+     "id": "ogd8e92ada68",
+     "nome": "Josh Ajala",
+     "pos": "ATA",
+     "idade": 20
+    }
+   ],
+   "Wolverhampton": [
+    {
+     "id": "og5de0b6a4a9",
+     "nome": "Josh Gracey",
+     "pos": "GOL",
+     "idade": 19
+    },
+    {
+     "id": "ogbb4c681633",
+     "nome": "Saheed Olagunju",
+     "pos": "DEF",
+     "idade": 19
+    },
+    {
+     "id": "ogbdce1cb553",
+     "nome": "Jerome Abbey",
+     "pos": "DEF",
+     "idade": 17
+    },
+    {
+     "id": "ogaba510f9a7",
+     "nome": "Luke Rawlings",
+     "pos": "MEI",
+     "idade": 18
+    },
+    {
+     "id": "oga2fddf09ce",
+     "nome": "Tom Edozie",
+     "pos": "ATA",
+     "idade": 20
+    },
+    {
+     "id": "og11730a8e7e",
+     "nome": "Sean Neave",
+     "pos": "ATA",
+     "idade": 19
+    },
+    {
+     "id": "ogd34a995dd6",
+     "nome": "Mateus Mané",
+     "pos": "ATA",
+     "idade": 19
+    }
+   ],
+   "Southampton FC": [
+    {
+     "id": "og11484ac263",
+     "nome": "Zach Abbott",
+     "pos": "DEF",
+     "idade": 20
+    },
+    {
+     "id": "og9396a0bce5",
+     "nome": "Nathanael Boot",
+     "pos": "DEF",
+     "idade": 20
+    },
+    {
+     "id": "og2015abfddc",
+     "nome": "Joachim Kayi Sanda",
+     "pos": "DEF",
+     "idade": 20
+    },
+    {
+     "id": "og5f414901a2",
+     "nome": "Max Little",
+     "pos": "DEF",
+     "idade": 17
+    },
+    {
+     "id": "og2e0a14edf3",
+     "nome": "Romeo Akachukwu",
+     "pos": "MEI",
+     "idade": 20
+    },
+    {
+     "id": "og0c3fb4171c",
+     "nome": "Barnaby Williams",
+     "pos": "MEI",
+     "idade": 20
+    },
+    {
+     "id": "ogf576cae444",
+     "nome": "Sufianu Dibaga",
+     "pos": "ATA",
+     "idade": 19
+    }
+   ],
+   "West Bromwich Albion": [
+    {
+     "id": "og8848131f1a",
+     "nome": "Carter Pinnington",
+     "pos": "DEF",
+     "idade": 19
+    },
+    {
+     "id": "ogb15c385a26",
+     "nome": "Alfie Maughan",
+     "pos": "MEI",
+     "idade": 18
+    },
+    {
+     "id": "og964a0a7d1f",
+     "nome": "Matthew Crowther",
+     "pos": "MEI",
+     "idade": 19
+    },
+    {
+     "id": "ogc0dd72bafc",
+     "nome": "Dauda Iddrisa",
+     "pos": "MEI",
+     "idade": 18
+    },
+    {
+     "id": "og42b8dc6b62",
+     "nome": "Rio Palmer",
+     "pos": "MEI",
+     "idade": 19
+    },
+    {
+     "id": "ogccee7d52c9",
+     "nome": "Rio Parmar",
+     "pos": "ATA",
+     "idade": 19
+    },
+    {
+     "id": "ogabf8f159e2",
+     "nome": "Jimmy-Jay Morgan",
+     "pos": "ATA",
+     "idade": 20
+    }
+   ],
+   "Stoke City": [
+    {
+     "id": "og00ac443651",
+     "nome": "Laurence Giani",
+     "pos": "DEF",
+     "idade": 18
+    },
+    {
+     "id": "og88cf5221e9",
+     "nome": "Freddie Anderson",
+     "pos": "DEF",
+     "idade": 20
+    },
+    {
+     "id": "og641611bf42",
+     "nome": "Luca Bombino",
+     "pos": "DEF",
+     "idade": 20
+    },
+    {
+     "id": "ogb36d8ce7a3",
+     "nome": "Tyler Martin",
+     "pos": "ATA",
+     "idade": 19
+    },
+    {
+     "id": "og1415759ceb",
+     "nome": "Jack Newall",
+     "pos": "ATA",
+     "idade": 19
+    }
+   ],
+   "Birmingham City": [
+    {
+     "id": "og4a073ba54f",
+     "nome": "Billy Burrell",
+     "pos": "DEF",
+     "idade": 19
+    },
+    {
+     "id": "og3291032513",
+     "nome": "Cobi Maddox",
+     "pos": "DEF",
+     "idade": 18
+    }
+   ],
+   "Sheffield United": [
+    {
+     "id": "og6a3d51b2b6",
+     "nome": "Tommy Betts",
+     "pos": "GOL",
+     "idade": 17
+    },
+    {
+     "id": "ogcf8e8319a0",
+     "nome": "Dovydas Sasnauskas",
+     "pos": "DEF",
+     "idade": 19
+    },
+    {
+     "id": "og9a68e5c18b",
+     "nome": "Harry McGlinchey",
+     "pos": "DEF",
+     "idade": 19
+    },
+    {
+     "id": "og5ab99b4e29",
+     "nome": "Alfie Hough",
+     "pos": "DEF",
+     "idade": 19
+    },
+    {
+     "id": "og1fa16a4db0",
+     "nome": "Lamine Sidibe",
+     "pos": "MEI",
+     "idade": 19
+    },
+    {
+     "id": "og600805bc30",
+     "nome": "Romelle Donovan",
+     "pos": "ATA",
+     "idade": 20
+    },
+    {
+     "id": "og9c53f27880",
+     "nome": "Billy Blacker",
+     "pos": "ATA",
+     "idade": 20
+    },
+    {
+     "id": "og4ddfb188d3",
+     "nome": "Ryan Oné",
+     "pos": "ATA",
+     "idade": 20
+    }
    ]
   }
  },
@@ -34880,7 +35166,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 5,
+     "totalJogadoresReais": 9,
      "jogadores": [
       {
        "id": "n1168219",
@@ -34916,6 +35202,34 @@
        "pos": "GOL",
        "idade": 18,
        "origem": "banco"
+      },
+      {
+       "nome": "Jonathan Friemel",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Kristiyan Irmiev",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Maik Afri Akumu",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "David Fürst",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
       }
      ]
     },
@@ -34944,7 +35258,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 5,
+   "totalJovensReais": 9,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -34962,7 +35276,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 3,
+     "totalJogadoresReais": 4,
      "jogadores": [
       {
        "id": "m1162925",
@@ -34984,6 +35298,13 @@
        "pos": "PE",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Duje Sliskovic",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -35020,7 +35341,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 4,
+   "totalJovensReais": 5,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -35113,7 +35434,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 4,
+     "totalJogadoresReais": 6,
      "jogadores": [
       {
        "id": "m1070980",
@@ -35142,6 +35463,20 @@
        "pos": "ATA",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Dustin Buck",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Iaia Danfa",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
       }
      ]
     },
@@ -35150,7 +35485,7 @@
      "idadeMaxima": 17,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 1,
+     "totalJogadoresReais": 2,
      "jogadores": [
       {
        "id": "n1070979",
@@ -35158,6 +35493,13 @@
        "pos": "MEI",
        "idade": 17,
        "origem": "banco"
+      },
+      {
+       "nome": "Kennet Eichhorn",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
       }
      ]
     },
@@ -35178,7 +35520,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 5,
+   "totalJovensReais": 8,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -35292,7 +35634,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 5,
+     "totalJogadoresReais": 10,
      "jogadores": [
       {
        "id": "m1058520",
@@ -35328,6 +35670,41 @@
        "pos": "GOL",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Darwin Soylu",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Stefan Smarkalev",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Luca Hocker",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Alexander Rossing",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Kelvin Ojo",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
       }
      ]
     },
@@ -35336,7 +35713,7 @@
      "idadeMaxima": 17,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 2,
+     "totalJogadoresReais": 3,
      "jogadores": [
       {
        "id": "m1294853",
@@ -35351,6 +35728,13 @@
        "pos": "GOL",
        "idade": 17,
        "origem": "banco"
+      },
+      {
+       "nome": "Jannes von Diczelski",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
       }
      ]
     },
@@ -35371,7 +35755,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 7,
+   "totalJovensReais": 13,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -35592,7 +35976,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 3,
+     "totalJogadoresReais": 5,
      "jogadores": [
       {
        "id": "m969376",
@@ -35614,6 +35998,20 @@
        "pos": "GOL",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Fernando Dickes",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Jean-Paul N`Diaye",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
       }
      ]
     },
@@ -35642,7 +36040,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 3,
+   "totalJovensReais": 5,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -35660,7 +36058,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 2,
+     "totalJogadoresReais": 4,
      "jogadores": [
       {
        "id": "m1108022",
@@ -35675,6 +36073,20 @@
        "pos": "PD",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Florian Pruhs",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Lasse Eickel",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -35703,7 +36115,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 2,
+   "totalJovensReais": 4,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -62991,7 +63403,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 2,
+     "totalJogadoresReais": 8,
      "jogadores": [
       {
        "id": "m960571",
@@ -63006,16 +63418,66 @@
        "pos": "MC",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Bernard Somuah",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Andrés Antañón",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Ángel Arcos",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Germain Milla",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Marcos González",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Aldrine Kibet",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
       }
      ]
     },
     {
      "categoria": "Sub-17",
      "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 1,
+     "jogadores": [
+      {
+       "nome": "Vladimir Silva",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      }
+     ]
     },
     {
      "categoria": "Sub-15",
@@ -63034,7 +63496,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 2,
+   "totalJovensReais": 9,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -63052,7 +63514,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 3,
+     "totalJogadoresReais": 8,
      "jogadores": [
       {
        "id": "m856274",
@@ -63074,6 +63536,41 @@
        "pos": "MC",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Adrián Guerrero",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Ferran Seco",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Iker Gil",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Noe Collazo",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Alvaro Mesia",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
       }
      ]
     },
@@ -63102,7 +63599,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 3,
+   "totalJovensReais": 8,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -63118,10 +63615,18 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 1,
+     "jogadores": [
+      {
+       "nome": "Ibon Martinez",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
@@ -63148,8 +63653,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 1,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "Elche CF",
@@ -63227,7 +63732,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 2,
+     "totalJogadoresReais": 8,
      "jogadores": [
       {
        "id": "m1305564",
@@ -63242,6 +63747,48 @@
        "pos": "LAT",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Davinchi",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Ibra Drammeh",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Mady Macalou",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Mohamed Mrah",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Sebas Salazar",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Bafode Gassama",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -63270,7 +63817,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 2,
+   "totalJovensReais": 8,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -63288,7 +63835,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 5,
+     "totalJogadoresReais": 7,
      "jogadores": [
       {
        "id": "m1077670",
@@ -63324,6 +63871,20 @@
        "pos": "ATA",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Luismi Pérez",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Aldiyar Nurgali",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -63332,7 +63893,7 @@
      "idadeMaxima": 17,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 1,
+     "totalJogadoresReais": 2,
      "jogadores": [
       {
        "id": "m1476132",
@@ -63340,6 +63901,13 @@
        "pos": "LAT",
        "idade": 16,
        "origem": "banco"
+      },
+      {
+       "nome": "Igor Galdin",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 16,
+       "origem": "ogol"
       }
      ]
     },
@@ -63360,7 +63928,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 6,
+   "totalJovensReais": 9,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -63378,7 +63946,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 3,
+     "totalJogadoresReais": 6,
      "jogadores": [
       {
        "id": "m1262996",
@@ -63400,6 +63968,27 @@
        "pos": "GOL",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Hugo Sañudo",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Gabriel Jiménez",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Alejandro Laso",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -63428,7 +64017,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 3,
+   "totalJovensReais": 6,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -63492,7 +64081,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 1,
+     "totalJogadoresReais": 3,
      "jogadores": [
       {
        "id": "m1455732",
@@ -63500,6 +64089,20 @@
        "pos": "PD",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Victor Mullerat",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Jan Peries",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
       }
      ]
     },
@@ -63528,7 +64131,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 1,
+   "totalJovensReais": 3,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -75900,7 +76503,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 4,
+     "totalJogadoresReais": 9,
      "jogadores": [
       {
        "id": "x892160",
@@ -75929,6 +76532,41 @@
        "pos": "ATA",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Lorenz Ferdinand",
+       "pos": "GOL",
+       "posicaoOgol": "Goleiro",
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Tate Ferdinand",
+       "pos": "DEF",
+       "posicaoOgol": "Defensor",
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Nehemiah Oriola",
+       "pos": "MEI",
+       "posicaoOgol": "Meia",
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Shane Nti",
+       "pos": "MEI",
+       "posicaoOgol": "Meia",
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Younes Ibrahim",
+       "pos": "MEI",
+       "posicaoOgol": "Meia",
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -75957,7 +76595,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 4,
+   "totalJovensReais": 9,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -76247,7 +76885,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 3,
+     "totalJogadoresReais": 4,
      "jogadores": [
       {
        "id": "m964426",
@@ -76269,6 +76907,13 @@
        "pos": "ATA",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Archie Howard",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
       }
      ]
     },
@@ -76297,7 +76942,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 3,
+   "totalJovensReais": 4,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -76315,7 +76960,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 1,
+     "totalJogadoresReais": 2,
      "jogadores": [
       {
        "id": "m923504",
@@ -76323,6 +76968,13 @@
        "pos": "PD",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Charlie Compton",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
       }
      ]
     },
@@ -76351,7 +77003,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 1,
+   "totalJovensReais": 2,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -76459,76 +77111,30 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
-     "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
-    },
-    {
-     "categoria": "Sub-17",
-     "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
-     "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
-    },
-    {
-     "categoria": "Sub-15",
-     "idadeMaxima": 15,
-     "status": "estrutura_modelo_sem_elenco_publico",
-     "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
-    },
-    {
-     "categoria": "Sub-13",
-     "idadeMaxima": 13,
-     "status": "estrutura_modelo_sem_elenco_publico",
-     "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
-    }
-   ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
-  },
-  {
-   "clube": "Sunderland AFC",
-   "pais": "Inglaterra",
-   "uf": null,
-   "cidade": "Sunderland",
-   "divisao": "1ª divisão",
-   "nivel": 9,
-   "porte": "grande",
-   "porteFonte": "nivel interno de clubes.json (estimativa do jogo); EXT sem nivel = grande",
-   "categorias": [
-    {
-     "categoria": "Sub-20",
-     "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
      "totalJogadoresReais": 3,
      "jogadores": [
       {
-       "id": "m947411",
-       "nome": "Chris Rigg",
+       "nome": "Zach Abbott",
+       "pos": "DEF",
+       "posicaoOgol": "Defensor",
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Grady McDonnell",
        "pos": "MEI",
-       "idade": 19,
-       "origem": "banco"
+       "posicaoOgol": "Meia",
+       "idade": 18,
+       "origem": "ogol"
       },
       {
-       "id": "m1191444",
-       "nome": "Dayann Méthalie",
-       "pos": "LAT",
-       "idade": 20,
-       "origem": "banco"
-      },
-      {
-       "id": "m1401779",
-       "nome": "Jules Ahoka",
-       "pos": "VOL",
-       "idade": 20,
-       "origem": "banco"
+       "nome": "Chinaza Nwosu",
+       "pos": "MEI",
+       "posicaoOgol": "Meia",
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -76561,6 +77167,110 @@
    "statusDados": "jovens_reais_no_banco"
   },
   {
+   "clube": "Sunderland AFC",
+   "pais": "Inglaterra",
+   "uf": null,
+   "cidade": "Sunderland",
+   "divisao": "1ª divisão",
+   "nivel": 9,
+   "porte": "grande",
+   "porteFonte": "nivel interno de clubes.json (estimativa do jogo); EXT sem nivel = grande",
+   "categorias": [
+    {
+     "categoria": "Sub-20",
+     "idadeMaxima": 20,
+     "status": "jovens_reais_no_banco",
+     "competicoesConfirmadas": [],
+     "totalJogadoresReais": 7,
+     "jogadores": [
+      {
+       "id": "m947411",
+       "nome": "Chris Rigg",
+       "pos": "MEI",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "m1191444",
+       "nome": "Dayann Méthalie",
+       "pos": "LAT",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "m1401779",
+       "nome": "Jules Ahoka",
+       "pos": "VOL",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "nome": "Juan Angulo",
+       "pos": "ATA",
+       "posicaoOgol": "Atacante",
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Joe Cowan",
+       "pos": "GOL",
+       "posicaoOgol": "Goleiro",
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Jenson Jones",
+       "pos": "DEF",
+       "posicaoOgol": "Defensor",
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Jack Whittaker",
+       "pos": "MEI",
+       "posicaoOgol": "Meia",
+       "idade": 20,
+       "origem": "ogol"
+      }
+     ]
+    },
+    {
+     "categoria": "Sub-17",
+     "idadeMaxima": 17,
+     "status": "jovens_reais_no_banco",
+     "competicoesConfirmadas": [],
+     "totalJogadoresReais": 1,
+     "jogadores": [
+      {
+       "nome": "Tom Proctor",
+       "pos": "MEI",
+       "posicaoOgol": "Meia",
+       "idade": 17,
+       "origem": "ogol"
+      }
+     ]
+    },
+    {
+     "categoria": "Sub-15",
+     "idadeMaxima": 15,
+     "status": "estrutura_modelo_sem_elenco_publico",
+     "competicoesConfirmadas": [],
+     "totalJogadoresReais": 0,
+     "jogadores": []
+    },
+    {
+     "categoria": "Sub-13",
+     "idadeMaxima": 13,
+     "status": "estrutura_modelo_sem_elenco_publico",
+     "competicoesConfirmadas": [],
+     "totalJogadoresReais": 0,
+     "jogadores": []
+    }
+   ],
+   "totalJovensReais": 8,
+   "statusDados": "jovens_reais_no_banco"
+  },
+  {
    "clube": "Middlesbrough FC",
    "pais": "Inglaterra",
    "uf": null,
@@ -76573,10 +77283,39 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 4,
+     "jogadores": [
+      {
+       "id": "ogd4a8a0d661",
+       "nome": "Law McCabe",
+       "pos": "MEI",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og8becfe412f",
+       "nome": "Isaac Greenup",
+       "pos": "MEI",
+       "idade": 18,
+       "origem": "banco"
+      },
+      {
+       "id": "ogf8ae8deb3e",
+       "nome": "Josh Dede",
+       "pos": "ATA",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "nome": "Cruz Ibeh",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
@@ -76603,8 +77342,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 4,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "West Ham",
@@ -76619,10 +77358,53 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 6,
+     "jogadores": [
+      {
+       "id": "oga6799edc75",
+       "nome": "Finlay Herrick",
+       "pos": "GOL",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og87dff69c86",
+       "nome": "Airidas Golambeckis",
+       "pos": "DEF",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "og88e2cae68a",
+       "nome": "Ezra Mayers",
+       "pos": "DEF",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogef7f9a4dd2",
+       "nome": "Divine Mukasa",
+       "pos": "MEI",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogb1565d6234",
+       "nome": "Lewis Orford",
+       "pos": "MEI",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "ogd8e92ada68",
+       "nome": "Josh Ajala",
+       "pos": "ATA",
+       "idade": 20,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
@@ -76649,8 +77431,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 6,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "Wolverhampton",
@@ -76665,18 +77447,69 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 6,
+     "jogadores": [
+      {
+       "id": "og5de0b6a4a9",
+       "nome": "Josh Gracey",
+       "pos": "GOL",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogbb4c681633",
+       "nome": "Saheed Olagunju",
+       "pos": "DEF",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogaba510f9a7",
+       "nome": "Luke Rawlings",
+       "pos": "MEI",
+       "idade": 18,
+       "origem": "banco"
+      },
+      {
+       "id": "oga2fddf09ce",
+       "nome": "Tom Edozie",
+       "pos": "ATA",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og11730a8e7e",
+       "nome": "Sean Neave",
+       "pos": "ATA",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogd34a995dd6",
+       "nome": "Mateus Mané",
+       "pos": "ATA",
+       "idade": 19,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
      "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 1,
+     "jogadores": [
+      {
+       "id": "ogbdce1cb553",
+       "nome": "Jerome Abbey",
+       "pos": "DEF",
+       "idade": 17,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-15",
@@ -76695,8 +77528,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 7,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "Birmingham City",
@@ -76711,10 +77544,25 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 2,
+     "jogadores": [
+      {
+       "id": "og4a073ba54f",
+       "nome": "Billy Burrell",
+       "pos": "DEF",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "og3291032513",
+       "nome": "Cobi Maddox",
+       "pos": "DEF",
+       "idade": 18,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
@@ -76741,8 +77589,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 2,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "Bristol City",
@@ -77033,18 +77881,76 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 7,
+     "jogadores": [
+      {
+       "id": "ogcf8e8319a0",
+       "nome": "Dovydas Sasnauskas",
+       "pos": "DEF",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "og9a68e5c18b",
+       "nome": "Harry McGlinchey",
+       "pos": "DEF",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "og5ab99b4e29",
+       "nome": "Alfie Hough",
+       "pos": "DEF",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "og1fa16a4db0",
+       "nome": "Lamine Sidibe",
+       "pos": "MEI",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "og600805bc30",
+       "nome": "Romelle Donovan",
+       "pos": "ATA",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og9c53f27880",
+       "nome": "Billy Blacker",
+       "pos": "ATA",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og4ddfb188d3",
+       "nome": "Ryan Oné",
+       "pos": "ATA",
+       "idade": 20,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
      "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 1,
+     "jogadores": [
+      {
+       "id": "og6a3d51b2b6",
+       "nome": "Tommy Betts",
+       "pos": "GOL",
+       "idade": 17,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-15",
@@ -77063,8 +77969,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 8,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "Southampton FC",
@@ -77079,18 +77985,69 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 6,
+     "jogadores": [
+      {
+       "id": "og11484ac263",
+       "nome": "Zach Abbott",
+       "pos": "DEF",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og9396a0bce5",
+       "nome": "Nathanael Boot",
+       "pos": "DEF",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og2015abfddc",
+       "nome": "Joachim Kayi Sanda",
+       "pos": "DEF",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og2e0a14edf3",
+       "nome": "Romeo Akachukwu",
+       "pos": "MEI",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og0c3fb4171c",
+       "nome": "Barnaby Williams",
+       "pos": "MEI",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "ogf576cae444",
+       "nome": "Sufianu Dibaga",
+       "pos": "ATA",
+       "idade": 19,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
      "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 1,
+     "jogadores": [
+      {
+       "id": "og5f414901a2",
+       "nome": "Max Little",
+       "pos": "DEF",
+       "idade": 17,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-15",
@@ -77109,8 +78066,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 7,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "Stoke City",
@@ -77125,10 +78082,46 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 5,
+     "jogadores": [
+      {
+       "id": "og00ac443651",
+       "nome": "Laurence Giani",
+       "pos": "DEF",
+       "idade": 18,
+       "origem": "banco"
+      },
+      {
+       "id": "og88cf5221e9",
+       "nome": "Freddie Anderson",
+       "pos": "DEF",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "og641611bf42",
+       "nome": "Luca Bombino",
+       "pos": "DEF",
+       "idade": 20,
+       "origem": "banco"
+      },
+      {
+       "id": "ogb36d8ce7a3",
+       "nome": "Tyler Martin",
+       "pos": "ATA",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "og1415759ceb",
+       "nome": "Jack Newall",
+       "pos": "ATA",
+       "idade": 19,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
@@ -77155,8 +78148,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 5,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "Watford FC",
@@ -77217,10 +78210,60 @@
     {
      "categoria": "Sub-20",
      "idadeMaxima": 20,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 7,
+     "jogadores": [
+      {
+       "id": "og8848131f1a",
+       "nome": "Carter Pinnington",
+       "pos": "DEF",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogb15c385a26",
+       "nome": "Alfie Maughan",
+       "pos": "MEI",
+       "idade": 18,
+       "origem": "banco"
+      },
+      {
+       "id": "og964a0a7d1f",
+       "nome": "Matthew Crowther",
+       "pos": "MEI",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogc0dd72bafc",
+       "nome": "Dauda Iddrisa",
+       "pos": "MEI",
+       "idade": 18,
+       "origem": "banco"
+      },
+      {
+       "id": "og42b8dc6b62",
+       "nome": "Rio Palmer",
+       "pos": "MEI",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogccee7d52c9",
+       "nome": "Rio Parmar",
+       "pos": "ATA",
+       "idade": 19,
+       "origem": "banco"
+      },
+      {
+       "id": "ogabf8f159e2",
+       "nome": "Jimmy-Jay Morgan",
+       "pos": "ATA",
+       "idade": 20,
+       "origem": "banco"
+      }
+     ]
     },
     {
      "categoria": "Sub-17",
@@ -77247,8 +78290,8 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 0,
-   "statusDados": "estrutura_modelo_sem_elenco_publico"
+   "totalJovensReais": 7,
+   "statusDados": "jovens_reais_no_banco"
   },
   {
    "clube": "Blackburn Rovers",
@@ -83668,7 +84711,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 2,
+     "totalJogadoresReais": 8,
      "jogadores": [
       {
        "id": "x1231993",
@@ -83683,16 +84726,101 @@
        "pos": "MEI",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Thiland Hérard",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Matteo Papaccioli",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Federico Grilli",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Cristiano De Paoli",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Cristian Mazzara",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Ettore Broggian",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
     {
      "categoria": "Sub-17",
      "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 6,
+     "jogadores": [
+      {
+       "nome": "Riccardo Cassano",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Adam Asfour",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Samuele Pisati",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Lorenzo Ginelli",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Zebedee Kennedy",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 16,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Kevin Fustini",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      }
+     ]
     },
     {
      "categoria": "Sub-15",
@@ -83711,7 +84839,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 2,
+   "totalJovensReais": 14,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -83921,7 +85049,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 5,
+     "totalJogadoresReais": 10,
      "jogadores": [
       {
        "id": "m1045124",
@@ -83957,16 +85085,59 @@
        "pos": "ZAG",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Lorenzo Colonnese",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Danilo Treffiletti",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Marco Buonaiuto",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Mattia Attinasi",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Manuel Villa",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
     {
      "categoria": "Sub-17",
      "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 1,
+     "jogadores": [
+      {
+       "nome": "Dennis Scifo",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      }
+     ]
     },
     {
      "categoria": "Sub-15",
@@ -83985,7 +85156,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 5,
+   "totalJovensReais": 11,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -84003,7 +85174,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 3,
+     "totalJogadoresReais": 8,
      "jogadores": [
       {
        "id": "m992569",
@@ -84025,6 +85196,41 @@
        "pos": "GOL",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Matteo Franceschelli",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Ali Jaber",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Luca Lo Monaco",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Kwesi Badori",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Giacomo Giacomone",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -84053,7 +85259,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 3,
+   "totalJovensReais": 8,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -84071,7 +85277,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 7,
+     "totalJogadoresReais": 9,
      "jogadores": [
       {
        "id": "m911224",
@@ -84121,6 +85327,20 @@
        "pos": "MC",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Othniël Raterink",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Márton Prettenhoffer",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
       }
      ]
     },
@@ -84149,7 +85369,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 7,
+   "totalJovensReais": 9,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -84221,7 +85441,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 6,
+     "totalJogadoresReais": 8,
      "jogadores": [
       {
        "id": "n1355385",
@@ -84264,6 +85484,20 @@
        "pos": "LAT",
        "idade": 19,
        "origem": "banco"
+      },
+      {
+       "nome": "Robinho Jr.",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Gaël Lafont",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
       }
      ]
     },
@@ -84292,7 +85526,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 6,
+   "totalJovensReais": 8,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -84359,10 +85593,25 @@
     {
      "categoria": "Sub-17",
      "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 2,
+     "jogadores": [
+      {
+       "nome": "Djibril Diallo",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Ludovico Varali",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      }
+     ]
     },
     {
      "categoria": "Sub-15",
@@ -84381,7 +85630,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 6,
+   "totalJovensReais": 8,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -84692,7 +85941,7 @@
      "idadeMaxima": 20,
      "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 4,
+     "totalJogadoresReais": 7,
      "jogadores": [
       {
        "id": "m1066206",
@@ -84721,6 +85970,27 @@
        "pos": "PE",
        "idade": 20,
        "origem": "banco"
+      },
+      {
+       "nome": "Alejandro Gomes",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 18,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Rufai Mohammed",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 20,
+       "origem": "ogol"
+      },
+      {
+       "nome": "Mohamed Toure",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 19,
+       "origem": "ogol"
       }
      ]
     },
@@ -84749,7 +86019,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 4,
+   "totalJovensReais": 7,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -84788,10 +86058,18 @@
     {
      "categoria": "Sub-17",
      "idadeMaxima": 17,
-     "status": "estrutura_modelo_sem_elenco_publico",
+     "status": "jovens_reais_no_banco",
      "competicoesConfirmadas": [],
-     "totalJogadoresReais": 0,
-     "jogadores": []
+     "totalJogadoresReais": 1,
+     "jogadores": [
+      {
+       "nome": "Christian Lupo",
+       "pos": null,
+       "posicaoOgol": null,
+       "idade": 17,
+       "origem": "ogol"
+      }
+     ]
     },
     {
      "categoria": "Sub-15",
@@ -84810,7 +86088,7 @@
      "jogadores": []
     }
    ],
-   "totalJovensReais": 2,
+   "totalJovensReais": 3,
    "statusDados": "jovens_reais_no_banco"
   },
   {
@@ -124485,16 +125763,16 @@
    "medio": 1288,
    "pequeno": 834
   },
-  "clubesComJovemReal": 651,
+  "clubesComJovemReal": 661,
   "clubesComCompeticaoConfirmada": 64,
   "clubesElencoPesquisado": 7,
-  "nomesReaisNasCategorias": 2812,
+  "nomesReaisNasCategorias": 2951,
   "statusCategorias": {
-   "competicao_confirmada_sem_elenco_publico": 45,
    "elenco_pesquisado": 7,
-   "estrutura_modelo_sem_elenco_publico": 5740,
-   "jovens_reais_no_banco": 788
+   "competicao_confirmada_sem_elenco_publico": 43,
+   "estrutura_modelo_sem_elenco_publico": 5719,
+   "jovens_reais_no_banco": 807
   },
-  "nota": "jovens do banco são atletas reais cadastrados no clube com idade <=20, agrupados pela idade; não é lista oficial de inscritos da categoria"
+  "nota": "jovens do banco são atletas reais cadastrados no clube com idade <=20, agrupados pela idade; não é lista oficial de inscritos da categoria Camada Europa Top 5 2026-12-27: jovens reais <=20 das fichas/elencos ogol adicionados às categorias dos clubes afetados (origem ogol/banco); sem técnico de base com fonte pública localizada nesta camada — lacuna, sem nome inventado."
  }
 }
