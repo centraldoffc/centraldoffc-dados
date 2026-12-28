@@ -1,6 +1,6 @@
 {
  "nome": "Fichas ogol — Central do FFC",
- "atualizadoEm": "2026-12-26",
+ "atualizadoEm": "2026-12-27",
  "fonte": "ogol.com.br (coleta curada via leitura de página; identidade nome+clube+temporada; campo sem fonte = null, nada inventado)",
  "cobertura": "Rodada completa 2026-12-26: 10691 fichas ogol em 357 clubes — Brasil Série A/B 38/38 (+Bahia/Vitória), Série C 20/20, Série D 98/98, estaduais 109/116 fora Baianão (+Baianão completo incl. Flu de Feira/Juazeirense), exterior nível>=8 78/114 e nível 7 parcial (6/107, parada 429). Página ogol valor-de-mercado não traz posição/número: null onde sem fonte, nada inventado. Restam p/ cron 5 dias: 7 estaduais sem ID/elenco ogol, 36 exterior nível>=8 slug não confirmado, 101 nível 7 e níveis menores.",
  "total": 10691,
@@ -128504,6 +128504,78 @@
    "tipo": "contratacao",
    "dataNoticia": "2026-12-14",
    "fonte": "https://www.ogol.com.br/noticias/furia-novorizontino-anuncia-ex-palmeiras-para-o-ataque/1287684"
+  },
+  {
+   "id": "m47592",
+   "jogador": "Fagner",
+   "de": "Cruzeiro",
+   "para": "Sem clube",
+   "tipo": "saida",
+   "dataNoticia": "2026-12-10",
+   "fonte": "https://www.ogol.com.br/noticias/cruzeiro-anuncia-a-saida-de-fagner/1283689"
+  },
+  {
+   "id": "m515068",
+   "jogador": "Lourenço",
+   "de": "Goiás",
+   "para": "Vila Nova",
+   "tipo": "contratacao",
+   "dataNoticia": "2026-12-18",
+   "fonte": "https://www.ogol.com.br/noticias/meia-deixa-o-goias-vira-casaca-e-assina-com-rival-vila-nova/1290800"
+  },
+  {
+   "id": "m525287",
+   "jogador": "Carlos Vinícius",
+   "de": "Grêmio",
+   "para": "Vasco",
+   "tipo": "contratacao",
+   "dataNoticia": "2026-12-02",
+   "fonte": "https://www.ogol.com.br/noticias/carlos-vinicius-confirma-saida-do-gremio-e-acerto-com-vasco/1277004"
+  },
+  {
+   "id": "m608216",
+   "jogador": "Gabriel Menino",
+   "de": "Santos (empréstimo)",
+   "para": "Atlético-MG",
+   "tipo": "retorno",
+   "dataNoticia": "2026-12-11",
+   "fonte": "https://www.ogol.com.br/noticias/a-barca-do-peixe-santos-encaminha-saida-de-cinco-jogadores/1284639"
+  },
+  {
+   "id": "m387611",
+   "jogador": "Lima",
+   "de": "Santos (empréstimo)",
+   "para": "Fluminense",
+   "tipo": "retorno",
+   "dataNoticia": "2026-12-11",
+   "fonte": "https://www.ogol.com.br/noticias/a-barca-do-peixe-santos-encaminha-saida-de-cinco-jogadores/1284639"
+  },
+  {
+   "id": "m740273",
+   "jogador": "Nathan",
+   "de": "Juventude (empréstimo do Santos)",
+   "para": "Sem clube",
+   "tipo": "saida",
+   "dataNoticia": "2026-12-11",
+   "fonte": "https://www.ogol.com.br/noticias/a-barca-do-peixe-santos-encaminha-saida-de-cinco-jogadores/1284639"
+  },
+  {
+   "id": "m389942",
+   "jogador": "Hayner",
+   "de": "Vila Nova (empréstimo do Santos)",
+   "para": "Sem clube",
+   "tipo": "saida",
+   "dataNoticia": "2026-12-11",
+   "fonte": "https://www.ogol.com.br/noticias/a-barca-do-peixe-santos-encaminha-saida-de-cinco-jogadores/1284639"
+  },
+  {
+   "id": "m333159",
+   "jogador": "Patrick",
+   "de": "Remo (empréstimo do Santos)",
+   "para": "Sem clube",
+   "tipo": "saida",
+   "dataNoticia": "2026-12-11",
+   "fonte": "https://www.ogol.com.br/noticias/a-barca-do-peixe-santos-encaminha-saida-de-cinco-jogadores/1284639"
   }
  ],
  "movimentacoesSemRegistroNoBanco": [
@@ -128550,6 +128622,18 @@
   {
    "jogador": "Osvaldo",
    "motivo": "aposentadoria; não está no banco"
+  },
+  {
+   "jogador": "Christian Eriksen",
+   "motivo": "aposentou-se aos 34, sem clube desde ago/2026 (ex-Wolfsburg); não está no banco, sem inventar ficha"
+  },
+  {
+   "jogador": "Mauro Icardi",
+   "motivo": "sem clube desde o Galatasaray, especulado no Independiente (ogol dez/2026); não está no banco"
+  },
+  {
+   "jogador": "Karim Benzema",
+   "motivo": "sem clube há meses, ex-Arábia Saudita (ogol dez/2026); não está no banco"
   }
  ],
  "rumoresNaoAplicados": [
@@ -128630,6 +128714,10 @@
    "para": "Internacional",
    "resumo": "RUMOR: Internacional negocia empréstimo de Caíque Gonçalves a pedido de Jair Ventura; contrato com o Vitória até o fim de 2027.",
    "tipo": "rumor"
+  },
+  {
+   "jogador": "Daniel Fuzato, Carlos Cuesta, Tchê Tchê, Johan Rojas, Benjamin Garré, Jair",
+   "motivo": "saídas do Vasco apenas encaminhadas no ogol (~2026-12-08), sem oficialização; não aplicado"
   }
  ],
  "feira2027NaoLocalizados": [
