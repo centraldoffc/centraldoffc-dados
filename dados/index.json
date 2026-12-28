@@ -113,9 +113,9 @@
   },
   {
    "arquivo": "fichas-ogol.json",
-   "descricao": "Manifesto das fichas ogol em partes (fichas-ogol-N.json, concatenar arrays). Fichas ogol curadas (nome+clube+temporada): 22668 fichas; camada Americas 2026-12-28 em andamento (Argentina 1a 30/30, Uruguai 1a 16/16, Colombia 1a 20/20, Chile 1a 16/16, Paraguai 1a 12/12, Peru 1a 18/18, Equador 1a 16/16; demais paises em andamento); campo sem fonte = ausente/null, nada inventado",
-   "registros": 22668,
-   "bytes": 21497,
+   "descricao": "Manifesto das fichas ogol em partes (fichas-ogol-N.json, concatenar arrays). Fichas ogol curadas (nome+clube+temporada): 23344 fichas; camada Americas 2026-12-28 em andamento (Argentina 1a 30/30, Uruguai 1a 16/16, Colombia 1a 20/20, Chile 1a 16/16, Paraguai 1a 12/12, Peru 1a 18/18, Equador 1a 16/16, Venezuela 1a 14/14; demais paises em andamento); campo sem fonte = ausente/null, nada inventado",
+   "registros": 23344,
+   "bytes": 21615,
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
@@ -258,7 +258,7 @@
   },
   {
    "arquivo": "fichas-ogol-3.json",
-   "bytes": 1392577,
+   "bytes": 1532148,
    "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
   }
  ]
