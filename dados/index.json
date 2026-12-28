@@ -113,9 +113,9 @@
   },
   {
    "arquivo": "fichas-ogol.json",
-   "descricao": "Fichas ogol curadas (nome+clube+temporada): 20892 fichas; camada Americas 2026-12-28 em andamento (Argentina 1a 30/30, Uruguai 1a 16/16, Colombia 1a 20/20, Chile 1a 16/16; demais paises em andamento); campo sem fonte = ausente/null, nada inventado",
-   "registros": 20892,
-   "bytes": 4374463,
+   "descricao": "Fichas ogol curadas (nome+clube+temporada): 21419 fichas; camada Americas 2026-12-28 em andamento (Argentina 1a 30/30, Uruguai 1a 16/16, Colombia 1a 20/20, Chile 1a 16/16, Paraguai 1a 12/12; demais paises em andamento); campo sem fonte = ausente/null, nada inventado",
+   "registros": 21419,
+   "bytes": 4481753,
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
