@@ -113,9 +113,9 @@
   },
   {
    "arquivo": "fichas-ogol.json",
-   "descricao": "Fichas ogol curadas (nome+clube+temporada): 17757 fichas; Europa resto 2026-12-28 fechou 1ª divisão FR/PT/NL/BE/TR/SC/AT/CH/GR/PL/HR/RS/RO/UA/DK; campo sem fonte = ausente/null, nada inventado",
-   "registros": 18819,
-   "bytes": 3950633,
+   "descricao": "Fichas ogol curadas (nome+clube+temporada): 19440 fichas; camada Americas 2026-12-28 em andamento (Argentina 1a 30/30, Uruguai 1a 16/16); campo sem fonte = ausente/null, nada inventado",
+   "registros": 19440,
+   "bytes": 4076551,
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
