@@ -38,8 +38,8 @@
   },
   {
    "arquivo": "clubes.json",
-   "registros": 2382,
-   "bytes": 731007,
+   "registros": 2402,
+   "bytes": 736543,
    "url": "https://centraldoffc.vercel.app/dados/clubes.json",
    "descricao": ""
   },
@@ -113,9 +113,9 @@
   },
   {
    "arquivo": "fichas-ogol.json",
-   "descricao": "Manifesto das fichas ogol em partes (fichas-ogol-N.json, concatenar arrays). Fichas ogol curadas (nome+clube+temporada): 24656 fichas; camada Americas 2026-12-28 em andamento (Argentina 1a 30/30, Uruguai 1a 16/16, Colombia 1a 20/20, Chile 1a 16/16, Paraguai 1a 12/12, Peru 1a 18/18, Equador 1a 16/16, Venezuela 1a 14/14, Bolivia 1a 16/16, Mexico Liga MX 18/18; demais paises em andamento); campo sem fonte = ausente/null, nada inventado",
-   "registros": 24656,
-   "bytes": 21892,
+   "descricao": "Manifesto das fichas ogol em partes (fichas-ogol-N.json, concatenar arrays). Fichas ogol curadas (nome+clube+temporada): 27636 fichas; camada Americas 2026-12-28 em andamento (Argentina 1a 30/30, Uruguai 1a 16/16, Colombia 1a 20/20, Chile 1a 16/16, Paraguai 1a 12/12, Peru 1a 18/18, Equador 1a 16/16, Venezuela 1a 14/14, Bolivia 1a 16/16, Mexico Liga MX 18/18, MLS 30/30, Costa Rica 10/10, Honduras 12/12, Guatemala 12/12, Panama 12/12, Canada CPL 8/8, Argentina Nacional B parcial 3/36; demais paises em andamento); campo sem fonte = ausente/null, nada inventado",
+   "registros": 27636,
+   "bytes": 22964,
    "url": "https://centraldoffc.vercel.app/dados/fichas-ogol.json"
   },
   {
@@ -259,6 +259,11 @@
   {
    "arquivo": "fichas-ogol-3.json",
    "bytes": 1668904,
+   "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
+  },
+  {
+   "arquivo": "fichas-ogol-4.json",
+   "bytes": 736760,
    "descricao": "Parte das fichas ogol (ver manifesto fichas-ogol.json); concatenar os arrays das partes."
   }
  ]
