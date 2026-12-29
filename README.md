@@ -1,8 +1,9 @@
-# Central do FFC — Banco de Dados
+# Aldery Studios — Banco de Dados
 
 Banco de dados puro (JSON) com todos os jogadores, clubes, técnicos, elencos,
 fichas, transferências, estatísticas, jogos e tabelas coletados para o
-**Reconstruindo o Feira**, o **Carreira** e o **Scores** da Central do FFC.
+**Reconstruindo o Feira**, o **Copero BR**, o **Manager Central** e o **Scores**.
+Mantido pela **Aldery Studios LLC** (Aldery Studios Limited Liability Company).
 Sem HTML, sem lógica de jogo: só dados.
 
 Atualizado em 2026-12-26. Índice com contagens e URLs: `dados/index.json`.
