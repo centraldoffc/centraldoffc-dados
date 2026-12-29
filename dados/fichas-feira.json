@@ -198,6 +198,17 @@
    "pe": "Esquerdo",
    "contratoAte": null,
    "valorMercado": null
+  },
+  "sergio-barboza": {
+   "id": 403084,
+   "nomeCompleto": "Sérgio Barboza da Silva Júnior",
+   "posicao": "Meia atacante",
+   "nascimento": "1993-05-30",
+   "naturalidade": "Rio de Janeiro (Rio de Janeiro)",
+   "altura": 1.71,
+   "pe": "Direito",
+   "contratoAte": null,
+   "valorMercado": null
   }
  }
 }
