@@ -28672,6 +28672,167 @@
      }
     ]
    }
+  },
+  "403084": {
+   "nome": "Sérgio Barboza",
+   "temporadas": {
+    "2027": [
+     {
+      "clube": "Feira Forte Club",
+      "competicao": "Todas as competições"
+     },
+     {
+      "clube": "Tohiea FC",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2026": [
+     {
+      "clube": "Bravos do Maquis",
+      "competicao": "Todas as competições",
+      "jogos": 1,
+      "gols": 0,
+      "assistencias": 0
+     }
+    ],
+    "2025": [
+     {
+      "clube": "Dhangadhi FC",
+      "competicao": "Todas as competições"
+     },
+     {
+      "clube": "Atlético Piauiense",
+      "competicao": "Todas as competições",
+      "jogos": 3,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "clube": "Malappuram FC",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2024": [
+     {
+      "clube": "Delhi FC",
+      "competicao": "Todas as competições",
+      "jogos": 21,
+      "gols": 13,
+      "assistencias": 1
+     }
+    ],
+    "2023": [
+     {
+      "clube": "Nona FC",
+      "competicao": "Todas as competições",
+      "jogos": 1,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "clube": "Rajasthan United",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2022": [
+     {
+      "clube": "Suchitepéquez",
+      "competicao": "Todas as competições"
+     },
+     {
+      "clube": "Delhi FC",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2021": [
+     {
+      "clube": "Zejtun Corinthians",
+      "competicao": "Todas as competições",
+      "jogos": 10,
+      "gols": 1,
+      "assistencias": 0
+     }
+    ],
+    "2020": [
+     {
+      "clube": "Minerva Punjab",
+      "competicao": "Todas as competições",
+      "jogos": 15,
+      "gols": 4,
+      "assistencias": 2
+     }
+    ],
+    "2019": [
+     {
+      "clube": "Master 7 FC",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2018": [
+     {
+      "clube": "Svay Rieng",
+      "competicao": "Todas as competições"
+     },
+     {
+      "clube": "Master 7 FC",
+      "competicao": "Todas as competições"
+     },
+     {
+      "clube": "Juticalpa FC",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2017": [
+     {
+      "clube": "Comunicaciones B",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2016": [
+     {
+      "clube": "Barra da Tijuca",
+      "competicao": "Todas as competições",
+      "jogos": 2,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "clube": "Limón FC",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2015": [
+     {
+      "clube": "Barra da Tijuca",
+      "competicao": "Todas as competições",
+      "jogos": 14,
+      "gols": 1,
+      "assistencias": 0
+     }
+    ],
+    "2014": [
+     {
+      "clube": "Porto-SC",
+      "competicao": "Todas as competições",
+      "jogos": 12,
+      "gols": 1,
+      "assistencias": 0
+     },
+     {
+      "clube": "Olaria",
+      "competicao": "Todas as competições"
+     }
+    ],
+    "2012": [
+     {
+      "clube": "Macaé",
+      "competicao": "Todas as competições",
+      "jogos": 8,
+      "gols": 0,
+      "assistencias": 0
+     }
+    ]
+   }
   }
  },
  "notaAliasClubes": "Barcelona de Ilhéus/Feira FC = Feira Forte Club (mesmo clube); registros históricos fundidos no nome atual."

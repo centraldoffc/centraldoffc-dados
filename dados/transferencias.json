@@ -11338,6 +11338,20 @@
     "clube": "Cabofriense",
     "escudo": null
    }
+  ],
+  "403084": [
+   {
+    "tipo": "Transferência",
+    "data": "2026-12-29",
+    "clube": "Feira Forte Club",
+    "escudo": null
+   },
+   {
+    "tipo": "Transferência",
+    "data": "2026-09-28",
+    "clube": "Tohie'a",
+    "escudo": null
+   }
   ]
  },
  "notaAliasClubes": "Barcelona de Ilhéus/Feira FC = Feira Forte Club (mesmo clube); registros históricos fundidos no nome atual."
